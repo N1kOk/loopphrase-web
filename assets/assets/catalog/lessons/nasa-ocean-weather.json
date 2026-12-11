@@ -1,0 +1,595 @@
+{
+  "id": "nasa-ocean-weather",
+  "revision": "1",
+  "parts": [
+    {
+      "start": 0.075,
+      "end": 2.5949999999999998,
+      "text": "Earth is the water planet.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-0.mp3",
+      "voiceDuration": 2.841667,
+      "sentences": [
+        {
+          "text": "Earth is the water planet.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-0.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-01-en.mp3",
+            "englishDuration": 4.344,
+            "explanation": "assets/catalog/teacher/ocean-01-ru.mp3",
+            "explanationDuration": 10.848
+          }
+        }
+      ]
+    },
+    {
+      "start": 3.105,
+      "end": 13.065,
+      "text": "Although forty percent of Earth's population lives within or near coastal regions, the ocean impacts people everywhere.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-1.mp3",
+      "voiceDuration": 11.516667,
+      "sentences": [
+        {
+          "text": "Although forty percent of Earth's population lives within or near coastal regions, the ocean impacts people everywhere.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-1.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-02-en.mp3",
+            "englishDuration": 14.376,
+            "explanation": "assets/catalog/teacher/ocean-02-ru.mp3",
+            "explanationDuration": 15.528
+          }
+        }
+      ]
+    },
+    {
+      "start": 16.995,
+      "end": 24.165,
+      "text": "Most of Earth's water is stored in the ocean - a driving force for weather and climate.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-2.mp3",
+      "voiceDuration": 7.741667,
+      "sentences": [
+        {
+          "text": "Most of Earth's water is stored in the ocean - a driving force for weather and climate.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-2.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-03-en.mp3",
+            "englishDuration": 11.064,
+            "explanation": "assets/catalog/teacher/ocean-03-ru.mp3",
+            "explanationDuration": 12.648
+          }
+        }
+      ]
+    },
+    {
+      "start": 31.665,
+      "end": 35.235,
+      "text": "The Earth's surface is warmed unevenly by the sun.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-3.mp3",
+      "voiceDuration": 5.016667,
+      "sentences": [
+        {
+          "text": "The Earth's surface is warmed unevenly by the sun.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-3.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-04-en.mp3",
+            "englishDuration": 6.768,
+            "explanation": "assets/catalog/teacher/ocean-04-ru.mp3",
+            "explanationDuration": 12.768
+          }
+        }
+      ]
+    },
+    {
+      "start": 35.655,
+      "end": 41.895,
+      "text": "Heat, a form of energy, helps drive ocean and atmospheric circulation.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-4.mp3",
+      "voiceDuration": 7.566667,
+      "sentences": [
+        {
+          "text": "Heat, a form of energy, helps drive ocean and atmospheric circulation.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-4.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-05-en.mp3",
+            "englishDuration": 10.656,
+            "explanation": "assets/catalog/teacher/ocean-05-ru.mp3",
+            "explanationDuration": 13.128
+          }
+        }
+      ]
+    },
+    {
+      "start": 43.995,
+      "end": 47.775,
+      "text": "The ocean absorbs and stores more heat than the atmosphere.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-5.mp3",
+      "voiceDuration": 5.541667,
+      "sentences": [
+        {
+          "text": "The ocean absorbs and stores more heat than the atmosphere.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-5.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-06-en.mp3",
+            "englishDuration": 7.896,
+            "explanation": "assets/catalog/teacher/ocean-06-ru.mp3",
+            "explanationDuration": 18.456
+          }
+        }
+      ]
+    },
+    {
+      "start": 48.315,
+      "end": 50.88,
+      "text": "Both the atmosphere and ocean move heat.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-6.mp3",
+      "voiceDuration": 4.866667,
+      "sentences": [
+        {
+          "text": "Both the atmosphere and ocean move heat.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-6.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-07-en.mp3",
+            "englishDuration": 6.696,
+            "explanation": "assets/catalog/teacher/ocean-07-ru.mp3",
+            "explanationDuration": 11.064
+          }
+        }
+      ]
+    },
+    {
+      "start": 51.165,
+      "end": 55.425,
+      "text": "The atmosphere does this quickly, the ocean slowly.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-7.mp3",
+      "voiceDuration": 5.291667,
+      "sentences": [
+        {
+          "text": "The atmosphere does this quickly, the ocean slowly.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-7.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-08-en.mp3",
+            "englishDuration": 7.248,
+            "explanation": "assets/catalog/teacher/ocean-08-ru.mp3",
+            "explanationDuration": 11.136
+          }
+        }
+      ]
+    },
+    {
+      "start": 59.205,
+      "end": 62.775,
+      "text": "At the ocean's surface, winds drive currents.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-8.mp3",
+      "voiceDuration": 4.341667,
+      "sentences": [
+        {
+          "text": "At the ocean's surface, winds drive currents.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-8.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-09-en.mp3",
+            "englishDuration": 7.968,
+            "explanation": "assets/catalog/teacher/ocean-09-ru.mp3",
+            "explanationDuration": 12.768
+          }
+        }
+      ]
+    },
+    {
+      "start": 71.445,
+      "end": 79.545,
+      "text": "Multiple forces keep the global ocean conveyor belt or thermohaline circulation in perpetual motion.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-9.mp3",
+      "voiceDuration": 9.616667,
+      "sentences": [
+        {
+          "text": "Multiple forces keep the global ocean conveyor belt or thermohaline circulation in perpetual motion.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-9.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-10-en.mp3",
+            "englishDuration": 12.096,
+            "explanation": "assets/catalog/teacher/ocean-10-ru.mp3",
+            "explanationDuration": 13.608
+          }
+        }
+      ]
+    },
+    {
+      "start": 81.225,
+      "end": 85.755,
+      "text": "Below the surface, deeper currents are driven by differences in density.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-10.mp3",
+      "voiceDuration": 6.491667,
+      "sentences": [
+        {
+          "text": "Below the surface, deeper currents are driven by differences in density.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-10.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-11-en.mp3",
+            "englishDuration": 8.736,
+            "explanation": "assets/catalog/teacher/ocean-11-ru.mp3",
+            "explanationDuration": 12.864
+          }
+        }
+      ]
+    },
+    {
+      "start": 99.315,
+      "end": 105.525,
+      "text": "Mixing and upwelling in the ocean transport nutrient-rich waters to the ocean's surface.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-11.mp3",
+      "voiceDuration": 7.841667,
+      "sentences": [
+        {
+          "text": "Mixing and upwelling in the ocean transport nutrient-rich waters to the ocean's surface.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-11.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-12-en.mp3",
+            "englishDuration": 11.328,
+            "explanation": "assets/catalog/teacher/ocean-12-ru.mp3",
+            "explanationDuration": 12.768
+          }
+        }
+      ]
+    },
+    {
+      "start": 106.125,
+      "end": 110.145,
+      "text": "Nutrients sustain biological productivity in the ocean.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-12.mp3",
+      "voiceDuration": 6.141667,
+      "sentences": [
+        {
+          "text": "Nutrients sustain biological productivity in the ocean.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-12.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-13-en.mp3",
+            "englishDuration": 7.488,
+            "explanation": "assets/catalog/teacher/ocean-13-ru.mp3",
+            "explanationDuration": 10.536
+          }
+        }
+      ]
+    },
+    {
+      "start": 111.255,
+      "end": 119.085,
+      "text": "Extreme variations in sea surface height and sea surface temperature affect ocean and atmospheric circulation.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-13.mp3",
+      "voiceDuration": 10.091667,
+      "sentences": [
+        {
+          "text": "Extreme variations in sea surface height and sea surface temperature affect ocean and atmospheric circulation.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-13.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-14-en.mp3",
+            "englishDuration": 15.336,
+            "explanation": "assets/catalog/teacher/ocean-14-ru.mp3",
+            "explanationDuration": 15.144
+          }
+        }
+      ]
+    },
+    {
+      "start": 126.165,
+      "end": 134.895,
+      "text": "El Niño and La Niña occur when changing wind patterns displace warm and cool water in the equatorial Pacific.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-14.mp3",
+      "voiceDuration": 10.991667,
+      "sentences": [
+        {
+          "text": "El Niño and La Niña occur when changing wind patterns displace warm and cool water in the equatorial Pacific.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-14.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-15-en.mp3",
+            "englishDuration": 14.256,
+            "explanation": "assets/catalog/teacher/ocean-15-ru.mp3",
+            "explanationDuration": 13.104
+          }
+        }
+      ]
+    },
+    {
+      "start": 136.005,
+      "end": 138.42,
+      "text": "Both have global impacts.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-15.mp3",
+      "voiceDuration": 3.191667,
+      "sentences": [
+        {
+          "text": "Both have global impacts.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-15.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-16-en.mp3",
+            "englishDuration": 4.776,
+            "explanation": "assets/catalog/teacher/ocean-16-ru.mp3",
+            "explanationDuration": 9.888
+          }
+        }
+      ]
+    },
+    {
+      "start": 142.995,
+      "end": 151.425,
+      "text": "During either of these events, the replacement of cold water by warm water leads to air temperature swings and changes in humidity.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-16.mp3",
+      "voiceDuration": 11.466667,
+      "sentences": [
+        {
+          "text": "During either of these events, the replacement of cold water by warm water leads to air temperature swings and changes in humidity.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-16.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-17-en.mp3",
+            "englishDuration": 16.416,
+            "explanation": "assets/catalog/teacher/ocean-17-ru.mp3",
+            "explanationDuration": 12.888
+          }
+        }
+      ]
+    },
+    {
+      "start": 156.165,
+      "end": 161.595,
+      "text": "This alters weather patterns by steering storms and rainfall to new locations.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-17.mp3",
+      "voiceDuration": 7.641667,
+      "sentences": [
+        {
+          "text": "This alters weather patterns by steering storms and rainfall to new locations.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-17.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-18-en.mp3",
+            "englishDuration": 8.904,
+            "explanation": "assets/catalog/teacher/ocean-18-ru.mp3",
+            "explanationDuration": 12.288
+          }
+        }
+      ]
+    },
+    {
+      "start": 169.365,
+      "end": 174.27,
+      "text": "Shifts in rainfall affect plant growth and areas impacted by drought.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-18.mp3",
+      "voiceDuration": 6.091667,
+      "sentences": [
+        {
+          "text": "Shifts in rainfall affect plant growth and areas impacted by drought.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-18.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-19-en.mp3",
+            "englishDuration": 8.544,
+            "explanation": "assets/catalog/teacher/ocean-19-ru.mp3",
+            "explanationDuration": 11.184
+          }
+        }
+      ]
+    },
+    {
+      "start": 187.995,
+      "end": 194.265,
+      "text": "When heat is exchanged between the ocean's surface to the atmosphere, it influences climate.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-19.mp3",
+      "voiceDuration": 8.316667,
+      "sentences": [
+        {
+          "text": "When heat is exchanged between the ocean's surface to the atmosphere, it influences climate.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-19.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-20-en.mp3",
+            "englishDuration": 12.264,
+            "explanation": "assets/catalog/teacher/ocean-20-ru.mp3",
+            "explanationDuration": 14.184
+          }
+        }
+      ]
+    },
+    {
+      "start": 194.775,
+      "end": 202.995,
+      "text": "For example, heat and moisture carried by the Gulf Stream northward bring warmer temperatures and a moderate climate to Europe.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-20.mp3",
+      "voiceDuration": 10.441667,
+      "sentences": [
+        {
+          "text": "For example, heat and moisture carried by the Gulf Stream northward bring warmer temperatures and a moderate climate to Europe.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-20.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-21-en.mp3",
+            "englishDuration": 14.496,
+            "explanation": "assets/catalog/teacher/ocean-21-ru.mp3",
+            "explanationDuration": 11.736
+          }
+        }
+      ]
+    },
+    {
+      "start": 204.26,
+      "end": 209.685,
+      "text": "An eddy is a circular moving body of water that spins off a main current.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-21.mp3",
+      "voiceDuration": 7.316667,
+      "sentences": [
+        {
+          "text": "An eddy is a circular moving body of water that spins off a main current.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-21.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-22-en.mp3",
+            "englishDuration": 10.248,
+            "explanation": "assets/catalog/teacher/ocean-22-ru.mp3",
+            "explanationDuration": 13.776
+          }
+        }
+      ]
+    },
+    {
+      "start": 209.805,
+      "end": 214.995,
+      "text": "Eddies play a major role transporting heat and nutrients.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-22.mp3",
+      "voiceDuration": 6.266667,
+      "sentences": [
+        {
+          "text": "Eddies play a major role transporting heat and nutrients.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-22.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-23-en.mp3",
+            "englishDuration": 7.464,
+            "explanation": "assets/catalog/teacher/ocean-23-ru.mp3",
+            "explanationDuration": 10.008
+          }
+        }
+      ]
+    },
+    {
+      "start": 220.065,
+      "end": 223.335,
+      "text": "Thunderstorms are a frequent occurrence in the tropics.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-23.mp3",
+      "voiceDuration": 5.266667,
+      "sentences": [
+        {
+          "text": "Thunderstorms are a frequent occurrence in the tropics.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-23.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-24-en.mp3",
+            "englishDuration": 6.048,
+            "explanation": "assets/catalog/teacher/ocean-24-ru.mp3",
+            "explanationDuration": 8.568
+          }
+        }
+      ]
+    },
+    {
+      "start": 223.665,
+      "end": 232.275,
+      "text": "Some of these may become organized into large rotating systems with strong winds, growing into tropical storms or hurricanes.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-24.mp3",
+      "voiceDuration": 11.541667,
+      "sentences": [
+        {
+          "text": "Some of these may become organized into large rotating systems with strong winds, growing into tropical storms or hurricanes.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-24.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-25-en.mp3",
+            "englishDuration": 14.736,
+            "explanation": "assets/catalog/teacher/ocean-25-ru.mp3",
+            "explanationDuration": 14.304
+          }
+        }
+      ]
+    },
+    {
+      "start": 235.875,
+      "end": 246.075,
+      "text": "Tropical ocean basins like the Caribbean and the Gulf of Mexico retain substantial heat, making these regions favorable for rapid storm intensification.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-25.mp3",
+      "voiceDuration": 14.466667,
+      "sentences": [
+        {
+          "text": "Tropical ocean basins like the Caribbean and the Gulf of Mexico retain substantial heat, making these regions favorable for rapid storm intensification.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-25.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-26-en.mp3",
+            "englishDuration": 17.664,
+            "explanation": "assets/catalog/teacher/ocean-26-ru.mp3",
+            "explanationDuration": 12.816
+          }
+        }
+      ]
+    },
+    {
+      "start": 251.445,
+      "end": 259.05,
+      "text": "By extracting large amounts of heat from the ocean, storms can become massive and destructive hurricanes.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-26.mp3",
+      "voiceDuration": 8.641667,
+      "sentences": [
+        {
+          "text": "By extracting large amounts of heat from the ocean, storms can become massive and destructive hurricanes.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-26.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-27-en.mp3",
+            "englishDuration": 13.824,
+            "explanation": "assets/catalog/teacher/ocean-27-ru.mp3",
+            "explanationDuration": 11.064
+          }
+        }
+      ]
+    },
+    {
+      "start": 286.635,
+      "end": 293.565,
+      "text": "A driving force for weather and climate, the ocean is essential to life on Earth.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-27.mp3",
+      "voiceDuration": 8.391667,
+      "sentences": [
+        {
+          "text": "A driving force for weather and climate, the ocean is essential to life on Earth.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-27.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-28-en.mp3",
+            "englishDuration": 10.056,
+            "explanation": "assets/catalog/teacher/ocean-28-ru.mp3",
+            "explanationDuration": 10.896
+          }
+        }
+      ]
+    },
+    {
+      "start": 294.045,
+      "end": 297.195,
+      "text": "It is the primary storehouse of Earth's water.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-28.mp3",
+      "voiceDuration": 4.441667,
+      "sentences": [
+        {
+          "text": "It is the primary storehouse of Earth's water.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-28.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-29-en.mp3",
+            "englishDuration": 6.936,
+            "explanation": "assets/catalog/teacher/ocean-29-ru.mp3",
+            "explanationDuration": 10.584
+          }
+        }
+      ]
+    },
+    {
+      "start": 304.065,
+      "end": 307.935,
+      "text": "Without the ocean, our planet would be uninhabitable.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-29.mp3",
+      "voiceDuration": 5.016667,
+      "sentences": [
+        {
+          "text": "Without the ocean, our planet would be uninhabitable.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-29.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-30-en.mp3",
+            "englishDuration": 7.944,
+            "explanation": "assets/catalog/teacher/ocean-30-ru.mp3",
+            "explanationDuration": 11.184
+          }
+        }
+      ]
+    },
+    {
+      "start": 313.59,
+      "end": 322.92,
+      "text": "NASA satellites and their unique view from space are helping to unveil the vast and largely unexplored ocean.",
+      "voice": "assets/catalog/voice/nasa-ocean-weather-card-30.mp3",
+      "voiceDuration": 10.616667,
+      "sentences": [
+        {
+          "text": "NASA satellites and their unique view from space are helping to unveil the vast and largely unexplored ocean.",
+          "voice": "assets/catalog/voice/nasa-ocean-weather-card-30.mp3",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/ocean-31-en.mp3",
+            "englishDuration": 13.248,
+            "explanation": "assets/catalog/teacher/ocean-31-ru.mp3",
+            "explanationDuration": 16.704
+          }
+        }
+      ]
+    }
+  ]
+}

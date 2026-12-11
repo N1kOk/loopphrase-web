@@ -1,0 +1,552 @@
+{
+  "id": "nasa-carlsbad-caverns",
+  "revision": "1",
+  "parts": [
+    {
+      "start": 0,
+      "end": 9.67,
+      "text": "This week, we explore a national park and UNESCO World Heritage Site in the American Southwest.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-0.mp3",
+      "voiceDuration": 8.441667,
+      "sentences": [
+        {
+          "text": "This week, we explore a national park and UNESCO World Heritage Site in the American Southwest.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-0.mp3"
+        }
+      ]
+    },
+    {
+      "start": 10.265,
+      "end": 19.055,
+      "text": "This national park, near the city of Carlsbad, New Mexico, is unusual in a major way.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-1.mp3",
+      "voiceDuration": 8.166667,
+      "sentences": [
+        {
+          "text": "This national park, near the city of Carlsbad, New Mexico, is unusual in a major way.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 19.595,
+      "end": 22.295,
+      "text": "It is mostly underground.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-2.mp3",
+      "voiceDuration": 3.141667,
+      "sentences": [
+        {
+          "text": "It is mostly underground.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 22.835,
+      "end": 31.865,
+      "text": "Carlsbad Caverns National Park contains more than 100 caves below the surface of the desert.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-3.mp3",
+      "voiceDuration": 8.941667,
+      "sentences": [
+        {
+          "text": "Carlsbad Caverns National Park contains more than 100 caves below the surface of the desert.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-3.mp3"
+        }
+      ]
+    },
+    {
+      "start": 32.255,
+      "end": 34.88,
+      "text": "Most are closed to the public.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-4.mp3",
+      "voiceDuration": 3.016667,
+      "sentences": [
+        {
+          "text": "Most are closed to the public.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-4.mp3"
+        }
+      ]
+    },
+    {
+      "start": 34.88,
+      "end": 42.065,
+      "text": "But anyone can visit the main attraction, one of the largest caves in the world.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-5.mp3",
+      "voiceDuration": 7.291667,
+      "sentences": [
+        {
+          "text": "But anyone can visit the main attraction, one of the largest caves in the world.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-5.mp3"
+        }
+      ]
+    },
+    {
+      "start": 55.745,
+      "end": 60.245,
+      "text": "Huge. Incredible. Inspiring.",
+      "captionRanges": [
+        {
+          "start": 55.745,
+          "end": 56.945
+        },
+        {
+          "start": 57.185,
+          "end": 58.505
+        },
+        {
+          "start": 58.955,
+          "end": 60.245
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-6.mp3",
+      "voiceDuration": 3.875,
+      "sentences": [
+        {
+          "text": "Huge.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-6-0.mp3"
+        },
+        {
+          "text": "Incredible.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-6-1.mp3"
+        },
+        {
+          "text": "Inspiring.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-6-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 60.815,
+      "end": 73.205,
+      "text": "Words like these come to mind as visitors enter a world of silence, darkness and cold, almost 230 meters under the ground.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-7.mp3",
+      "voiceDuration": 11.791667,
+      "sentences": [
+        {
+          "text": "Words like these come to mind as visitors enter a world of silence, darkness and cold, almost 230 meters under the ground.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-7.mp3"
+        }
+      ]
+    },
+    {
+      "start": 73.805,
+      "end": 78.358,
+      "text": "An elevator lowers you into the world of Carlsbad Cavern.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-8.mp3",
+      "voiceDuration": 5.591667,
+      "sentences": [
+        {
+          "text": "An elevator lowers you into the world of Carlsbad Cavern.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-8.mp3"
+        }
+      ]
+    },
+    {
+      "start": 78.905,
+      "end": 85.355,
+      "text": "It is silent, except for the quiet voices of guides and visitors.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-9.mp3",
+      "voiceDuration": 6.066667,
+      "sentences": [
+        {
+          "text": "It is silent, except for the quiet voices of guides and visitors.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-9.mp3"
+        }
+      ]
+    },
+    {
+      "start": 85.745,
+      "end": 88.085,
+      "text": "It is not fully dark though.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-10.mp3",
+      "voiceDuration": 2.816667,
+      "sentences": [
+        {
+          "text": "It is not fully dark though.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-10.mp3"
+        }
+      ]
+    },
+    {
+      "start": 88.505,
+      "end": 96.725,
+      "text": "The National Park Service has enough lighting to see many of the beautiful formations all around.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-11.mp3",
+      "voiceDuration": 8.091667,
+      "sentences": [
+        {
+          "text": "The National Park Service has enough lighting to see many of the beautiful formations all around.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-11.mp3"
+        }
+      ]
+    },
+    {
+      "start": 97.805,
+      "end": 103.415,
+      "text": "The temperature in the cave is about 13 degrees Celsius.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-12.mp3",
+      "voiceDuration": 5.441667,
+      "sentences": [
+        {
+          "text": "The temperature in the cave is about 13 degrees Celsius.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-12.mp3"
+        }
+      ]
+    },
+    {
+      "start": 104.885,
+      "end": 107.735,
+      "text": "A cavern is a large cave.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-13.mp3",
+      "voiceDuration": 3.366667,
+      "sentences": [
+        {
+          "text": "A cavern is a large cave.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-13.mp3"
+        }
+      ]
+    },
+    {
+      "start": 108.245,
+      "end": 114.185,
+      "text": "But Carlsbad Cavern is really a long series of chambers.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-14.mp3",
+      "voiceDuration": 5.566667,
+      "sentences": [
+        {
+          "text": "But Carlsbad Cavern is really a long series of chambers.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-14.mp3"
+        }
+      ]
+    },
+    {
+      "start": 114.545,
+      "end": 117.755,
+      "text": "One of these is called the Big Room.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-15.mp3",
+      "voiceDuration": 4.091667,
+      "sentences": [
+        {
+          "text": "One of these is called the Big Room.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-15.mp3"
+        }
+      ]
+    },
+    {
+      "start": 118.385,
+      "end": 122.525,
+      "text": "The Big Room measures more than three hectares.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-16.mp3",
+      "voiceDuration": 4.641667,
+      "sentences": [
+        {
+          "text": "The Big Room measures more than three hectares.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-16.mp3"
+        }
+      ]
+    },
+    {
+      "start": 123.275,
+      "end": 126.695,
+      "text": "The ceiling is 77 meters high.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-17.mp3",
+      "voiceDuration": 4.041667,
+      "sentences": [
+        {
+          "text": "The ceiling is 77 meters high.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-17.mp3"
+        }
+      ]
+    },
+    {
+      "start": 127.385,
+      "end": 134.765,
+      "text": "The Big Room is the single largest underground chamber ever found in North America.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-18.mp3",
+      "voiceDuration": 7.916667,
+      "sentences": [
+        {
+          "text": "The Big Room is the single largest underground chamber ever found in North America.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-18.mp3"
+        }
+      ]
+    },
+    {
+      "start": 135.935,
+      "end": 144.065,
+      "text": "The Big Room and other parts of the cavern contain huge, sharp formations of minerals.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-19.mp3",
+      "voiceDuration": 7.191667,
+      "sentences": [
+        {
+          "text": "The Big Room and other parts of the cavern contain huge, sharp formations of minerals.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-19.mp3"
+        }
+      ]
+    },
+    {
+      "start": 144.845,
+      "end": 150.305,
+      "text": "People are free to explore the lit formations in the Big Room.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-20.mp3",
+      "voiceDuration": 6.216667,
+      "sentences": [
+        {
+          "text": "People are free to explore the lit formations in the Big Room.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-20.mp3"
+        }
+      ]
+    },
+    {
+      "start": 150.875,
+      "end": 156.185,
+      "text": "But park rangers must guide visitors to other areas of the cave.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-21.mp3",
+      "voiceDuration": 6.091667,
+      "sentences": [
+        {
+          "text": "But park rangers must guide visitors to other areas of the cave.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-21.mp3"
+        }
+      ]
+    },
+    {
+      "start": 156.89,
+      "end": 163.265,
+      "text": "Stalactites hang from the ceiling. Stalagmites rise from the floor.",
+      "captionRanges": [
+        {
+          "start": 156.89,
+          "end": 159.845
+        },
+        {
+          "start": 160.23,
+          "end": 163.265
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-22.mp3",
+      "voiceDuration": 7.058333,
+      "sentences": [
+        {
+          "text": "Stalactites hang from the ceiling.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-22-0.mp3"
+        },
+        {
+          "text": "Stalagmites rise from the floor.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-22-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 163.925,
+      "end": 167.735,
+      "text": "Some even meet to create a column.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-23.mp3",
+      "voiceDuration": 4.316667,
+      "sentences": [
+        {
+          "text": "Some even meet to create a column.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-23.mp3"
+        }
+      ]
+    },
+    {
+      "start": 168.785,
+      "end": 175.745,
+      "text": "Other formations look like needles, popcorn, pearls and flowers.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-24.mp3",
+      "voiceDuration": 6.141667,
+      "sentences": [
+        {
+          "text": "Other formations look like needles, popcorn, pearls and flowers.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-24.mp3"
+        }
+      ]
+    },
+    {
+      "start": 177.125,
+      "end": 184.175,
+      "text": "One of the first questions visitors might have is: How did Carlsbad Cavern form?",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-25.mp3",
+      "voiceDuration": 7.516667,
+      "sentences": [
+        {
+          "text": "One of the first questions visitors might have is: How did Carlsbad Cavern form?",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-25.mp3"
+        }
+      ]
+    },
+    {
+      "start": 184.805,
+      "end": 193.535,
+      "text": "Guides explain that it did not result from the action of waterways like other limestone caves.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-26.mp3",
+      "voiceDuration": 8.616667,
+      "sentences": [
+        {
+          "text": "Guides explain that it did not result from the action of waterways like other limestone caves.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-26.mp3"
+        }
+      ]
+    },
+    {
+      "start": 194.435,
+      "end": 204.485,
+      "text": "Its creator was sulfuric acid. The limestone developed about 250 million years ago.",
+      "captionRanges": [
+        {
+          "start": 194.435,
+          "end": 197.585
+        },
+        {
+          "start": 198.875,
+          "end": 204.485
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-27.mp3",
+      "voiceDuration": 9.508333,
+      "sentences": [
+        {
+          "text": "Its creator was sulfuric acid.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-27-0.mp3"
+        },
+        {
+          "text": "The limestone developed about 250 million years ago.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-27-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 204.965,
+      "end": 215.525,
+      "text": "Then, within the last 20 million years, movements in the earth pushed the rock upward, forming the Guadalupe Mountains.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-28.mp3",
+      "voiceDuration": 10.691667,
+      "sentences": [
+        {
+          "text": "Then, within the last 20 million years, movements in the earth pushed the rock upward, forming the Guadalupe Mountains.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-28.mp3"
+        }
+      ]
+    },
+    {
+      "start": 215.945,
+      "end": 222.575,
+      "text": "Today these mountains extend from west Texas into southeast New Mexico.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-29.mp3",
+      "voiceDuration": 7.016667,
+      "sentences": [
+        {
+          "text": "Today these mountains extend from west Texas into southeast New Mexico.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-29.mp3"
+        }
+      ]
+    },
+    {
+      "start": 223.295,
+      "end": 230.435,
+      "text": "The action of oil and natural gas created hydrogen sulfide in the limestone.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-30.mp3",
+      "voiceDuration": 7.516667,
+      "sentences": [
+        {
+          "text": "The action of oil and natural gas created hydrogen sulfide in the limestone.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-30.mp3"
+        }
+      ]
+    },
+    {
+      "start": 231.065,
+      "end": 237.755,
+      "text": "The hydrogen sulfide reacted with oxygen in rainwater moving through the rock.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-31.mp3",
+      "voiceDuration": 7.616667,
+      "sentences": [
+        {
+          "text": "The hydrogen sulfide reacted with oxygen in rainwater moving through the rock.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-31.mp3"
+        }
+      ]
+    },
+    {
+      "start": 238.295,
+      "end": 246.965,
+      "text": "Sulfuric acid developed. The acid created the caves by dissolving the limestone in its path.",
+      "captionRanges": [
+        {
+          "start": 238.295,
+          "end": 240.875
+        },
+        {
+          "start": 241.295,
+          "end": 246.965
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-32.mp3",
+      "voiceDuration": 9.058333,
+      "sentences": [
+        {
+          "text": "Sulfuric acid developed.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-32-0.mp3"
+        },
+        {
+          "text": "The acid created the caves by dissolving the limestone in its path.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-32-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 247.925,
+      "end": 256.565,
+      "text": "Later, the water and most of the acid left the caves as the Guadalupe Mountains continued to rise.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-33.mp3",
+      "voiceDuration": 8.216667,
+      "sentences": [
+        {
+          "text": "Later, the water and most of the acid left the caves as the Guadalupe Mountains continued to rise.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-33.mp3"
+        }
+      ]
+    },
+    {
+      "start": 256.865,
+      "end": 265.445,
+      "text": "This permitted fresh water to move through. The fresh water left behind minerals.",
+      "captionRanges": [
+        {
+          "start": 256.865,
+          "end": 260.405
+        },
+        {
+          "start": 261.965,
+          "end": 265.445
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-34.mp3",
+      "voiceDuration": 8.233333,
+      "sentences": [
+        {
+          "text": "This permitted fresh water to move through.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-34-0.mp3"
+        },
+        {
+          "text": "The fresh water left behind minerals.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-sentence-34-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 265.775,
+      "end": 275.105,
+      "text": "These minerals became the formations and shapes on the ceilings, walls and floors of the caves.",
+      "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-35.mp3",
+      "voiceDuration": 7.541667,
+      "sentences": [
+        {
+          "text": "These minerals became the formations and shapes on the ceilings, walls and floors of the caves.",
+          "voice": "assets/catalog/voice/nasa-carlsbad-caverns-card-35.mp3"
+        }
+      ]
+    }
+  ]
+}

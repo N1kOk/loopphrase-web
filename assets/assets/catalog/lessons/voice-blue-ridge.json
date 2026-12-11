@@ -1,0 +1,788 @@
+{
+  "id": "voice-blue-ridge",
+  "revision": "voa-2018-05-28-3867525fc3",
+  "parts": [
+    {
+      "start": 1.625,
+      "end": 8.155,
+      "text": "The United States has over 50 famous, well-traveled national parks.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-0.mp3",
+      "voiceDuration": 6.241667,
+      "sentences": [
+        {
+          "text": "The United States has over 50 famous, well-traveled national parks.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-0.mp3"
+        }
+      ]
+    },
+    {
+      "start": 8.735,
+      "end": 14.785,
+      "text": "Among them are Grand Canyon, Yosemite, Yellowstone and Acadia.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-1.mp3",
+      "voiceDuration": 6.641667,
+      "sentences": [
+        {
+          "text": "Among them are Grand Canyon, Yosemite, Yellowstone and Acadia.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 15.995,
+      "end": 20.793,
+      "text": "The country also has several roads called National Parkways.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-2.mp3",
+      "voiceDuration": 6.341667,
+      "sentences": [
+        {
+          "text": "The country also has several roads called National Parkways.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 21.575,
+      "end": 29.635,
+      "text": "These long, winding paths let visitors experience nature, history and culture from a car.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-3.mp3",
+      "voiceDuration": 9.091667,
+      "sentences": [
+        {
+          "text": "These long, winding paths let visitors experience nature, history and culture from a car.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-3.mp3"
+        }
+      ]
+    },
+    {
+      "start": 30.755,
+      "end": 35.515,
+      "text": "Like the parks, the roads are managed by the National Park Service.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-4.mp3",
+      "voiceDuration": 5.666667,
+      "sentences": [
+        {
+          "text": "Like the parks, the roads are managed by the National Park Service.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-4.mp3"
+        }
+      ]
+    },
+    {
+      "start": 36.648,
+      "end": 41.725,
+      "text": "The parkways cut through some of the most scenic parts of the country.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-5.mp3",
+      "voiceDuration": 6.366667,
+      "sentences": [
+        {
+          "text": "The parkways cut through some of the most scenic parts of the country.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-5.mp3"
+        }
+      ]
+    },
+    {
+      "start": 42.305,
+      "end": 47.575,
+      "text": "One of the longest — and most popular — is the Blue Ridge Parkway.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-6.mp3",
+      "voiceDuration": 6.441667,
+      "sentences": [
+        {
+          "text": "One of the longest — and most popular — is the Blue Ridge Parkway.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-6.mp3"
+        }
+      ]
+    },
+    {
+      "start": 48.425,
+      "end": 52.225,
+      "text": "Many people call it “America’s favorite drive.”",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-7.mp3",
+      "voiceDuration": 5.116667,
+      "sentences": [
+        {
+          "text": "Many people call it “America’s favorite drive.”",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-7.mp3"
+        }
+      ]
+    },
+    {
+      "start": 53.525,
+      "end": 59.035,
+      "text": "National parkways are made up of scenic road and surrounding land.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-8.mp3",
+      "voiceDuration": 6.616667,
+      "sentences": [
+        {
+          "text": "National parkways are made up of scenic road and surrounding land.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-8.mp3"
+        }
+      ]
+    },
+    {
+      "start": 59.975,
+      "end": 66.715,
+      "text": "They were designed to give people driving cars a chance to see beautiful parts of the country.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-9.mp3",
+      "voiceDuration": 8.516667,
+      "sentences": [
+        {
+          "text": "They were designed to give people driving cars a chance to see beautiful parts of the country.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-9.mp3"
+        }
+      ]
+    },
+    {
+      "start": 67.907,
+      "end": 72.775,
+      "text": "They also have been important for improving local economies.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-10.mp3",
+      "voiceDuration": 6.041667,
+      "sentences": [
+        {
+          "text": "They also have been important for improving local economies.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-10.mp3"
+        }
+      ]
+    },
+    {
+      "start": 73.888,
+      "end": 81.355,
+      "text": "The idea for National Parkways began in the early 1930s, during the Great Depression.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-11.mp3",
+      "voiceDuration": 8.241667,
+      "sentences": [
+        {
+          "text": "The idea for National Parkways began in the early 1930s, during the Great Depression.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-11.mp3"
+        }
+      ]
+    },
+    {
+      "start": 82.767,
+      "end": 88.225,
+      "text": "The Great Depression was a difficult economic time in the United States.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-12.mp3",
+      "voiceDuration": 6.341667,
+      "sentences": [
+        {
+          "text": "The Great Depression was a difficult economic time in the United States.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-12.mp3"
+        }
+      ]
+    },
+    {
+      "start": 89.405,
+      "end": 94.885,
+      "text": "Families and communities suffered. Many people were without work.",
+      "captionRanges": [
+        {
+          "start": 89.405,
+          "end": 91.915
+        },
+        {
+          "start": 92.705,
+          "end": 94.885
+        }
+      ],
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-13.mp3",
+      "voiceDuration": 6.908333,
+      "sentences": [
+        {
+          "text": "Families and communities suffered.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-sentence-13-0.mp3"
+        },
+        {
+          "text": "Many people were without work.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-sentence-13-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 96.095,
+      "end": 107.695,
+      "text": "To create more jobs and improve the economy, the U.S. government built roads that passed through beautiful parts of the country that had suffered during the depression.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-14.mp3",
+      "voiceDuration": 13.266667,
+      "sentences": [
+        {
+          "text": "To create more jobs and improve the economy, the U.S. government built roads that passed through beautiful parts of the country that had suffered during the depression.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-14.mp3"
+        }
+      ]
+    },
+    {
+      "start": 108.605,
+      "end": 111.775,
+      "text": "One of these roads was the Blue Ridge Parkway.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-15.mp3",
+      "voiceDuration": 4.541667,
+      "sentences": [
+        {
+          "text": "One of these roads was the Blue Ridge Parkway.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-15.mp3"
+        }
+      ]
+    },
+    {
+      "start": 113.073,
+      "end": 118.285,
+      "text": "Leesa Brandon is Public Information Officer for the Blue Ridge Parkway.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-16.mp3",
+      "voiceDuration": 6.591667,
+      "sentences": [
+        {
+          "text": "Leesa Brandon is Public Information Officer for the Blue Ridge Parkway.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-16.mp3"
+        }
+      ]
+    },
+    {
+      "start": 119.345,
+      "end": 132.265,
+      "text": "She said the early goal for the parkway was to build a road through the Appalachian Mountains that connected Shenandoah National Park with the Great Smoky Mountains National Park.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-17.mp3",
+      "voiceDuration": 13.916667,
+      "sentences": [
+        {
+          "text": "She said the early goal for the parkway was to build a road through the Appalachian Mountains that connected Shenandoah National Park with the Great Smoky Mountains National Park.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-17.mp3"
+        }
+      ]
+    },
+    {
+      "start": 133.805,
+      "end": 141.475,
+      "text": "Work on the road began on September 11th, 1935, in the state of North Carolina.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-18.mp3",
+      "voiceDuration": 9.616667,
+      "sentences": [
+        {
+          "text": "Work on the road began on September 11th, 1935, in the state of North Carolina.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-18.mp3"
+        }
+      ]
+    },
+    {
+      "start": 142.567,
+      "end": 151.555,
+      "text": "Brandon said the aim of the parkway “was to become an economic engine for the Southern Appalachian region.”",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-19.mp3",
+      "voiceDuration": 9.941667,
+      "sentences": [
+        {
+          "text": "Brandon said the aim of the parkway “was to become an economic engine for the Southern Appalachian region.”",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-19.mp3"
+        }
+      ]
+    },
+    {
+      "start": 152.555,
+      "end": 157.885,
+      "text": "The road was not officially completed until 1987.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-20.mp3",
+      "voiceDuration": 6.616667,
+      "sentences": [
+        {
+          "text": "The road was not officially completed until 1987.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-20.mp3"
+        }
+      ]
+    },
+    {
+      "start": 159.275,
+      "end": 167.965,
+      "text": "It is now 755 kilometers long, and runs from North Carolina to Virginia.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-21.mp3",
+      "voiceDuration": 8.166667,
+      "sentences": [
+        {
+          "text": "It is now 755 kilometers long, and runs from North Carolina to Virginia.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-21.mp3"
+        }
+      ]
+    },
+    {
+      "start": 169.115,
+      "end": 174.805,
+      "text": "In the beginning, building the parkway created some problems for local communities.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-22.mp3",
+      "voiceDuration": 7.366667,
+      "sentences": [
+        {
+          "text": "In the beginning, building the parkway created some problems for local communities.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-22.mp3"
+        }
+      ]
+    },
+    {
+      "start": 175.955,
+      "end": 180.295,
+      "text": "People who had been living in the area were forced to move.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-23.mp3",
+      "voiceDuration": 5.116667,
+      "sentences": [
+        {
+          "text": "People who had been living in the area were forced to move.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-23.mp3"
+        }
+      ]
+    },
+    {
+      "start": 181.535,
+      "end": 189.175,
+      "text": "Also, people were not permitted to drive vehicles on the parkway while carrying items for sale.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-24.mp3",
+      "voiceDuration": 7.516667,
+      "sentences": [
+        {
+          "text": "Also, people were not permitted to drive vehicles on the parkway while carrying items for sale.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-24.mp3"
+        }
+      ]
+    },
+    {
+      "start": 190.308,
+      "end": 196.495,
+      "text": "But, in the end, the Blue Ridge Parkway brought jobs and money to the communities.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-25.mp3",
+      "voiceDuration": 7.416667,
+      "sentences": [
+        {
+          "text": "But, in the end, the Blue Ridge Parkway brought jobs and money to the communities.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-25.mp3"
+        }
+      ]
+    },
+    {
+      "start": 197.555,
+      "end": 201.805,
+      "text": "And today, it is an important part of the local economy.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-26.mp3",
+      "voiceDuration": 5.216667,
+      "sentences": [
+        {
+          "text": "And today, it is an important part of the local economy.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-26.mp3"
+        }
+      ]
+    },
+    {
+      "start": 203.075,
+      "end": 211.105,
+      "text": "Brandon said the surrounding communities continue to depend on the tourism economy the parkway has created.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-27.mp3",
+      "voiceDuration": 9.666667,
+      "sentences": [
+        {
+          "text": "Brandon said the surrounding communities continue to depend on the tourism economy the parkway has created.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-27.mp3"
+        }
+      ]
+    },
+    {
+      "start": 212.112,
+      "end": 219.295,
+      "text": "In the last year, she said, the Blue Ridge Parkway earned over a billion dollars from tourism.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-28.mp3",
+      "voiceDuration": 8.066667,
+      "sentences": [
+        {
+          "text": "In the last year, she said, the Blue Ridge Parkway earned over a billion dollars from tourism.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-28.mp3"
+        }
+      ]
+    },
+    {
+      "start": 220.535,
+      "end": 226.075,
+      "text": "That is more money than any other place managed by the National Park Service.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-29.mp3",
+      "voiceDuration": 7.341667,
+      "sentences": [
+        {
+          "text": "That is more money than any other place managed by the National Park Service.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-29.mp3"
+        }
+      ]
+    },
+    {
+      "start": 227.392,
+      "end": 237.175,
+      "text": "In 2017, it was also the busiest of any National Park Service site, with more than 16 million visitors.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-30.mp3",
+      "voiceDuration": 10.816667,
+      "sentences": [
+        {
+          "text": "In 2017, it was also the busiest of any National Park Service site, with more than 16 million visitors.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-30.mp3"
+        }
+      ]
+    },
+    {
+      "start": 238.588,
+      "end": 245.395,
+      "text": "The designers of the parkway were careful that road mixed with the environment in a natural way.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-31.mp3",
+      "voiceDuration": 7.191667,
+      "sentences": [
+        {
+          "text": "The designers of the parkway were careful that road mixed with the environment in a natural way.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-31.mp3"
+        }
+      ]
+    },
+    {
+      "start": 246.305,
+      "end": 253.795,
+      "text": "“Every curve, every scenic vista is designed with so much intentionality,” Brandon said.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-32.mp3",
+      "voiceDuration": 8.466667,
+      "sentences": [
+        {
+          "text": "“Every curve, every scenic vista is designed with so much intentionality,” Brandon said.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-32.mp3"
+        }
+      ]
+    },
+    {
+      "start": 254.615,
+      "end": 259.525,
+      "text": "Stanley Abbott, an architect, was the first designer of the parkway.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-33.mp3",
+      "voiceDuration": 6.991667,
+      "sentences": [
+        {
+          "text": "Stanley Abbott, an architect, was the first designer of the parkway.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-33.mp3"
+        }
+      ]
+    },
+    {
+      "start": 260.007,
+      "end": 264.715,
+      "text": "He believed it was important to have variety in what people saw.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-34.mp3",
+      "voiceDuration": 5.966667,
+      "sentences": [
+        {
+          "text": "He believed it was important to have variety in what people saw.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-34.mp3"
+        }
+      ]
+    },
+    {
+      "start": 265.505,
+      "end": 277.015,
+      "text": "Along with the mountains, Abbott wanted visitors to the parkway to see the valleys, forests, farms, rivers and homes of the surrounding communities.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-35.mp3",
+      "voiceDuration": 12.466667,
+      "sentences": [
+        {
+          "text": "Along with the mountains, Abbott wanted visitors to the parkway to see the valleys, forests, farms, rivers and homes of the surrounding communities.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-35.mp3"
+        }
+      ]
+    },
+    {
+      "start": 278.225,
+      "end": 294.835,
+      "text": "Brandon said it is hard to find any other place in America where you can, in her words, “just drive over 400 miles without a stop sign, through agricultural settings to 6,000 feet.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-36.mp3",
+      "voiceDuration": 15.791667,
+      "sentences": [
+        {
+          "text": "Brandon said it is hard to find any other place in America where you can, in her words, “just drive over 400 miles without a stop sign, through agricultural settings to 6,000 feet.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-36.mp3"
+        }
+      ]
+    },
+    {
+      "start": 295.205,
+      "end": 299.215,
+      "text": "It’s just a really rich and scenic experience.”",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-37.mp3",
+      "voiceDuration": 5.016667,
+      "sentences": [
+        {
+          "text": "It’s just a really rich and scenic experience.”",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-37.mp3"
+        }
+      ]
+    },
+    {
+      "start": 300.387,
+      "end": 307.675,
+      "text": "The parkway’s variety means visitors also can experience many different parts of the local Appalachian culture.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-38.mp3",
+      "voiceDuration": 9.091667,
+      "sentences": [
+        {
+          "text": "The parkway’s variety means visitors also can experience many different parts of the local Appalachian culture.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-38.mp3"
+        }
+      ]
+    },
+    {
+      "start": 308.975,
+      "end": 316.945,
+      "text": "Some stops offer a look at what life was like in the area during the late 1800s and early 1900s.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-39.mp3",
+      "voiceDuration": 8.441667,
+      "sentences": [
+        {
+          "text": "Some stops offer a look at what life was like in the area during the late 1800s and early 1900s.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-39.mp3"
+        }
+      ]
+    },
+    {
+      "start": 317.825,
+      "end": 321.955,
+      "text": "The road passes by old homes and historic buildings.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-40.mp3",
+      "voiceDuration": 5.066667,
+      "sentences": [
+        {
+          "text": "The road passes by old homes and historic buildings.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-40.mp3"
+        }
+      ]
+    },
+    {
+      "start": 323.075,
+      "end": 331.225,
+      "text": "Other stops introduce visitors to the music of the Blue Ridge area, as well as other traditional arts and crafts.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-41.mp3",
+      "voiceDuration": 10.041667,
+      "sentences": [
+        {
+          "text": "Other stops introduce visitors to the music of the Blue Ridge area, as well as other traditional arts and crafts.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-41.mp3"
+        }
+      ]
+    },
+    {
+      "start": 332.227,
+      "end": 338.335,
+      "text": "The road also goes through part of the Cherokee Indian Reservation in North Carolina.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-42.mp3",
+      "voiceDuration": 7.316667,
+      "sentences": [
+        {
+          "text": "The road also goes through part of the Cherokee Indian Reservation in North Carolina.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-42.mp3"
+        }
+      ]
+    },
+    {
+      "start": 339.167,
+      "end": 342.472,
+      "text": "The parkway connects people to the outdoors, too.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-43.mp3",
+      "voiceDuration": 5.091667,
+      "sentences": [
+        {
+          "text": "The parkway connects people to the outdoors, too.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-43.mp3"
+        }
+      ]
+    },
+    {
+      "start": 343.367,
+      "end": 348.145,
+      "text": "There are over 900 kilometers of trails along the parkway.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-44.mp3",
+      "voiceDuration": 6.216667,
+      "sentences": [
+        {
+          "text": "There are over 900 kilometers of trails along the parkway.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-44.mp3"
+        }
+      ]
+    },
+    {
+      "start": 349.167,
+      "end": 354.445,
+      "text": "People can hike, bicycle and camp along the trails.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-45.mp3",
+      "voiceDuration": 5.516667,
+      "sentences": [
+        {
+          "text": "People can hike, bicycle and camp along the trails.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-45.mp3"
+        }
+      ]
+    },
+    {
+      "start": 355.295,
+      "end": 359.935,
+      "text": "Steven Reinhold is owner of Appalachian Adventure Company.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-46.mp3",
+      "voiceDuration": 6.066667,
+      "sentences": [
+        {
+          "text": "Steven Reinhold is owner of Appalachian Adventure Company.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-46.mp3"
+        }
+      ]
+    },
+    {
+      "start": 360.575,
+      "end": 365.215,
+      "text": "He guides people on hiking trips on the many trails along the parkway.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-47.mp3",
+      "voiceDuration": 6.566667,
+      "sentences": [
+        {
+          "text": "He guides people on hiking trips on the many trails along the parkway.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-47.mp3"
+        }
+      ]
+    },
+    {
+      "start": 366.275,
+      "end": 373.885,
+      "text": "He says one of the appeals of the road is the “ease and accessibility it gives to all kinds of people.”",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-48.mp3",
+      "voiceDuration": 9.291667,
+      "sentences": [
+        {
+          "text": "He says one of the appeals of the road is the “ease and accessibility it gives to all kinds of people.”",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-48.mp3"
+        }
+      ]
+    },
+    {
+      "start": 374.795,
+      "end": 381.655,
+      "text": "“Not everyone is willing to hike 30 or 15 miles in a day to get a great view.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-49.mp3",
+      "voiceDuration": 7.991667,
+      "sentences": [
+        {
+          "text": "“Not everyone is willing to hike 30 or 15 miles in a day to get a great view.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-49.mp3"
+        }
+      ]
+    },
+    {
+      "start": 382.115,
+      "end": 394.495,
+      "text": "The parkway gives them the ability to get out, be in nature, enjoy a sunrise or sunset, either from their car or a short distance from their car,” Reinhold said.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-50.mp3",
+      "voiceDuration": 13.016667,
+      "sentences": [
+        {
+          "text": "The parkway gives them the ability to get out, be in nature, enjoy a sunrise or sunset, either from their car or a short distance from their car,” Reinhold said.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-50.mp3"
+        }
+      ]
+    },
+    {
+      "start": 395.555,
+      "end": 405.295,
+      "text": "Reinhold says his favorite place on the Blue Ridge Parkway is Waterrock Knob, a mountain peak that stands over one thousand eight hundred meters tall.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-51.mp3",
+      "voiceDuration": 11.516667,
+      "sentences": [
+        {
+          "text": "Reinhold says his favorite place on the Blue Ridge Parkway is Waterrock Knob, a mountain peak that stands over one thousand eight hundred meters tall.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-51.mp3"
+        }
+      ]
+    },
+    {
+      "start": 406.047,
+      "end": 409.525,
+      "text": "He likes it for its beautiful views and sunsets.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-52.mp3",
+      "voiceDuration": 4.941667,
+      "sentences": [
+        {
+          "text": "He likes it for its beautiful views and sunsets.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-52.mp3"
+        }
+      ]
+    },
+    {
+      "start": 410.675,
+      "end": 417.655,
+      "text": "Reinhold says he is thankful for the parkway because it ties together all the different communities.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-53.mp3",
+      "voiceDuration": 8.491667,
+      "sentences": [
+        {
+          "text": "Reinhold says he is thankful for the parkway because it ties together all the different communities.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-53.mp3"
+        }
+      ]
+    },
+    {
+      "start": 418.295,
+      "end": 425.275,
+      "text": "He added that it would probably be too politically and economically difficult to build such a road today.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-54.mp3",
+      "voiceDuration": 8.691667,
+      "sentences": [
+        {
+          "text": "He added that it would probably be too politically and economically difficult to build such a road today.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-54.mp3"
+        }
+      ]
+    },
+    {
+      "start": 426.305,
+      "end": 430.645,
+      "text": "Knowing that helps him appreciate the Blue Ridge Parkway even more.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-55.mp3",
+      "voiceDuration": 5.541667,
+      "sentences": [
+        {
+          "text": "Knowing that helps him appreciate the Blue Ridge Parkway even more.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-55.mp3"
+        }
+      ]
+    },
+    {
+      "start": 431.465,
+      "end": 436.195,
+      "text": "“Now that we have it, we’re all just in love with it and glad that it’s here,” he said.",
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-56.mp3",
+      "voiceDuration": 6.941667,
+      "sentences": [
+        {
+          "text": "“Now that we have it, we’re all just in love with it and glad that it’s here,” he said.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-card-56.mp3"
+        }
+      ]
+    },
+    {
+      "start": 436.955,
+      "end": 440.515,
+      "text": "I’m Phil Dierking. And I’m Alice Bryant.",
+      "captionRanges": [
+        {
+          "start": 436.955,
+          "end": 438.252
+        },
+        {
+          "start": 438.845,
+          "end": 440.515
+        }
+      ],
+      "voice": "assets/catalog/voice/voice-blue-ridge-card-57.mp3",
+      "voiceDuration": 5.308333,
+      "sentences": [
+        {
+          "text": "I’m Phil Dierking.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-sentence-57-0.mp3"
+        },
+        {
+          "text": "And I’m Alice Bryant.",
+          "voice": "assets/catalog/voice/voice-blue-ridge-sentence-57-1.mp3"
+        }
+      ]
+    }
+  ]
+}

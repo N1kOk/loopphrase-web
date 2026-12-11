@@ -1,0 +1,2856 @@
+{
+  "id": "all-the-music",
+  "revision": "cc-open-minds-2022-05-04-1",
+  "parts": [
+    {
+      "start": 2.65,
+      "end": 5.955,
+      "text": "Welcome to Open Minds from Creative Commons.",
+      "sentences": [
+        {
+          "text": "Welcome to Open Minds from Creative Commons."
+        }
+      ]
+    },
+    {
+      "start": 5.955,
+      "end": 10.38,
+      "text": "I'm Ony Anukem CC's communications and campaigns manager.",
+      "sentences": [
+        {
+          "text": "I'm Ony Anukem CC's communications and campaigns manager."
+        }
+      ]
+    },
+    {
+      "start": 10.41,
+      "end": 18.875,
+      "text": "Our Open Minds podcast is a series of conversations with people working on the issues we're involved with and the subjects we're excited about.",
+      "sentences": [
+        {
+          "text": "Our Open Minds podcast is a series of conversations with people working on the issues we're involved with and the subjects we're excited about."
+        }
+      ]
+    },
+    {
+      "start": 19.145,
+      "end": 28.555,
+      "text": "Each episode we sit down with amazing guests who are working to make the internet and our global culture more open and collaborative.",
+      "sentences": [
+        {
+          "text": "Each episode we sit down with amazing guests who are working to make the internet and our global culture more open and collaborative."
+        }
+      ]
+    },
+    {
+      "start": 28.825,
+      "end": 41.15,
+      "text": "In this episode, we're joined by programmer, musician, and copyright attorney, Damien Riehl, and fellow musician and programmer, Noah Rubin—the creators of the All The Music project.",
+      "sentences": [
+        {
+          "text": "In this episode, we're joined by programmer, musician, and copyright attorney, Damien Riehl, and fellow musician and programmer, Noah Rubin—the creators of the All The Music project."
+        }
+      ]
+    },
+    {
+      "start": 41.34,
+      "end": 57.62,
+      "text": "Frustrated by accidental copyright infringement lawsuits stifling artists’ creativity, the dynamic duo teamed up to create an algorithm that would generate and save every possible melody, in order to claim the copyright,",
+      "sentences": [
+        {
+          "text": "Frustrated by accidental copyright infringement lawsuits stifling artists’ creativity, the dynamic duo teamed up to create an algorithm that would generate and save every possible melody, in order to claim the copyright,"
+        }
+      ]
+    },
+    {
+      "start": 57.62,
+      "end": 64.645,
+      "text": "and then release it again to the public domain under CC0, which means they have no rights reserved.",
+      "sentences": [
+        {
+          "text": "and then release it again to the public domain under CC0, which means they have no rights reserved."
+        }
+      ]
+    },
+    {
+      "start": 64.755,
+      "end": 74.36,
+      "text": "We dive into why they decided to take on this audacious project, how they did it, and how they're trying to help other musicians and creators.",
+      "sentences": [
+        {
+          "text": "We dive into why they decided to take on this audacious project, how they did it, and how they're trying to help other musicians and creators."
+        }
+      ]
+    },
+    {
+      "start": 76.35,
+      "end": 78.28,
+      "text": "Good to have you both.",
+      "sentences": [
+        {
+          "text": "Good to have you both."
+        }
+      ]
+    },
+    {
+      "start": 78.39,
+      "end": 87.16,
+      "text": "I thought we could just start off with you telling me a little bit about yourselves and how you met and started the All The Music project.",
+      "sentences": [
+        {
+          "text": "I thought we could just start off with you telling me a little bit about yourselves and how you met and started the All The Music project."
+        }
+      ]
+    },
+    {
+      "start": 87.35,
+      "end": 89.144,
+      "text": "Maybe I can start, and then Noah can jump in.",
+      "sentences": [
+        {
+          "text": "Maybe I can start, and then Noah can jump in."
+        }
+      ]
+    },
+    {
+      "start": 89.144,
+      "end": 96.53,
+      "text": "I've been a lawyer since 2002, a coder since 1985, though my coding expertise is not nearly as good as Noah's.",
+      "sentences": [
+        {
+          "text": "I've been a lawyer since 2002, a coder since 1985, though my coding expertise is not nearly as good as Noah's."
+        }
+      ]
+    },
+    {
+      "start": 96.53,
+      "end": 100.235,
+      "text": "So, I litigated for about 15 years and then got to know Noah through.",
+      "sentences": [
+        {
+          "text": "So, I litigated for about 15 years and then got to know Noah through."
+        }
+      ]
+    },
+    {
+      "start": 100.265,
+      "end": 103.65,
+      "text": "We both worked for the same company, a cybersecurity company called Stroz Friedberg.",
+      "sentences": [
+        {
+          "text": "We both worked for the same company, a cybersecurity company called Stroz Friedberg."
+        }
+      ]
+    },
+    {
+      "start": 103.65,
+      "end": 112.465,
+      "text": "And we were working on an engagement together, and I got to be really good friends and colleagues, and we decided that we might be able to work on a project together that might make a difference.",
+      "sentences": [
+        {
+          "text": "And we were working on an engagement together, and I got to be really good friends and colleagues, and we decided that we might be able to work on a project together that might make a difference."
+        }
+      ]
+    },
+    {
+      "start": 112.465,
+      "end": 115.732,
+      "text": "And we'll be talking about that in a bit, but I'll let Noah introduce some stuff.",
+      "sentences": [
+        {
+          "text": "And we'll be talking about that in a bit, but I'll let Noah introduce some stuff."
+        }
+      ]
+    },
+    {
+      "start": 115.732,
+      "end": 117.225,
+      "text": "Yeah. My name is Noah Rubin.",
+      "sentences": [
+        {
+          "text": "Yeah. My name is Noah Rubin."
+        }
+      ]
+    },
+    {
+      "start": 117.225,
+      "end": 125.77,
+      "text": "Like Damien said, I used to work for a company called Stroz Friedberg, got bought by Aon in 2016, and I did incident response for a while.",
+      "sentences": [
+        {
+          "text": "Like Damien said, I used to work for a company called Stroz Friedberg, got bought by Aon in 2016, and I did incident response for a while."
+        }
+      ]
+    },
+    {
+      "start": 125.88,
+      "end": 128.97,
+      "text": "Now I'm at AWS as a senior security engineer.",
+      "sentences": [
+        {
+          "text": "Now I'm at AWS as a senior security engineer."
+        }
+      ]
+    },
+    {
+      "start": 129.0,
+      "end": 133.7,
+      "text": "I like writing code, big fan of open source code, and giving things away for free.",
+      "sentences": [
+        {
+          "text": "I like writing code, big fan of open source code, and giving things away for free."
+        }
+      ]
+    },
+    {
+      "start": 133.7,
+      "end": 135.54,
+      "text": "And yeah, I've loved music my whole life.",
+      "sentences": [
+        {
+          "text": "And yeah, I've loved music my whole life."
+        }
+      ]
+    },
+    {
+      "start": 135.54,
+      "end": 137.18,
+      "text": "So this seemed like a no-brainer to me.",
+      "sentences": [
+        {
+          "text": "So this seemed like a no-brainer to me."
+        }
+      ]
+    },
+    {
+      "start": 137.18,
+      "end": 140.46,
+      "text": "And one thing that I should also mention is that both Noah and I are do-gooders.",
+      "sentences": [
+        {
+          "text": "And one thing that I should also mention is that both Noah and I are do-gooders."
+        }
+      ]
+    },
+    {
+      "start": 140.46,
+      "end": 143.26,
+      "text": "That is, we want the world to be better because of us, not worse.",
+      "sentences": [
+        {
+          "text": "That is, we want the world to be better because of us, not worse."
+        }
+      ]
+    },
+    {
+      "start": 143.26,
+      "end": 146.125,
+      "text": "So, Creative Commons plays a big part in that do gooderness.",
+      "sentences": [
+        {
+          "text": "So, Creative Commons plays a big part in that do gooderness."
+        }
+      ]
+    },
+    {
+      "start": 146.555,
+      "end": 147.885,
+      "text": "Yay. Yay.",
+      "sentences": [
+        {
+          "text": "Yay. Yay."
+        }
+      ]
+    },
+    {
+      "start": 148.075,
+      "end": 150.685,
+      "text": "You're both musicians, I understand, right?",
+      "sentences": [
+        {
+          "text": "You're both musicians, I understand, right?"
+        }
+      ]
+    },
+    {
+      "start": 150.91,
+      "end": 152.415,
+      "text": "I have a bachelor's degree in music.",
+      "sentences": [
+        {
+          "text": "I have a bachelor's degree in music."
+        }
+      ]
+    },
+    {
+      "start": 152.415,
+      "end": 156.975,
+      "text": "Yeah, so my two instruments were vocal music and instrumental music with percussion.",
+      "sentences": [
+        {
+          "text": "Yeah, so my two instruments were vocal music and instrumental music with percussion."
+        }
+      ]
+    },
+    {
+      "start": 156.975,
+      "end": 161.44,
+      "text": "And so I record and play and do lots of things, and Noah's also a great musician.",
+      "sentences": [
+        {
+          "text": "And so I record and play and do lots of things, and Noah's also a great musician."
+        }
+      ]
+    },
+    {
+      "start": 161.63,
+      "end": 163.04,
+      "text": "That's incredible.",
+      "sentences": [
+        {
+          "text": "That's incredible."
+        }
+      ]
+    },
+    {
+      "start": 163.31,
+      "end": 172.4,
+      "text": "So for those of us who are non-musical and non-technical, tell me how you would describe the All The Music project? Yeah.",
+      "sentences": [
+        {
+          "text": "So for those of us who are non-musical and non-technical, tell me how you would describe the All The Music project? Yeah."
+        }
+      ]
+    },
+    {
+      "start": 172.865,
+      "end": 177.93,
+      "text": "Maybe I can give a high-level overview, and then Noah can talk about the details of how he implemented it.",
+      "sentences": [
+        {
+          "text": "Maybe I can give a high-level overview, and then Noah can talk about the details of how he implemented it."
+        }
+      ]
+    },
+    {
+      "start": 177.93,
+      "end": 187.715,
+      "text": "But the problem that we were trying to solve is that there was a case where George Harrison had been accused of copyright infringement, where he had my sweet Lord, oh, sweet Lord,",
+      "sentences": [
+        {
+          "text": "But the problem that we were trying to solve is that there was a case where George Harrison had been accused of copyright infringement, where he had my sweet Lord, oh, sweet Lord,"
+        }
+      ]
+    },
+    {
+      "start": 187.985,
+      "end": 192.035,
+      "text": "and then he was sued for a case that was he's so fine, oh, so fine.",
+      "sentences": [
+        {
+          "text": "and then he was sued for a case that was he's so fine, oh, so fine."
+        }
+      ]
+    },
+    {
+      "start": 192.48,
+      "end": 202.53,
+      "text": "And he ultimately got dinged for $2.some million by the judge, who said, I believe you, George Harrison, that you say you've never heard that other song before, but I think you subconsciously infringed it.",
+      "sentences": [
+        {
+          "text": "And he ultimately got dinged for $2.some million by the judge, who said, I believe you, George Harrison, that you say you've never heard that other song before, but I think you subconsciously infringed it."
+        }
+      ]
+    },
+    {
+      "start": 202.56,
+      "end": 208.85,
+      "text": "I think you heard it maybe over somebody's loudspeaker, and you just subconsciously put that into your own music.",
+      "sentences": [
+        {
+          "text": "I think you heard it maybe over somebody's loudspeaker, and you just subconsciously put that into your own music."
+        }
+      ]
+    },
+    {
+      "start": 209.04,
+      "end": 215.385,
+      "text": "I heard that in law school, in the early two thousands, and that always seemed wrong, because every other aspect of law, you need to have intent.",
+      "sentences": [
+        {
+          "text": "I heard that in law school, in the early two thousands, and that always seemed wrong, because every other aspect of law, you need to have intent."
+        }
+      ]
+    },
+    {
+      "start": 215.415,
+      "end": 218.96,
+      "text": "You need to be able to say I didn't brush up against you accidentally.",
+      "sentences": [
+        {
+          "text": "You need to be able to say I didn't brush up against you accidentally."
+        }
+      ]
+    },
+    {
+      "start": 218.96,
+      "end": 220.32,
+      "text": "I punched you in the nose, right?",
+      "sentences": [
+        {
+          "text": "I punched you in the nose, right?"
+        }
+      ]
+    },
+    {
+      "start": 220.32,
+      "end": 222.825,
+      "text": "Punching is different than accidentally brushing up.",
+      "sentences": [
+        {
+          "text": "Punching is different than accidentally brushing up."
+        }
+      ]
+    },
+    {
+      "start": 223.015,
+      "end": 228.32,
+      "text": "So, when I was working in cybersecurity, it occurred to me— I knew that you could brute force passwords,",
+      "sentences": [
+        {
+          "text": "So, when I was working in cybersecurity, it occurred to me— I knew that you could brute force passwords,"
+        }
+      ]
+    },
+    {
+      "start": 228.32,
+      "end": 235.035,
+      "text": "and the way you can brute force a password is use a computer to go AAA, AAB, AAC, until it ultimately guesses your password.",
+      "sentences": [
+        {
+          "text": "and the way you can brute force a password is use a computer to go AAA, AAB, AAC, until it ultimately guesses your password."
+        }
+      ]
+    },
+    {
+      "start": 235.035,
+      "end": 236.075,
+      "text": "That's called brute forcing.",
+      "sentences": [
+        {
+          "text": "That's called brute forcing."
+        }
+      ]
+    },
+    {
+      "start": 236.075,
+      "end": 239.835,
+      "text": "And I thought, and so Noah and I after a long day on our cyber security engagement.",
+      "sentences": [
+        {
+          "text": "And I thought, and so Noah and I after a long day on our cyber security engagement."
+        }
+      ]
+    },
+    {
+      "start": 239.835,
+      "end": 241.38,
+      "text": "We were sitting in the hotel in the bar.",
+      "sentences": [
+        {
+          "text": "We were sitting in the hotel in the bar."
+        }
+      ]
+    },
+    {
+      "start": 241.41,
+      "end": 243.635,
+      "text": "And I said, Noah do you think we could brute force music?",
+      "sentences": [
+        {
+          "text": "And I said, Noah do you think we could brute force music?"
+        }
+      ]
+    },
+    {
+      "start": 243.635,
+      "end": 252.275,
+      "text": "Do you think we could go, do do do do, do do do re, do do do mi, do do do fa, until we've mathematically exhausted every melody that's ever been and every melody that ever can be.",
+      "sentences": [
+        {
+          "text": "Do you think we could go, do do do do, do do do re, do do do mi, do do do fa, until we've mathematically exhausted every melody that's ever been and every melody that ever can be."
+        }
+      ]
+    },
+    {
+      "start": 252.385,
+      "end": 258.115,
+      "text": "And I guess Noah, you can say your response, but I think there was, there was a four-letter word in there, but he answered affirmatively.",
+      "sentences": [
+        {
+          "text": "And I guess Noah, you can say your response, but I think there was, there was a four-letter word in there, but he answered affirmatively."
+        }
+      ]
+    },
+    {
+      "start": 258.865,
+      "end": 259.235,
+      "text": "Yeah.",
+      "sentences": [
+        {
+          "text": "Yeah."
+        }
+      ]
+    },
+    {
+      "start": 259.265,
+      "end": 263.25,
+      "text": "I'm always interested in using code to solve interesting problems.",
+      "sentences": [
+        {
+          "text": "I'm always interested in using code to solve interesting problems."
+        }
+      ]
+    },
+    {
+      "start": 263.25,
+      "end": 270.55,
+      "text": "I'm not much of a- I don't necessarily like writing code just for the sake of writing code, like to solve interesting problems. And this sounded super fun.",
+      "sentences": [
+        {
+          "text": "I'm not much of a- I don't necessarily like writing code just for the sake of writing code, like to solve interesting problems. And this sounded super fun."
+        }
+      ]
+    },
+    {
+      "start": 270.553,
+      "end": 273.185,
+      "text": "At the time I didn't think it would be that hard to do.",
+      "sentences": [
+        {
+          "text": "At the time I didn't think it would be that hard to do."
+        }
+      ]
+    },
+    {
+      "start": 273.185,
+      "end": 278.55,
+      "text": "It turned out to be a little more time intensive than I anticipated, but it sounded super interesting so I was all for it.",
+      "sentences": [
+        {
+          "text": "It turned out to be a little more time intensive than I anticipated, but it sounded super interesting so I was all for it."
+        }
+      ]
+    },
+    {
+      "start": 278.66,
+      "end": 289.19,
+      "text": "And really the problem that we ultimately solved on that subconscious infringement was to maybe you know, at this point we've made between 200 and 400 billion melodies depending on how you count them.",
+      "sentences": [
+        {
+          "text": "And really the problem that we ultimately solved on that subconscious infringement was to maybe you know, at this point we've made between 200 and 400 billion melodies depending on how you count them."
+        }
+      ]
+    },
+    {
+      "start": 289.395,
+      "end": 291.765,
+      "text": "And so one argument is that we've.",
+      "sentences": [
+        {
+          "text": "And so one argument is that we've."
+        }
+      ]
+    },
+    {
+      "start": 291.795,
+      "end": 295.02,
+      "text": "We've coded them all placed them on a disc.",
+      "sentences": [
+        {
+          "text": "We've coded them all placed them on a disc."
+        }
+      ]
+    },
+    {
+      "start": 295.02,
+      "end": 301.96,
+      "text": "As soon as they're placed on a disc under the copyright law, under the Berne Convention, they're copyrighted automatically, as soon as they hit the disc.",
+      "sentences": [
+        {
+          "text": "As soon as they're placed on a disc under the copyright law, under the Berne Convention, they're copyrighted automatically, as soon as they hit the disc."
+        }
+      ]
+    },
+    {
+      "start": 301.96,
+      "end": 305.1,
+      "text": "So we've copyrighted between 200 and 400 billion melodies.",
+      "sentences": [
+        {
+          "text": "So we've copyrighted between 200 and 400 billion melodies."
+        }
+      ]
+    },
+    {
+      "start": 305.1,
+      "end": 311.535,
+      "text": "And then we've used Creative Commons Zero to be able to say, this is a public domain, at least we have dedicated this to the public domain.",
+      "sentences": [
+        {
+          "text": "And then we've used Creative Commons Zero to be able to say, this is a public domain, at least we have dedicated this to the public domain."
+        }
+      ]
+    },
+    {
+      "start": 311.535,
+      "end": 315.255,
+      "text": "Of course, anything that we have copyright to, we dedicate to the public domain.",
+      "sentences": [
+        {
+          "text": "Of course, anything that we have copyright to, we dedicate to the public domain."
+        }
+      ]
+    },
+    {
+      "start": 315.255,
+      "end": 320.44,
+      "text": "We can't necessarily dedicate to the public domain other people's works that we don't have control over.",
+      "sentences": [
+        {
+          "text": "We can't necessarily dedicate to the public domain other people's works that we don't have control over."
+        }
+      ]
+    },
+    {
+      "start": 320.71,
+      "end": 329.175,
+      "text": "But that is a fuzzy aspect because, you know, if we happen, as we brute force across them, we happen to, you have also done a popular melody.",
+      "sentences": [
+        {
+          "text": "But that is a fuzzy aspect because, you know, if we happen, as we brute force across them, we happen to, you have also done a popular melody."
+        }
+      ]
+    },
+    {
+      "start": 329.205,
+      "end": 334.23,
+      "text": "There is a big question as to the copyrightability of that melody, is it Creative Commons Zero.",
+      "sentences": [
+        {
+          "text": "There is a big question as to the copyrightability of that melody, is it Creative Commons Zero."
+        }
+      ]
+    },
+    {
+      "start": 334.23,
+      "end": 335.575,
+      "text": "Did they still have copyright in it?",
+      "sentences": [
+        {
+          "text": "Did they still have copyright in it?"
+        }
+      ]
+    },
+    {
+      "start": 335.925,
+      "end": 337.63,
+      "text": "That is an open question anyway.",
+      "sentences": [
+        {
+          "text": "That is an open question anyway."
+        }
+      ]
+    },
+    {
+      "start": 337.63,
+      "end": 342.59,
+      "text": "So, Creative Commons was a very important way that we could be able to solve the problem.",
+      "sentences": [
+        {
+          "text": "So, Creative Commons was a very important way that we could be able to solve the problem."
+        }
+      ]
+    },
+    {
+      "start": 342.59,
+      "end": 345.772,
+      "text": "That was the George Harrison problem—subconscious infringement.",
+      "sentences": [
+        {
+          "text": "That was the George Harrison problem—subconscious infringement."
+        }
+      ]
+    },
+    {
+      "start": 346.08,
+      "end": 348.45,
+      "text": "Okay, well, let's stay on that vein.",
+      "sentences": [
+        {
+          "text": "Okay, well, let's stay on that vein."
+        }
+      ]
+    },
+    {
+      "start": 348.72,
+      "end": 354.13,
+      "text": "So this started off as an idea that kind of came together very organically.",
+      "sentences": [
+        {
+          "text": "So this started off as an idea that kind of came together very organically."
+        }
+      ]
+    },
+    {
+      "start": 354.88,
+      "end": 357.65,
+      "text": "What was the development process like?",
+      "sentences": [
+        {
+          "text": "What was the development process like?"
+        }
+      ]
+    },
+    {
+      "start": 357.76,
+      "end": 362.53,
+      "text": "And what were some of the challenges, hurdles that you had to cross along the way?",
+      "sentences": [
+        {
+          "text": "And what were some of the challenges, hurdles that you had to cross along the way?"
+        }
+      ]
+    },
+    {
+      "start": 363.955,
+      "end": 369.285,
+      "text": "So, sort of like any software project, you have requirements that you need to gather.",
+      "sentences": [
+        {
+          "text": "So, sort of like any software project, you have requirements that you need to gather."
+        }
+      ]
+    },
+    {
+      "start": 369.395,
+      "end": 371.525,
+      "text": "And I had a lot of learning to do.",
+      "sentences": [
+        {
+          "text": "And I had a lot of learning to do."
+        }
+      ]
+    },
+    {
+      "start": 371.795,
+      "end": 376.02,
+      "text": "I didn't know much about music theory forgot everything I learned at school.",
+      "sentences": [
+        {
+          "text": "I didn't know much about music theory forgot everything I learned at school."
+        }
+      ]
+    },
+    {
+      "start": 376.02,
+      "end": 383.205,
+      "text": "So I had to re-learn a bunch from Damien and we talked for a long time, many hours about what the goal of the project was,",
+      "sentences": [
+        {
+          "text": "So I had to re-learn a bunch from Damien and we talked for a long time, many hours about what the goal of the project was,"
+        }
+      ]
+    },
+    {
+      "start": 383.47,
+      "end": 387.84,
+      "text": "making sure that whatever we were going to do was in line with what we actually wanted to do because.",
+      "sentences": [
+        {
+          "text": "making sure that whatever we were going to do was in line with what we actually wanted to do because."
+        }
+      ]
+    },
+    {
+      "start": 388.11,
+      "end": 391.68,
+      "text": "We didn't want to screw anyone over just to solve a cool technical problem.",
+      "sentences": [
+        {
+          "text": "We didn't want to screw anyone over just to solve a cool technical problem."
+        }
+      ]
+    },
+    {
+      "start": 391.71,
+      "end": 403.295,
+      "text": "So it was really gathering requirements, prototyping, and then going back and forth that Damien in an iterative process to make sure that what I was actually producing is accurate and what we want to be doing.",
+      "sentences": [
+        {
+          "text": "So it was really gathering requirements, prototyping, and then going back and forth that Damien in an iterative process to make sure that what I was actually producing is accurate and what we want to be doing."
+        }
+      ]
+    },
+    {
+      "start": 403.325,
+      "end": 405.19,
+      "text": "So we prototyped a lot in Python.",
+      "sentences": [
+        {
+          "text": "So we prototyped a lot in Python."
+        }
+      ]
+    },
+    {
+      "start": 405.19,
+      "end": 409.87,
+      "text": "Python was critical to the process, and then we realized we needed higher throughput.",
+      "sentences": [
+        {
+          "text": "Python was critical to the process, and then we realized we needed higher throughput."
+        }
+      ]
+    },
+    {
+      "start": 409.87,
+      "end": 412.575,
+      "text": "So we switched to Rust, which I'm a huge fan of.",
+      "sentences": [
+        {
+          "text": "So we switched to Rust, which I'm a huge fan of."
+        }
+      ]
+    },
+    {
+      "start": 412.765,
+      "end": 415.215,
+      "text": "And the eventual implementation was in Rust.",
+      "sentences": [
+        {
+          "text": "And the eventual implementation was in Rust."
+        }
+      ]
+    },
+    {
+      "start": 415.245,
+      "end": 420.175,
+      "text": "And the types of requirements that Noah is talking about is when you think about how many melodies we were creating,",
+      "sentences": [
+        {
+          "text": "And the types of requirements that Noah is talking about is when you think about how many melodies we were creating,"
+        }
+      ]
+    },
+    {
+      "start": 420.4,
+      "end": 427.945,
+      "text": "part of it is the number of pitches the do re mi fa so la ti do and then how many notes repeated 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, right?",
+      "sentences": [
+        {
+          "text": "part of it is the number of pitches the do re mi fa so la ti do and then how many notes repeated 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, right?"
+        }
+      ]
+    },
+    {
+      "start": 427.945,
+      "end": 429.73,
+      "text": "How many repeated notes do you do?",
+      "sentences": [
+        {
+          "text": "How many repeated notes do you do?"
+        }
+      ]
+    },
+    {
+      "start": 429.92,
+      "end": 433.305,
+      "text": "So, the initial requirements, I thought maybe we could do the entire piano.",
+      "sentences": [
+        {
+          "text": "So, the initial requirements, I thought maybe we could do the entire piano."
+        }
+      ]
+    },
+    {
+      "start": 433.305,
+      "end": 439.01,
+      "text": "But then we figured out that 88 keys is computationally very absurdly complicated.",
+      "sentences": [
+        {
+          "text": "But then we figured out that 88 keys is computationally very absurdly complicated."
+        }
+      ]
+    },
+    {
+      "start": 439.04,
+      "end": 446.04,
+      "text": "And, but then we thought you know, popular music, which is the thing we were focused on, we didn't want to focus on jazz or classical music",
+      "sentences": [
+        {
+          "text": "And, but then we thought you know, popular music, which is the thing we were focused on, we didn't want to focus on jazz or classical music"
+        }
+      ]
+    },
+    {
+      "start": 446.04,
+      "end": 449.585,
+      "text": "because nobody sues over jazz or classical music cause it doesn't make any money.",
+      "sentences": [
+        {
+          "text": "because nobody sues over jazz or classical music cause it doesn't make any money."
+        }
+      ]
+    },
+    {
+      "start": 449.775,
+      "end": 451.425,
+      "text": "The only thing that makes money is popular.",
+      "sentences": [
+        {
+          "text": "The only thing that makes money is popular."
+        }
+      ]
+    },
+    {
+      "start": 451.695,
+      "end": 461.915,
+      "text": "And popular music generally focuses on the diatonic scale, the do re mi fa so la ti do and so our first dataset was those eight pitches that I just said, and then repeated 12 times.",
+      "sentences": [
+        {
+          "text": "And popular music generally focuses on the diatonic scale, the do re mi fa so la ti do and so our first dataset was those eight pitches that I just said, and then repeated 12 times."
+        }
+      ]
+    },
+    {
+      "start": 461.915,
+      "end": 466.977,
+      "text": "And then the next data set that we created was the minor scale do re mi fa so la ti do.",
+      "sentences": [
+        {
+          "text": "And then the next data set that we created was the minor scale do re mi fa so la ti do."
+        }
+      ]
+    },
+    {
+      "start": 466.977,
+      "end": 471.155,
+      "text": "And then the next data set that we created was both the black notes and the white notes.",
+      "sentences": [
+        {
+          "text": "And then the next data set that we created was both the black notes and the white notes."
+        }
+      ]
+    },
+    {
+      "start": 471.155,
+      "end": 475.54,
+      "text": "That is the chromatic scale , which did cover jazz, which did cover classical music.",
+      "sentences": [
+        {
+          "text": "That is the chromatic scale , which did cover jazz, which did cover classical music."
+        }
+      ]
+    },
+    {
+      "start": 475.73,
+      "end": 479.99,
+      "text": "And then after that, some people said, you know, you're not including rhythm. You should include rhythm.",
+      "sentences": [
+        {
+          "text": "And then after that, some people said, you know, you're not including rhythm. You should include rhythm."
+        }
+      ]
+    },
+    {
+      "start": 479.99,
+      "end": 485.415,
+      "text": "So then we added a silent note to be able to essentially create rhythm where, where there wasn't any before.",
+      "sentences": [
+        {
+          "text": "So then we added a silent note to be able to essentially create rhythm where, where there wasn't any before."
+        }
+      ]
+    },
+    {
+      "start": 485.525,
+      "end": 494.615,
+      "text": "So really those are Noah and I working through those iterations on what makes sense from a musicological standpoint and then how we can implement that technically.",
+      "sentences": [
+        {
+          "text": "So really those are Noah and I working through those iterations on what makes sense from a musicological standpoint and then how we can implement that technically."
+        }
+      ]
+    },
+    {
+      "start": 494.645,
+      "end": 502.09,
+      "text": "And all of that was demonstrating that music largely is just math and it's just plowing through all those combinatorial iterations of those things.",
+      "sentences": [
+        {
+          "text": "And all of that was demonstrating that music largely is just math and it's just plowing through all those combinatorial iterations of those things."
+        }
+      ]
+    },
+    {
+      "start": 502.36,
+      "end": 513.37,
+      "text": "So the project's been up and running for some time now, I'm wondering if you can talk a bit about some of the wins that you've had, the positive feedback you've received. Yeah tell me.",
+      "sentences": [
+        {
+          "text": "So the project's been up and running for some time now, I'm wondering if you can talk a bit about some of the wins that you've had, the positive feedback you've received. Yeah tell me."
+        }
+      ]
+    },
+    {
+      "start": 513.72,
+      "end": 520.26,
+      "text": "Yeah, I'd be happy to, I'm going to talk about some of the wins and then I will talk also about the Creative Commons Zero and the important aspect of Creative Commons Zero.",
+      "sentences": [
+        {
+          "text": "Yeah, I'd be happy to, I'm going to talk about some of the wins and then I will talk also about the Creative Commons Zero and the important aspect of Creative Commons Zero."
+        }
+      ]
+    },
+    {
+      "start": 520.26,
+      "end": 525.125,
+      "text": "The good news on the wins side, on the legal aspect of it. It's before my talk.",
+      "sentences": [
+        {
+          "text": "The good news on the wins side, on the legal aspect of it. It's before my talk."
+        }
+      ]
+    },
+    {
+      "start": 525.155,
+      "end": 535.1,
+      "text": "And one of the reasons I created the talk and created the All The Music project with Noah is because before this, everybody lost because essentially every defendant had to prove a negative.",
+      "sentences": [
+        {
+          "text": "And one of the reasons I created the talk and created the All The Music project with Noah is because before this, everybody lost because essentially every defendant had to prove a negative."
+        }
+      ]
+    },
+    {
+      "start": 535.1,
+      "end": 542.6,
+      "text": "I, as a defendant, have to prove that I've never heard your song and philosophically anyone, everyone knows that proving a negative is impossible.",
+      "sentences": [
+        {
+          "text": "I, as a defendant, have to prove that I've never heard your song and philosophically anyone, everyone knows that proving a negative is impossible."
+        }
+      ]
+    },
+    {
+      "start": 543.43,
+      "end": 547.335,
+      "text": "I can not, I can't prove that I've never heard that song on the supermarket loudspeaker.",
+      "sentences": [
+        {
+          "text": "I can not, I can't prove that I've never heard that song on the supermarket loudspeaker."
+        }
+      ]
+    },
+    {
+      "start": 547.335,
+      "end": 551.4,
+      "text": "I can't prove that my friend of mine didn't hold their phone up to me and say, listen to this cool song.",
+      "sentences": [
+        {
+          "text": "I can't prove that my friend of mine didn't hold their phone up to me and say, listen to this cool song."
+        }
+      ]
+    },
+    {
+      "start": 551.47,
+      "end": 555.855,
+      "text": "It's as soon as the song is popular enough then the defendant always loses.",
+      "sentences": [
+        {
+          "text": "It's as soon as the song is popular enough then the defendant always loses."
+        }
+      ]
+    },
+    {
+      "start": 555.855,
+      "end": 557.64,
+      "text": "That was the case before our talk.",
+      "sentences": [
+        {
+          "text": "That was the case before our talk."
+        }
+      ]
+    },
+    {
+      "start": 557.91,
+      "end": 565.63,
+      "text": "And the reason for that is that under copyright law, and of course, Creative Commons listeners are very familiar with copyright law to be able to show copyright infringement.",
+      "sentences": [
+        {
+          "text": "And the reason for that is that under copyright law, and of course, Creative Commons listeners are very familiar with copyright law to be able to show copyright infringement."
+        }
+      ]
+    },
+    {
+      "start": 565.63,
+      "end": 566.655,
+      "text": "You have to show three things.",
+      "sentences": [
+        {
+          "text": "You have to show three things."
+        }
+      ]
+    },
+    {
+      "start": 566.765,
+      "end": 571.27,
+      "text": "I think number one is show that is copyrightable in the first place. Is it protectable?",
+      "sentences": [
+        {
+          "text": "I think number one is show that is copyrightable in the first place. Is it protectable?"
+        }
+      ]
+    },
+    {
+      "start": 571.27,
+      "end": 573.535,
+      "text": "Is question number one, question number two.",
+      "sentences": [
+        {
+          "text": "Is question number one, question number two."
+        }
+      ]
+    },
+    {
+      "start": 573.965,
+      "end": 580.125,
+      "text": "Did you have access to the thing that is, did the second person have access to the first thing? Question number three.",
+      "sentences": [
+        {
+          "text": "Did you have access to the thing that is, did the second person have access to the first thing? Question number three."
+        }
+      ]
+    },
+    {
+      "start": 580.125,
+      "end": 583.27,
+      "text": "Is there substantial similarity between the two?",
+      "sentences": [
+        {
+          "text": "Is there substantial similarity between the two?"
+        }
+      ]
+    },
+    {
+      "start": 583.46,
+      "end": 589.11,
+      "text": "So question number one, originality question number two, access question number three, substantial similarity.",
+      "sentences": [
+        {
+          "text": "So question number one, originality question number two, access question number three, substantial similarity."
+        }
+      ]
+    },
+    {
+      "start": 589.3,
+      "end": 595.03,
+      "text": "Every defendant before us focused on the second to that is did they have access? Was it substantially similar?",
+      "sentences": [
+        {
+          "text": "Every defendant before us focused on the second to that is did they have access? Was it substantially similar?"
+        }
+      ]
+    },
+    {
+      "start": 595.06,
+      "end": 597.097,
+      "text": "They didn't focus on question number 1.",
+      "sentences": [
+        {
+          "text": "They didn't focus on question number 1."
+        }
+      ]
+    },
+    {
+      "start": 597.195,
+      "end": 599.405,
+      "text": "Is it, or is it copyrightable in the first place?",
+      "sentences": [
+        {
+          "text": "Is it, or is it copyrightable in the first place?"
+        }
+      ]
+    },
+    {
+      "start": 599.435,
+      "end": 601.325,
+      "text": "Is it protectable in the first place?",
+      "sentences": [
+        {
+          "text": "Is it protectable in the first place?"
+        }
+      ]
+    },
+    {
+      "start": 601.595,
+      "end": 609.005,
+      "text": "And so, when you all of the, you know, all the news articles you say is they play them side by side and say, boy, don't those sound similar? That's question number three. Right?",
+      "sentences": [
+        {
+          "text": "And so, when you all of the, you know, all the news articles you say is they play them side by side and say, boy, don't those sound similar? That's question number three. Right?"
+        }
+      ]
+    },
+    {
+      "start": 609.515,
+      "end": 613.085,
+      "text": "And then they really kind of gloss over number two was their access.",
+      "sentences": [
+        {
+          "text": "And then they really kind of gloss over number two was their access."
+        }
+      ]
+    },
+    {
+      "start": 613.195,
+      "end": 615.645,
+      "text": "And but all of the cases focused on those two.",
+      "sentences": [
+        {
+          "text": "And but all of the cases focused on those two."
+        }
+      ]
+    },
+    {
+      "start": 616.07,
+      "end": 618.315,
+      "text": "My Ted talk and, and Noah's and my project.",
+      "sentences": [
+        {
+          "text": "My Ted talk and, and Noah's and my project."
+        }
+      ]
+    },
+    {
+      "start": 618.315,
+      "end": 620.04,
+      "text": "So maybe we should look at number one.",
+      "sentences": [
+        {
+          "text": "So maybe we should look at number one."
+        }
+      ]
+    },
+    {
+      "start": 620.39,
+      "end": 631.48,
+      "text": "Maybe we should look at whether these melodies are copyrightable in the first place, because the machine that Noah has spit out at 300,000 melodies per second, should we give that to any one person?",
+      "sentences": [
+        {
+          "text": "Maybe we should look at whether these melodies are copyrightable in the first place, because the machine that Noah has spit out at 300,000 melodies per second, should we give that to any one person?"
+        }
+      ]
+    },
+    {
+      "start": 631.67,
+      "end": 640.675,
+      "text": "For the life of the author, a monopoly for the life of that author, plus 70 years on top of that, or should we instead say maybe those things that he's,",
+      "sentences": [
+        {
+          "text": "For the life of the author, a monopoly for the life of that author, plus 70 years on top of that, or should we instead say maybe those things that he's,"
+        }
+      ]
+    },
+    {
+      "start": 640.705,
+      "end": 645.635,
+      "text": "that Noah's machine spit out at 300,000 melodies per second, maybe those are just the building blocks of music.",
+      "sentences": [
+        {
+          "text": "that Noah's machine spit out at 300,000 melodies per second, maybe those are just the building blocks of music."
+        }
+      ]
+    },
+    {
+      "start": 645.745,
+      "end": 651.235,
+      "text": "Maybe everybody needs those in a commons to be able to be able to use, to be able to just save music.",
+      "sentences": [
+        {
+          "text": "Maybe everybody needs those in a commons to be able to be able to use, to be able to just save music."
+        }
+      ]
+    },
+    {
+      "start": 651.265,
+      "end": 658.435,
+      "text": "Because if we give a monopoly to any one person for their life, plus 70 years for these building blocks, we're going to run out of open spaces.",
+      "sentences": [
+        {
+          "text": "Because if we give a monopoly to any one person for their life, plus 70 years for these building blocks, we're going to run out of open spaces."
+        }
+      ]
+    },
+    {
+      "start": 658.44,
+      "end": 665.105,
+      "text": "We're not going to be able to make music anymore because essentially the baby boomers are going to have a monopoly on these things for the next hundred years.",
+      "sentences": [
+        {
+          "text": "We're not going to be able to make music anymore because essentially the baby boomers are going to have a monopoly on these things for the next hundred years."
+        }
+      ]
+    },
+    {
+      "start": 665.105,
+      "end": 673.05,
+      "text": "So anyway, that's why we dedicated them to the Creative Commons Zero to be able to say these should be in the comments and arguably they are, have always been in the comments,",
+      "sentences": [
+        {
+          "text": "So anyway, that's why we dedicated them to the Creative Commons Zero to be able to say these should be in the comments and arguably they are, have always been in the comments,"
+        }
+      ]
+    },
+    {
+      "start": 673.08,
+      "end": 674.81,
+      "text": "but they should be in the commons forevermore.",
+      "sentences": [
+        {
+          "text": "but they should be in the commons forevermore."
+        }
+      ]
+    },
+    {
+      "start": 674.84,
+      "end": 676.89,
+      "text": "So anyway, before my talk, everybody.",
+      "sentences": [
+        {
+          "text": "So anyway, before my talk, everybody."
+        }
+      ]
+    },
+    {
+      "start": 677.555,
+      "end": 687.925,
+      "text": "After my talk, my talk was in August of 2019, it was released to the public by YouTube in January 30th, I think of 2020. Right.",
+      "sentences": [
+        {
+          "text": "After my talk, my talk was in August of 2019, it was released to the public by YouTube in January 30th, I think of 2020. Right."
+        }
+      ]
+    },
+    {
+      "start": 687.955,
+      "end": 697.535,
+      "text": "Like, two months after that Led Zeppelin ninth circuit didn't focus on question two or three, like all the others but focused on number one, like I argued in my Ted talk saying, is this original?",
+      "sentences": [
+        {
+          "text": "Like, two months after that Led Zeppelin ninth circuit didn't focus on question two or three, like all the others but focused on number one, like I argued in my Ted talk saying, is this original?"
+        }
+      ]
+    },
+    {
+      "start": 697.535,
+      "end": 707.795,
+      "text": "And the answer is no in the Stairway to Heaven case. They said, this is not original, therefore not copyrightable. A month after that, the Katy Perry district court case focused on number one, saying this is not original.",
+      "sentences": [
+        {
+          "text": "And the answer is no in the Stairway to Heaven case. They said, this is not original, therefore not copyrightable. A month after that, the Katy Perry district court case focused on number one, saying this is not original."
+        }
+      ]
+    },
+    {
+      "start": 707.795,
+      "end": 708.8,
+      "text": "This is not original.",
+      "sentences": [
+        {
+          "text": "This is not original."
+        }
+      ]
+    },
+    {
+      "start": 708.83,
+      "end": 710.88,
+      "text": "We don't even have to worry about number two or three.",
+      "sentences": [
+        {
+          "text": "We don't even have to worry about number two or three."
+        }
+      ]
+    },
+    {
+      "start": 711.31,
+      "end": 720.255,
+      "text": "And then more recently in this past month the ninth circuit affirmed that district court case, the Katy Perry case saying that's right. It is not original. Therefore you can't go forward.",
+      "sentences": [
+        {
+          "text": "And then more recently in this past month the ninth circuit affirmed that district court case, the Katy Perry case saying that's right. It is not original. Therefore you can't go forward."
+        }
+      ]
+    },
+    {
+      "start": 720.365,
+      "end": 727.295,
+      "text": "And then more recently the Ed Sheeran case in the UK on had the same thing, he, and he actually cribbed some language from my TEDx talk.",
+      "sentences": [
+        {
+          "text": "And then more recently the Ed Sheeran case in the UK on had the same thing, he, and he actually cribbed some language from my TEDx talk."
+        }
+      ]
+    },
+    {
+      "start": 727.805,
+      "end": 734.51,
+      "text": "Correlation is not causation, but he, in my, in my Ted talk, I say there are only so many notes and we're running out and he said in his public statement,",
+      "sentences": [
+        {
+          "text": "Correlation is not causation, but he, in my, in my Ted talk, I say there are only so many notes and we're running out and he said in his public statement,"
+        }
+      ]
+    },
+    {
+      "start": 734.51,
+      "end": 736.167,
+      "text": "there are only so many notes and we're running out.",
+      "sentences": [
+        {
+          "text": "there are only so many notes and we're running out."
+        }
+      ]
+    },
+    {
+      "start": 736.167,
+      "end": 740.77,
+      "text": "So anyway, correlation is not causation, but I'd like to think that our talk, which has been seen well over,",
+      "sentences": [
+        {
+          "text": "So anyway, correlation is not causation, but I'd like to think that our talk, which has been seen well over,"
+        }
+      ]
+    },
+    {
+      "start": 740.96,
+      "end": 750.37,
+      "text": "I think about 2 million times at this point that maybe a judicial law clerk or a judge, or some lawyers that are litigating things, things may be used. Our project is inspiration.",
+      "sentences": [
+        {
+          "text": "I think about 2 million times at this point that maybe a judicial law clerk or a judge, or some lawyers that are litigating things, things may be used. Our project is inspiration."
+        }
+      ]
+    },
+    {
+      "start": 751.28,
+      "end": 752.69,
+      "text": "Well, that's incredible.",
+      "sentences": [
+        {
+          "text": "Well, that's incredible."
+        }
+      ]
+    },
+    {
+      "start": 752.72,
+      "end": 759.785,
+      "text": "And it's great to see that it's definitely opened up a conversation and is, you know, causing some change.",
+      "sentences": [
+        {
+          "text": "And it's great to see that it's definitely opened up a conversation and is, you know, causing some change."
+        }
+      ]
+    },
+    {
+      "start": 760.135,
+      "end": 773.865,
+      "text": "I guess moving into copyright a bit more, what legislative changes would you like to see to really address the issues around accidental infringement moving forward?",
+      "sentences": [
+        {
+          "text": "I guess moving into copyright a bit more, what legislative changes would you like to see to really address the issues around accidental infringement moving forward?"
+        }
+      ]
+    },
+    {
+      "start": 774.37,
+      "end": 779.435,
+      "text": "I think one legislative change that the Creative Commons has done a really good job with doing is Creative Commons Zero.",
+      "sentences": [
+        {
+          "text": "I think one legislative change that the Creative Commons has done a really good job with doing is Creative Commons Zero."
+        }
+      ]
+    },
+    {
+      "start": 779.435,
+      "end": 789.835,
+      "text": "I've spoken with a lot of folks, lawyers and copyright scholars, that really focus on copyright law, and they say that there's an open question as to whether one can dedicate something to the public domain.",
+      "sentences": [
+        {
+          "text": "I've spoken with a lot of folks, lawyers and copyright scholars, that really focus on copyright law, and they say that there's an open question as to whether one can dedicate something to the public domain."
+        }
+      ]
+    },
+    {
+      "start": 789.835,
+      "end": 792.795,
+      "text": "Is it even possible to dedicate under Creative Commons Zero?",
+      "sentences": [
+        {
+          "text": "Is it even possible to dedicate under Creative Commons Zero?"
+        }
+      ]
+    },
+    {
+      "start": 792.795,
+      "end": 800.41,
+      "text": "So I would like for essentially a licensing Creative Commons Zero to turn into a legislative, for the Congress, to be able to say, yes, you can do this.",
+      "sentences": [
+        {
+          "text": "So I would like for essentially a licensing Creative Commons Zero to turn into a legislative, for the Congress, to be able to say, yes, you can do this."
+        }
+      ]
+    },
+    {
+      "start": 800.41,
+      "end": 804.49,
+      "text": "This is something you are permitted to do, because you know, Noah and I are do-gooders.",
+      "sentences": [
+        {
+          "text": "This is something you are permitted to do, because you know, Noah and I are do-gooders."
+        }
+      ]
+    },
+    {
+      "start": 804.49,
+      "end": 806.95,
+      "text": "And I know that lots of Creative Commons listeners are do-gooders.",
+      "sentences": [
+        {
+          "text": "And I know that lots of Creative Commons listeners are do-gooders."
+        }
+      ]
+    },
+    {
+      "start": 806.95,
+      "end": 812.915,
+      "text": "We want to be able to dedicate things for remixing for doing things, without having any credit, for them to do what they want.",
+      "sentences": [
+        {
+          "text": "We want to be able to dedicate things for remixing for doing things, without having any credit, for them to do what they want."
+        }
+      ]
+    },
+    {
+      "start": 812.945,
+      "end": 820.905,
+      "text": "I would love for that kind of question that is in the minds of scholars to be taken care of by legislation by statutes, saying, yes, you can give it up to the public domain.",
+      "sentences": [
+        {
+          "text": "I would love for that kind of question that is in the minds of scholars to be taken care of by legislation by statutes, saying, yes, you can give it up to the public domain."
+        }
+      ]
+    },
+    {
+      "start": 820.905,
+      "end": 823.585,
+      "text": "And then to the other, there's two ways to make law.",
+      "sentences": [
+        {
+          "text": "And then to the other, there's two ways to make law."
+        }
+      ]
+    },
+    {
+      "start": 823.585,
+      "end": 826.465,
+      "text": "There's the legislative way, and then there's the case law way.",
+      "sentences": [
+        {
+          "text": "There's the legislative way, and then there's the case law way."
+        }
+      ]
+    },
+    {
+      "start": 826.465,
+      "end": 832.93,
+      "text": "And I think we are certainly on a trend with the cases I mentioned earlier, the Katy Perry case and the Led Zeppelin case, and the Ed Sheeran case,",
+      "sentences": [
+        {
+          "text": "And I think we are certainly on a trend with the cases I mentioned earlier, the Katy Perry case and the Led Zeppelin case, and the Ed Sheeran case,"
+        }
+      ]
+    },
+    {
+      "start": 832.96,
+      "end": 839.64,
+      "text": "to be able to say that certainly short melodies are not copyrightable that they are mere building blocks upon which everyone should be able to build.",
+      "sentences": [
+        {
+          "text": "to be able to say that certainly short melodies are not copyrightable that they are mere building blocks upon which everyone should be able to build."
+        }
+      ]
+    },
+    {
+      "start": 839.64,
+      "end": 845.905,
+      "text": "So I would say that if the cases continue to be on the winning streak that they have been, maybe we don't need legislation.",
+      "sentences": [
+        {
+          "text": "So I would say that if the cases continue to be on the winning streak that they have been, maybe we don't need legislation."
+        }
+      ]
+    },
+    {
+      "start": 845.935,
+      "end": 847.985,
+      "text": "Maybe the case law will be good enough.",
+      "sentences": [
+        {
+          "text": "Maybe the case law will be good enough."
+        }
+      ]
+    },
+    {
+      "start": 848.175,
+      "end": 857.715,
+      "text": "And the biggest thing that we want to be able to inhibit is plaintiff's lawyers, that is lawyers representing, I would say opportunistic plaintiffs who are, you know,",
+      "sentences": [
+        {
+          "text": "And the biggest thing that we want to be able to inhibit is plaintiff's lawyers, that is lawyers representing, I would say opportunistic plaintiffs who are, you know,"
+        }
+      ]
+    },
+    {
+      "start": 857.715,
+      "end": 866.155,
+      "text": "maybe weren't as popular as they would like to be, and sued Katy Perry, for example Flame, nobody knows who Flame is, but he tried to get $2.7 million out of her. Right.",
+      "sentences": [
+        {
+          "text": "maybe weren't as popular as they would like to be, and sued Katy Perry, for example Flame, nobody knows who Flame is, but he tried to get $2.7 million out of her. Right."
+        }
+      ]
+    },
+    {
+      "start": 866.155,
+      "end": 874.1,
+      "text": "I understand that a lot of these cases, I don't know about Flame in particular, but I understand a lot of these you stole my melody lawsuits are taken by lawyers on contingency.",
+      "sentences": [
+        {
+          "text": "I understand that a lot of these cases, I don't know about Flame in particular, but I understand a lot of these you stole my melody lawsuits are taken by lawyers on contingency."
+        }
+      ]
+    },
+    {
+      "start": 874.325,
+      "end": 876.99,
+      "text": "And what that means is that the clients don't pay the lawyer.",
+      "sentences": [
+        {
+          "text": "And what that means is that the clients don't pay the lawyer."
+        }
+      ]
+    },
+    {
+      "start": 876.99,
+      "end": 881.79,
+      "text": "The way the lawyer gets paid is that if they, the lawyer, gets a recovery, they get a percentage of the recovery.",
+      "sentences": [
+        {
+          "text": "The way the lawyer gets paid is that if they, the lawyer, gets a recovery, they get a percentage of the recovery."
+        }
+      ]
+    },
+    {
+      "start": 881.79,
+      "end": 886.855,
+      "text": "So I, as a lawyer, if I'm going to take something on contingency, I've got to be pretty sure that it's going to win.",
+      "sentences": [
+        {
+          "text": "So I, as a lawyer, if I'm going to take something on contingency, I've got to be pretty sure that it's going to win."
+        }
+      ]
+    },
+    {
+      "start": 886.965,
+      "end": 889.655,
+      "text": "And if it's not certain, I'm probably not gonna take it.",
+      "sentences": [
+        {
+          "text": "And if it's not certain, I'm probably not gonna take it."
+        }
+      ]
+    },
+    {
+      "start": 889.765,
+      "end": 897.865,
+      "text": "So really I think more than legislative changes that need to happen, I think we're actually winning the war, because between the Katy Perry case and the Led Zeppelin case,",
+      "sentences": [
+        {
+          "text": "So really I think more than legislative changes that need to happen, I think we're actually winning the war, because between the Katy Perry case and the Led Zeppelin case,"
+        }
+      ]
+    },
+    {
+      "start": 897.865,
+      "end": 905.53,
+      "text": "and the Ed Sheeran case, I, as a lawyer that might have otherwise taken it on contingency as a sure thing, because every time the defendants have lost, right,",
+      "sentences": [
+        {
+          "text": "and the Ed Sheeran case, I, as a lawyer that might have otherwise taken it on contingency as a sure thing, because every time the defendants have lost, right,"
+        }
+      ]
+    },
+    {
+      "start": 905.56,
+      "end": 909.185,
+      "text": "maybe now the odds are against me, and maybe I don't take that case.",
+      "sentences": [
+        {
+          "text": "maybe now the odds are against me, and maybe I don't take that case."
+        }
+      ]
+    },
+    {
+      "start": 909.185,
+      "end": 912.082,
+      "text": "And maybe there are fewer of these, you stole my melody lawsuits.",
+      "sentences": [
+        {
+          "text": "And maybe there are fewer of these, you stole my melody lawsuits."
+        }
+      ]
+    },
+    {
+      "start": 912.082,
+      "end": 917.085,
+      "text": "Anyway, maybe we need legislation, but with this Congress, I don't think it's likely, maybe we don't.",
+      "sentences": [
+        {
+          "text": "Anyway, maybe we need legislation, but with this Congress, I don't think it's likely, maybe we don't."
+        }
+      ]
+    },
+    {
+      "start": 917.595,
+      "end": 918.1,
+      "text": "Great.",
+      "sentences": [
+        {
+          "text": "Great."
+        }
+      ]
+    },
+    {
+      "start": 918.1,
+      "end": 924.125,
+      "text": "And so if we're not going down the legislation route, what mindset shifts need to happen?",
+      "sentences": [
+        {
+          "text": "And so if we're not going down the legislation route, what mindset shifts need to happen?"
+        }
+      ]
+    },
+    {
+      "start": 924.235,
+      "end": 927.965,
+      "text": "Do you think that we're thinking about this all the wrong way?",
+      "sentences": [
+        {
+          "text": "Do you think that we're thinking about this all the wrong way?"
+        }
+      ]
+    },
+    {
+      "start": 930.01,
+      "end": 931.02,
+      "text": "I think, yes.",
+      "sentences": [
+        {
+          "text": "I think, yes."
+        }
+      ]
+    },
+    {
+      "start": 931.05,
+      "end": 932.995,
+      "text": "And I'd be interested in Noah's thoughts on this.",
+      "sentences": [
+        {
+          "text": "And I'd be interested in Noah's thoughts on this."
+        }
+      ]
+    },
+    {
+      "start": 932.995,
+      "end": 938.94,
+      "text": "At least the way that I'm approaching this as a musician is what are we as musicians proudest of?",
+      "sentences": [
+        {
+          "text": "At least the way that I'm approaching this as a musician is what are we as musicians proudest of?"
+        }
+      ]
+    },
+    {
+      "start": 939.21,
+      "end": 941.18,
+      "text": "Are we proudest of the copyright?",
+      "sentences": [
+        {
+          "text": "Are we proudest of the copyright?"
+        }
+      ]
+    },
+    {
+      "start": 941.85,
+      "end": 949.49,
+      "text": "Or instead, are we proudest of the music that we're creating, and do we need copyrights to attain the goals of pride in our music?",
+      "sentences": [
+        {
+          "text": "Or instead, are we proudest of the music that we're creating, and do we need copyrights to attain the goals of pride in our music?"
+        }
+      ]
+    },
+    {
+      "start": 949.49,
+      "end": 958.09,
+      "text": "As I talked to musicians about this, the people who are worried about our project are the ones that want to have control of their things to say, Hey, this is mine.",
+      "sentences": [
+        {
+          "text": "As I talked to musicians about this, the people who are worried about our project are the ones that want to have control of their things to say, Hey, this is mine."
+        }
+      ]
+    },
+    {
+      "start": 958.09,
+      "end": 964.21,
+      "text": "I want to stake out a claim from my melody, that I, you know, through the lightning strike of inspiration was able to make this.",
+      "sentences": [
+        {
+          "text": "I want to stake out a claim from my melody, that I, you know, through the lightning strike of inspiration was able to make this."
+        }
+      ]
+    },
+    {
+      "start": 964.21,
+      "end": 965.867,
+      "text": "And this is mine and no one else's.",
+      "sentences": [
+        {
+          "text": "And this is mine and no one else's."
+        }
+      ]
+    },
+    {
+      "start": 965.867,
+      "end": 972.11,
+      "text": "I think that mindset needs to maybe shift to say, You know, this lightning strike of this melody that you just came up with.",
+      "sentences": [
+        {
+          "text": "I think that mindset needs to maybe shift to say, You know, this lightning strike of this melody that you just came up with."
+        }
+      ]
+    },
+    {
+      "start": 972.3,
+      "end": 976.285,
+      "text": "Here are 20 other songs that somebody else had that same lightning strike.",
+      "sentences": [
+        {
+          "text": "Here are 20 other songs that somebody else had that same lightning strike."
+        }
+      ]
+    },
+    {
+      "start": 976.285,
+      "end": 979.365,
+      "text": "So maybe the thing that you created isn't that special?",
+      "sentences": [
+        {
+          "text": "So maybe the thing that you created isn't that special?"
+        }
+      ]
+    },
+    {
+      "start": 979.365,
+      "end": 984.305,
+      "text": "And in fact, you shouldn't be suing somebody over something that everybody else has been using too.",
+      "sentences": [
+        {
+          "text": "And in fact, you shouldn't be suing somebody over something that everybody else has been using too."
+        }
+      ]
+    },
+    {
+      "start": 984.335,
+      "end": 987.32,
+      "text": "And so in that way, it's, you know, standing on the shoulders of giants.",
+      "sentences": [
+        {
+          "text": "And so in that way, it's, you know, standing on the shoulders of giants."
+        }
+      ]
+    },
+    {
+      "start": 987.32,
+      "end": 995.56,
+      "text": "Essentially, musicians should have the humility to realize that what they're creating wild, beautiful, and special, and you should certainly be creating more of it.",
+      "sentences": [
+        {
+          "text": "Essentially, musicians should have the humility to realize that what they're creating wild, beautiful, and special, and you should certainly be creating more of it."
+        }
+      ]
+    },
+    {
+      "start": 995.56,
+      "end": 1003.72,
+      "text": "It's not something you should have a monopoly on, that you should be locked up forevermore because essentially nobody who came before you, who also did that same thing,",
+      "sentences": [
+        {
+          "text": "It's not something you should have a monopoly on, that you should be locked up forevermore because essentially nobody who came before you, who also did that same thing,"
+        }
+      ]
+    },
+    {
+      "start": 1003.99,
+      "end": 1008.295,
+      "text": "they let you do the thing so you shouldn't keep the next people from doing the thing. Right.",
+      "sentences": [
+        {
+          "text": "they let you do the thing so you shouldn't keep the next people from doing the thing. Right."
+        }
+      ]
+    },
+    {
+      "start": 1008.295,
+      "end": 1010.68,
+      "text": "They didn't lock it up, so you shouldn't lock it up either.",
+      "sentences": [
+        {
+          "text": "They didn't lock it up, so you shouldn't lock it up either."
+        }
+      ]
+    },
+    {
+      "start": 1010.71,
+      "end": 1012.755,
+      "text": "Yeah, I agree with what Damien said.",
+      "sentences": [
+        {
+          "text": "Yeah, I agree with what Damien said."
+        }
+      ]
+    },
+    {
+      "start": 1012.755,
+      "end": 1022.455,
+      "text": "To state it in a different way, I think there are certain components of a song and when I say a song, I mean the general song, right, there are components of songs that are not, in our opinion, original.",
+      "sentences": [
+        {
+          "text": "To state it in a different way, I think there are certain components of a song and when I say a song, I mean the general song, right, there are components of songs that are not, in our opinion, original."
+        }
+      ]
+    },
+    {
+      "start": 1022.725,
+      "end": 1028.99,
+      "text": "They're fundamental building blocks like a melody, like a simple chord progression. There's a great video.",
+      "sentences": [
+        {
+          "text": "They're fundamental building blocks like a melody, like a simple chord progression. There's a great video."
+        }
+      ]
+    },
+    {
+      "start": 1028.99,
+      "end": 1031.895,
+      "text": "I love of like how to make a chain smoker song in five minutes.",
+      "sentences": [
+        {
+          "text": "I love of like how to make a chain smoker song in five minutes."
+        }
+      ]
+    },
+    {
+      "start": 1031.925,
+      "end": 1033.255,
+      "text": "You know, it's like that kind of thing.",
+      "sentences": [
+        {
+          "text": "You know, it's like that kind of thing."
+        }
+      ]
+    },
+    {
+      "start": 1033.36,
+      "end": 1037.65,
+      "text": "A lot of pop songs, a lot of country songs use the same sort of chord progressions or melodies.",
+      "sentences": [
+        {
+          "text": "A lot of pop songs, a lot of country songs use the same sort of chord progressions or melodies."
+        }
+      ]
+    },
+    {
+      "start": 1037.76,
+      "end": 1041.73,
+      "text": "So, like Damien said, we're not trying to take anything away from musicians.",
+      "sentences": [
+        {
+          "text": "So, like Damien said, we're not trying to take anything away from musicians."
+        }
+      ]
+    },
+    {
+      "start": 1041.92,
+      "end": 1052.293,
+      "text": "But musicians should take pride in the composition that is their work, and not think about, you know, the melody like that one small component as making up their whole song.",
+      "sentences": [
+        {
+          "text": "But musicians should take pride in the composition that is their work, and not think about, you know, the melody like that one small component as making up their whole song."
+        }
+      ]
+    },
+    {
+      "start": 1052.293,
+      "end": 1055.765,
+      "text": "It's the composition of components that make up their unique song.",
+      "sentences": [
+        {
+          "text": "It's the composition of components that make up their unique song."
+        }
+      ]
+    },
+    {
+      "start": 1056.355,
+      "end": 1059.42,
+      "text": "And maybe some of the components aren't that unique, right?",
+      "sentences": [
+        {
+          "text": "And maybe some of the components aren't that unique, right?"
+        }
+      ]
+    },
+    {
+      "start": 1059.42,
+      "end": 1066.9,
+      "text": "Like one problem that we're interested in solving right now and active talks about is how do you make a tool for musicians to be able to",
+      "sentences": [
+        {
+          "text": "Like one problem that we're interested in solving right now and active talks about is how do you make a tool for musicians to be able to"
+        }
+      ]
+    },
+    {
+      "start": 1066.9,
+      "end": 1074.235,
+      "text": "say like this component of my song with used in these other songs that came before me, it's a hard problem to solve because you need a big database.",
+      "sentences": [
+        {
+          "text": "say like this component of my song with used in these other songs that came before me, it's a hard problem to solve because you need a big database."
+        }
+      ]
+    },
+    {
+      "start": 1074.235,
+      "end": 1081.02,
+      "text": "And it's an interesting, interesting technical problem there, but you can't expect a human to be able to know that on their own.",
+      "sentences": [
+        {
+          "text": "And it's an interesting, interesting technical problem there, but you can't expect a human to be able to know that on their own."
+        }
+      ]
+    },
+    {
+      "start": 1081.37,
+      "end": 1087.475,
+      "text": "So if we say, okay, there are certain things, certain components of songs that are fundamental building blocks, everyone can use them.",
+      "sentences": [
+        {
+          "text": "So if we say, okay, there are certain things, certain components of songs that are fundamental building blocks, everyone can use them."
+        }
+      ]
+    },
+    {
+      "start": 1087.475,
+      "end": 1095.095,
+      "text": "It takes a lot of pressure off of musicians and they can take pride in the thing that's most important, which is the composition of components.",
+      "sentences": [
+        {
+          "text": "It takes a lot of pressure off of musicians and they can take pride in the thing that's most important, which is the composition of components."
+        }
+      ]
+    },
+    {
+      "start": 1095.125,
+      "end": 1095.71,
+      "text": "That's right.",
+      "sentences": [
+        {
+          "text": "That's right."
+        }
+      ]
+    },
+    {
+      "start": 1095.71,
+      "end": 1101.75,
+      "text": "Of all the things and an example, that is a great example, is that the composition Baa, baa, black sheep, have you any wool?",
+      "sentences": [
+        {
+          "text": "Of all the things and an example, that is a great example, is that the composition Baa, baa, black sheep, have you any wool?"
+        }
+      ]
+    },
+    {
+      "start": 1101.75,
+      "end": 1106.935,
+      "text": "Is the same as Twinkle, twinkle, little star, which is the same as A-B-C-D-E-F-G right?",
+      "sentences": [
+        {
+          "text": "Is the same as Twinkle, twinkle, little star, which is the same as A-B-C-D-E-F-G right?"
+        }
+      ]
+    },
+    {
+      "start": 1106.965,
+      "end": 1110.045,
+      "text": "All of those have the same. But they're different songs.",
+      "sentences": [
+        {
+          "text": "All of those have the same. But they're different songs."
+        }
+      ]
+    },
+    {
+      "start": 1110.045,
+      "end": 1116.47,
+      "text": "And often when I say that people like, oh my gosh, I've lived decades and I've never realized that those three contain the same melody.",
+      "sentences": [
+        {
+          "text": "And often when I say that people like, oh my gosh, I've lived decades and I've never realized that those three contain the same melody."
+        }
+      ]
+    },
+    {
+      "start": 1116.5,
+      "end": 1117.485,
+      "text": "And there's a reason for that.",
+      "sentences": [
+        {
+          "text": "And there's a reason for that."
+        }
+      ]
+    },
+    {
+      "start": 1117.485,
+      "end": 1124.125,
+      "text": "The reason is that they're different songs, even though they share the same melody in our minds, they occupy different song spaces.",
+      "sentences": [
+        {
+          "text": "The reason is that they're different songs, even though they share the same melody in our minds, they occupy different song spaces."
+        }
+      ]
+    },
+    {
+      "start": 1124.125,
+      "end": 1130.145,
+      "text": "So, if a, if a song is melody plus rhythm plus chord structure, plus timbre plus all of these other things,",
+      "sentences": [
+        {
+          "text": "So, if a, if a song is melody plus rhythm plus chord structure, plus timbre plus all of these other things,"
+        }
+      ]
+    },
+    {
+      "start": 1130.415,
+      "end": 1138.32,
+      "text": "the entirety of all those things put together is a song and we shouldn't extract any one of those things, including we shouldn't extract melody to be able to say,",
+      "sentences": [
+        {
+          "text": "the entirety of all those things put together is a song and we shouldn't extract any one of those things, including we shouldn't extract melody to be able to say,"
+        }
+      ]
+    },
+    {
+      "start": 1138.32,
+      "end": 1141.345,
+      "text": "I have a monopoly on this for my life, plus 70 years.",
+      "sentences": [
+        {
+          "text": "I have a monopoly on this for my life, plus 70 years."
+        }
+      ]
+    },
+    {
+      "start": 1141.855,
+      "end": 1142.625,
+      "text": "Amazing.",
+      "sentences": [
+        {
+          "text": "Amazing."
+        }
+      ]
+    },
+    {
+      "start": 1142.97,
+      "end": 1150.22,
+      "text": "Thank you for the analogy, it really paints a picture and switching gears a little bit.",
+      "sentences": [
+        {
+          "text": "Thank you for the analogy, it really paints a picture and switching gears a little bit."
+        }
+      ]
+    },
+    {
+      "start": 1150.25,
+      "end": 1156.54,
+      "text": "I wanted to find out how you both kind of got involved with open and Creative Commons?",
+      "sentences": [
+        {
+          "text": "I wanted to find out how you both kind of got involved with open and Creative Commons?"
+        }
+      ]
+    },
+    {
+      "start": 1156.73,
+      "end": 1161.378,
+      "text": "Well, maybe I can start with Creative Commons, and then Noah can talk about all the open things that he's working on.",
+      "sentences": [
+        {
+          "text": "Well, maybe I can start with Creative Commons, and then Noah can talk about all the open things that he's working on."
+        }
+      ]
+    },
+    {
+      "start": 1161.378,
+      "end": 1166.53,
+      "text": "So Creative Commons, I've been a big fan of Lawrence Lessig's since 1999, when I first went to law school.",
+      "sentences": [
+        {
+          "text": "So Creative Commons, I've been a big fan of Lawrence Lessig's since 1999, when I first went to law school."
+        }
+      ]
+    },
+    {
+      "start": 1166.53,
+      "end": 1171.675,
+      "text": "I read 'Code Is Law' and I read all of his books on copyright and the way the copyright needs to be reformed.",
+      "sentences": [
+        {
+          "text": "I read 'Code Is Law' and I read all of his books on copyright and the way the copyright needs to be reformed."
+        }
+      ]
+    },
+    {
+      "start": 1171.705,
+      "end": 1176.53,
+      "text": "So when Lawrence and others created Creative Commons back in the early 2000s, I was a huge fan.",
+      "sentences": [
+        {
+          "text": "So when Lawrence and others created Creative Commons back in the early 2000s, I was a huge fan."
+        }
+      ]
+    },
+    {
+      "start": 1176.53,
+      "end": 1182.405,
+      "text": "I thought, of course, this is a solution to many of the problems that he'd been talking about, so I've always been a fan of the Creative Commons,",
+      "sentences": [
+        {
+          "text": "I thought, of course, this is a solution to many of the problems that he'd been talking about, so I've always been a fan of the Creative Commons,"
+        }
+      ]
+    },
+    {
+      "start": 1182.405,
+      "end": 1185.285,
+      "text": "and I've tried to license my things under the Creative Commons as much as I can.",
+      "sentences": [
+        {
+          "text": "and I've tried to license my things under the Creative Commons as much as I can."
+        }
+      ]
+    },
+    {
+      "start": 1185.285,
+      "end": 1193.205,
+      "text": "And actually was able to meet Lawrence around 2008 or 2009, and we were able to chat a little bit about the Disney copyright case before the US Supreme Court,",
+      "sentences": [
+        {
+          "text": "And actually was able to meet Lawrence around 2008 or 2009, and we were able to chat a little bit about the Disney copyright case before the US Supreme Court,"
+        }
+      ]
+    },
+    {
+      "start": 1193.205,
+      "end": 1195.405,
+      "text": "and how I thought it was a travesty, how that case ended up.",
+      "sentences": [
+        {
+          "text": "and how I thought it was a travesty, how that case ended up."
+        }
+      ]
+    },
+    {
+      "start": 1195.405,
+      "end": 1198.125,
+      "text": "So anyway, so, Creative Commons has been on my mind for 20 years.",
+      "sentences": [
+        {
+          "text": "So anyway, so, Creative Commons has been on my mind for 20 years."
+        }
+      ]
+    },
+    {
+      "start": 1198.125,
+      "end": 1202.18,
+      "text": "And so, when I thought about what our license should be for the All The Music project I thought, of course,",
+      "sentences": [
+        {
+          "text": "And so, when I thought about what our license should be for the All The Music project I thought, of course,"
+        }
+      ]
+    },
+    {
+      "start": 1202.18,
+      "end": 1210.02,
+      "text": "of course Creative Commons Zero is the logical and really the only way that one can dedicate into the public domain under Creative Commons Zero, I couldn't even think of an alternative.",
+      "sentences": [
+        {
+          "text": "of course Creative Commons Zero is the logical and really the only way that one can dedicate into the public domain under Creative Commons Zero, I couldn't even think of an alternative."
+        }
+      ]
+    },
+    {
+      "start": 1210.02,
+      "end": 1212.34,
+      "text": "So I'm a huge fan of Creative Commons.",
+      "sentences": [
+        {
+          "text": "So I'm a huge fan of Creative Commons."
+        }
+      ]
+    },
+    {
+      "start": 1212.34,
+      "end": 1217.805,
+      "text": "I love what you've been doing and know has been doing a lot of cool things with the open source and other open communities.",
+      "sentences": [
+        {
+          "text": "I love what you've been doing and know has been doing a lot of cool things with the open source and other open communities."
+        }
+      ]
+    },
+    {
+      "start": 1218.57,
+      "end": 1218.915,
+      "text": "Yeah.",
+      "sentences": [
+        {
+          "text": "Yeah."
+        }
+      ]
+    },
+    {
+      "start": 1218.915,
+      "end": 1223.02,
+      "text": "My exposure to open things is open source software.",
+      "sentences": [
+        {
+          "text": "My exposure to open things is open source software."
+        }
+      ]
+    },
+    {
+      "start": 1223.05,
+      "end": 1233.835,
+      "text": "And I'm a big believer in that, mostly because the world pretty much runs on open source software anyway, right now, and I don't think that open source software maintainers get enough love or funding.",
+      "sentences": [
+        {
+          "text": "And I'm a big believer in that, mostly because the world pretty much runs on open source software anyway, right now, and I don't think that open source software maintainers get enough love or funding."
+        }
+      ]
+    },
+    {
+      "start": 1233.835,
+      "end": 1236.94,
+      "text": "But I've been a contributor to open source projects for a while now.",
+      "sentences": [
+        {
+          "text": "But I've been a contributor to open source projects for a while now."
+        }
+      ]
+    },
+    {
+      "start": 1237.345,
+      "end": 1242.355,
+      "text": "I have a bunch of open source things that I've done myself, mostly that I use.",
+      "sentences": [
+        {
+          "text": "I have a bunch of open source things that I've done myself, mostly that I use."
+        }
+      ]
+    },
+    {
+      "start": 1242.505,
+      "end": 1247.555,
+      "text": "It's not necessarily the most popular projects, but I enjoy doing them, All The Music is one of them.",
+      "sentences": [
+        {
+          "text": "It's not necessarily the most popular projects, but I enjoy doing them, All The Music is one of them."
+        }
+      ]
+    },
+    {
+      "start": 1247.985,
+      "end": 1259.265,
+      "text": "And my first introduction to Creative Commons was a lot of software documentation is Creative Commons licensed, which is an interesting dichotomy between like you have a separate license for documentations versus your code.",
+      "sentences": [
+        {
+          "text": "And my first introduction to Creative Commons was a lot of software documentation is Creative Commons licensed, which is an interesting dichotomy between like you have a separate license for documentations versus your code."
+        }
+      ]
+    },
+    {
+      "start": 1259.265,
+      "end": 1260.665,
+      "text": "But that was my first intro to it.",
+      "sentences": [
+        {
+          "text": "But that was my first intro to it."
+        }
+      ]
+    },
+    {
+      "start": 1260.665,
+      "end": 1273.84,
+      "text": "Our code is currently licensed Creative Commons 4.0, and actually someone opened an issue on our repository saying you shouldn't license your code under Creative Commons 4.0 which is an interesting debate that Damien and I will have later.",
+      "sentences": [
+        {
+          "text": "Our code is currently licensed Creative Commons 4.0, and actually someone opened an issue on our repository saying you shouldn't license your code under Creative Commons 4.0 which is an interesting debate that Damien and I will have later."
+        }
+      ]
+    },
+    {
+      "start": 1273.84,
+      "end": 1276.185,
+      "text": "But the data sets themselves will stay CC0.",
+      "sentences": [
+        {
+          "text": "But the data sets themselves will stay CC0."
+        }
+      ]
+    },
+    {
+      "start": 1277.015,
+      "end": 1286.52,
+      "text": "I should also mention that my day job is as a lawyer doing AI, that is using AI tools to extract the stuff that matters from 650 million judicial documents and lawyer file documents.",
+      "sentences": [
+        {
+          "text": "I should also mention that my day job is as a lawyer doing AI, that is using AI tools to extract the stuff that matters from 650 million judicial documents and lawyer file documents."
+        }
+      ]
+    },
+    {
+      "start": 1286.52,
+      "end": 1290.985,
+      "text": "Part of that work is under a standard nonprofit legal data standard called SALI.",
+      "sentences": [
+        {
+          "text": "Part of that work is under a standard nonprofit legal data standard called SALI."
+        }
+      ]
+    },
+    {
+      "start": 1292.31,
+      "end": 1294.975,
+      "text": "All of SALI's work is Creative Commons as well.",
+      "sentences": [
+        {
+          "text": "All of SALI's work is Creative Commons as well."
+        }
+      ]
+    },
+    {
+      "start": 1294.975,
+      "end": 1299.935,
+      "text": "Even before I joined the Creative Commons was the license that we used for all the documentation of everything that we're doing.",
+      "sentences": [
+        {
+          "text": "Even before I joined the Creative Commons was the license that we used for all the documentation of everything that we're doing."
+        }
+      ]
+    },
+    {
+      "start": 1299.935,
+      "end": 1304.92,
+      "text": "So anyway, Creative Commons, I'm a huge fan and I'm so glad that so many of my projects are using it.",
+      "sentences": [
+        {
+          "text": "So anyway, Creative Commons, I'm a huge fan and I'm so glad that so many of my projects are using it."
+        }
+      ]
+    },
+    {
+      "start": 1305.19,
+      "end": 1306.44,
+      "text": "Thank you both.",
+      "sentences": [
+        {
+          "text": "Thank you both."
+        }
+      ]
+    },
+    {
+      "start": 1306.87,
+      "end": 1312.92,
+      "text": "So what's next for the project? For you personally? What's happening?",
+      "sentences": [
+        {
+          "text": "So what's next for the project? For you personally? What's happening?"
+        }
+      ]
+    },
+    {
+      "start": 1313.165,
+      "end": 1321.59,
+      "text": "One thing I'm excited about that Noah and I have been, and Noah alluded to it is, if you've seen my TEDx talk there is a grid that I would love to be able to fill in that grid.",
+      "sentences": [
+        {
+          "text": "One thing I'm excited about that Noah and I have been, and Noah alluded to it is, if you've seen my TEDx talk there is a grid that I would love to be able to fill in that grid."
+        }
+      ]
+    },
+    {
+      "start": 1321.59,
+      "end": 1330.015,
+      "text": "Both with the red spots, that is the copyrighted songs, as well as all the 20 other copyrighted songs that are before that, to be able to do that.",
+      "sentences": [
+        {
+          "text": "Both with the red spots, that is the copyrighted songs, as well as all the 20 other copyrighted songs that are before that, to be able to do that."
+        }
+      ]
+    },
+    {
+      "start": 1330.3,
+      "end": 1338.565,
+      "text": "And then also all the gray spots : all the Bach, all the Beethoven, all the Mozart, the things that are currently in the public domain that should not be locked up either.",
+      "sentences": [
+        {
+          "text": "And then also all the gray spots : all the Bach, all the Beethoven, all the Mozart, the things that are currently in the public domain that should not be locked up either."
+        }
+      ]
+    },
+    {
+      "start": 1338.565,
+      "end": 1346.03,
+      "text": "So, as Noah discussed earlier, we're currently in talks with ways to do that programmatically and the ways to be able to have machines do that work for us.",
+      "sentences": [
+        {
+          "text": "So, as Noah discussed earlier, we're currently in talks with ways to do that programmatically and the ways to be able to have machines do that work for us."
+        }
+      ]
+    },
+    {
+      "start": 1346.22,
+      "end": 1351.39,
+      "text": "And I'm optimistic and hopeful that we're able to fill in those blanks to be able to help those songwriters.",
+      "sentences": [
+        {
+          "text": "And I'm optimistic and hopeful that we're able to fill in those blanks to be able to help those songwriters."
+        }
+      ]
+    },
+    {
+      "start": 1351.655,
+      "end": 1363.32,
+      "text": "I'm currently working on bringing all of our various repositories into one single mono repo as they call it typically, and upgrading our tooling giving pre-compiled binaries to the people,",
+      "sentences": [
+        {
+          "text": "I'm currently working on bringing all of our various repositories into one single mono repo as they call it typically, and upgrading our tooling giving pre-compiled binaries to the people,"
+        }
+      ]
+    },
+    {
+      "start": 1363.32,
+      "end": 1367.04,
+      "text": "so they don't have to do it themselves really just kind of upping our game on, GitHub.",
+      "sentences": [
+        {
+          "text": "so they don't have to do it themselves really just kind of upping our game on, GitHub."
+        }
+      ]
+    },
+    {
+      "start": 1367.04,
+      "end": 1375.06,
+      "text": "And so that's something that I'm working on, probably take a few weeks, but people want to be able to use our tooling, then it'll be available for you and GitHub sometime soon.",
+      "sentences": [
+        {
+          "text": "And so that's something that I'm working on, probably take a few weeks, but people want to be able to use our tooling, then it'll be available for you and GitHub sometime soon."
+        }
+      ]
+    },
+    {
+      "start": 1375.09,
+      "end": 1380.155,
+      "text": "And we'd love for people to build upon what we do, which is the biggest reason that Noah's doing what he just described.",
+      "sentences": [
+        {
+          "text": "And we'd love for people to build upon what we do, which is the biggest reason that Noah's doing what he just described."
+        }
+      ]
+    },
+    {
+      "start": 1380.155,
+      "end": 1385.54,
+      "text": "We in a very open way – we are not the end, but we are merely the beginning, we would love to see what people can do with it.",
+      "sentences": [
+        {
+          "text": "We in a very open way – we are not the end, but we are merely the beginning, we would love to see what people can do with it."
+        }
+      ]
+    },
+    {
+      "start": 1385.97,
+      "end": 1394.1,
+      "text": "And on that note, how can folks get involved and find you and learn more about All The Music?",
+      "sentences": [
+        {
+          "text": "And on that note, how can folks get involved and find you and learn more about All The Music?"
+        }
+      ]
+    },
+    {
+      "start": 1394.385,
+      "end": 1399.53,
+      "text": "Yeah, allthemusic.info is our website from there, there are links to our GitHub repo that Noah's maintaining.",
+      "sentences": [
+        {
+          "text": "Yeah, allthemusic.info is our website from there, there are links to our GitHub repo that Noah's maintaining."
+        }
+      ]
+    },
+    {
+      "start": 1399.53,
+      "end": 1405.075,
+      "text": "And so if you're a programmer, the GitHub repo is probably the best spot, do pull requests and do other comments, and notes.",
+      "sentences": [
+        {
+          "text": "And so if you're a programmer, the GitHub repo is probably the best spot, do pull requests and do other comments, and notes."
+        }
+      ]
+    },
+    {
+      "start": 1405.185,
+      "end": 1413.25,
+      "text": "And for being able to reach out for the law side to the extent you want to I'm on Twitter at @damienriehl, that's probably the best way to get a hold of me to be able to reach out.",
+      "sentences": [
+        {
+          "text": "And for being able to reach out for the law side to the extent you want to I'm on Twitter at @damienriehl, that's probably the best way to get a hold of me to be able to reach out."
+        }
+      ]
+    },
+    {
+      "start": 1413.25,
+      "end": 1423.21,
+      "text": "I've had so many really good interactions with entertainment industry Titans whose names I can't say, but we're part of a group now that I'm able to have these kinds of discussions with copyright office folks I'm with.",
+      "sentences": [
+        {
+          "text": "I've had so many really good interactions with entertainment industry Titans whose names I can't say, but we're part of a group now that I'm able to have these kinds of discussions with copyright office folks I'm with."
+        }
+      ]
+    },
+    {
+      "start": 1423.24,
+      "end": 1425.665,
+      "text": "And so, yeah, largely that's all been done by Twitter.",
+      "sentences": [
+        {
+          "text": "And so, yeah, largely that's all been done by Twitter."
+        }
+      ]
+    },
+    {
+      "start": 1425.665,
+      "end": 1427.53,
+      "text": "So if people want to reach out, that's the best spot.",
+      "sentences": [
+        {
+          "text": "So if people want to reach out, that's the best spot."
+        }
+      ]
+    },
+    {
+      "start": 1427.64,
+      "end": 1428.465,
+      "text": "That's amazing.",
+      "sentences": [
+        {
+          "text": "That's amazing."
+        }
+      ]
+    },
+    {
+      "start": 1428.465,
+      "end": 1431.13,
+      "text": "I'll drop those links in the episode description.",
+      "sentences": [
+        {
+          "text": "I'll drop those links in the episode description."
+        }
+      ]
+    },
+    {
+      "start": 1431.455,
+      "end": 1438.065,
+      "text": "That was my final question, but I just wondered if you had any kind of closing remarks that you wanted to end on.",
+      "sentences": [
+        {
+          "text": "That was my final question, but I just wondered if you had any kind of closing remarks that you wanted to end on."
+        }
+      ]
+    },
+    {
+      "start": 1438.495,
+      "end": 1443.425,
+      "text": "Yeah, I guess the last thing I'll say is and we kind of already said it, but we want people to engage with us.",
+      "sentences": [
+        {
+          "text": "Yeah, I guess the last thing I'll say is and we kind of already said it, but we want people to engage with us."
+        }
+      ]
+    },
+    {
+      "start": 1443.455,
+      "end": 1445.08,
+      "text": "You can talk to Damien on Twitter.",
+      "sentences": [
+        {
+          "text": "You can talk to Damien on Twitter."
+        }
+      ]
+    },
+    {
+      "start": 1445.08,
+      "end": 1448.385,
+      "text": "If you open an issue or GitHub repo, doesn't even have to be about the code.",
+      "sentences": [
+        {
+          "text": "If you open an issue or GitHub repo, doesn't even have to be about the code."
+        }
+      ]
+    },
+    {
+      "start": 1448.45,
+      "end": 1453.195,
+      "text": "You can just talk to us about how you're feeling like the person who said we should change our source code license.",
+      "sentences": [
+        {
+          "text": "You can just talk to us about how you're feeling like the person who said we should change our source code license."
+        }
+      ]
+    },
+    {
+      "start": 1453.195,
+      "end": 1460.98,
+      "text": "We love to engage other people and want to reiterate, like we've said a number of times we are trying to help people not make it worse for you.",
+      "sentences": [
+        {
+          "text": "We love to engage other people and want to reiterate, like we've said a number of times we are trying to help people not make it worse for you."
+        }
+      ]
+    },
+    {
+      "start": 1461.01,
+      "end": 1466.235,
+      "text": "So if people have ideas on how we can make it better, I'm happy to talk about that and collaborate.",
+      "sentences": [
+        {
+          "text": "So if people have ideas on how we can make it better, I'm happy to talk about that and collaborate."
+        }
+      ]
+    },
+    {
+      "start": 1466.235,
+      "end": 1473.13,
+      "text": "And on my side, Creative Commons people are my favorite people, that is they are the people that realize that everything is remix, right?",
+      "sentences": [
+        {
+          "text": "And on my side, Creative Commons people are my favorite people, that is they are the people that realize that everything is remix, right?"
+        }
+      ]
+    },
+    {
+      "start": 1473.13,
+      "end": 1479.81,
+      "text": "We are all standing on the shoulders of giants and the gestalt, the whole is greater than the sum of the parts. I can create something.",
+      "sentences": [
+        {
+          "text": "We are all standing on the shoulders of giants and the gestalt, the whole is greater than the sum of the parts. I can create something."
+        }
+      ]
+    },
+    {
+      "start": 1479.81,
+      "end": 1484.05,
+      "text": "And if it's remixed in a different way, all the better because humanity is better for it.",
+      "sentences": [
+        {
+          "text": "And if it's remixed in a different way, all the better because humanity is better for it."
+        }
+      ]
+    },
+    {
+      "start": 1484.05,
+      "end": 1490.265,
+      "text": "So I just want to encourage everybody who's in the Creative Commons sphere, keep doing what you're doing because you're fighting the right fight.",
+      "sentences": [
+        {
+          "text": "So I just want to encourage everybody who's in the Creative Commons sphere, keep doing what you're doing because you're fighting the right fight."
+        }
+      ]
+    },
+    {
+      "start": 1490.265,
+      "end": 1495.53,
+      "text": "I think that there's many good things that we could do on the Creative Commons side that copyrights shouldn't stand in the way of.",
+      "sentences": [
+        {
+          "text": "I think that there's many good things that we could do on the Creative Commons side that copyrights shouldn't stand in the way of."
+        }
+      ]
+    },
+    {
+      "start": 1495.96,
+      "end": 1502.09,
+      "text": "Thank you so much for making the time to speak to us on Open Minds. It's been incredible.",
+      "sentences": [
+        {
+          "text": "Thank you so much for making the time to speak to us on Open Minds. It's been incredible."
+        }
+      ]
+    },
+    {
+      "start": 1502.44,
+      "end": 1503.93,
+      "text": "Thank you very much for having us.",
+      "sentences": [
+        {
+          "text": "Thank you very much for having us."
+        }
+      ]
+    },
+    {
+      "start": 1504.12,
+      "end": 1504.97,
+      "text": "Thank you.",
+      "sentences": [
+        {
+          "text": "Thank you."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "id": "voice-blue-light",
+  "revision": "voa-2016-05-11-55f1a31b2c",
+  "parts": [
+    {
+      "start": 0.065,
+      "end": 7.015,
+      "text": "Many people like to use their phones or tablets at night before they go to sleep.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-0.mp3",
+      "voiceDuration": 8.041667,
+      "sentences": [
+        {
+          "text": "Many people like to use their phones or tablets at night before they go to sleep.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-0.mp3"
+        }
+      ]
+    },
+    {
+      "start": 7.805,
+      "end": 13.315,
+      "text": "However, the light from mobile devices can interfere with sleep.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-1.mp3",
+      "voiceDuration": 5.991667,
+      "sentences": [
+        {
+          "text": "However, the light from mobile devices can interfere with sleep.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 14.015,
+      "end": 17.275,
+      "text": "But not all light carries the same risk.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-2.mp3",
+      "voiceDuration": 4.616667,
+      "sentences": [
+        {
+          "text": "But not all light carries the same risk.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 18.035,
+      "end": 26.515,
+      "text": "Recent studies have shown that within the light spectrum, blue light can have the worst effect on sleep.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-3.mp3",
+      "voiceDuration": 8.641667,
+      "sentences": [
+        {
+          "text": "Recent studies have shown that within the light spectrum, blue light can have the worst effect on sleep.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-3.mp3"
+        }
+      ]
+    },
+    {
+      "start": 27.665,
+      "end": 35.155,
+      "text": "A study in the UK showed that blue light actually can keep sleepy people awake.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-4.mp3",
+      "voiceDuration": 8.216667,
+      "sentences": [
+        {
+          "text": "A study in the UK showed that blue light actually can keep sleepy people awake.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-4.mp3"
+        }
+      ]
+    },
+    {
+      "start": 35.915,
+      "end": 45.385,
+      "text": "Tired drivers who were exposed to blue light became as alert as those who drank two cups of coffee.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-5.mp3",
+      "voiceDuration": 9.516667,
+      "sentences": [
+        {
+          "text": "Tired drivers who were exposed to blue light became as alert as those who drank two cups of coffee.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-5.mp3"
+        }
+      ]
+    },
+    {
+      "start": 46.468,
+      "end": 53.545,
+      "text": "Blue light filters have been developed for mobile devices to help with sleep issues.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-6.mp3",
+      "voiceDuration": 8.366667,
+      "sentences": [
+        {
+          "text": "Blue light filters have been developed for mobile devices to help with sleep issues.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-6.mp3"
+        }
+      ]
+    },
+    {
+      "start": 54.305,
+      "end": 60.475,
+      "text": "Apps are available for Android devices that filter blue light on screens.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-7.mp3",
+      "voiceDuration": 7.466667,
+      "sentences": [
+        {
+          "text": "Apps are available for Android devices that filter blue light on screens.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-7.mp3"
+        }
+      ]
+    },
+    {
+      "start": 61.445,
+      "end": 68.305,
+      "text": "Updates to the iPhone, iPad and Amazon Fire tablet have added blue light filters.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-8.mp3",
+      "voiceDuration": 8.666667,
+      "sentences": [
+        {
+          "text": "Updates to the iPhone, iPad and Amazon Fire tablet have added blue light filters.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-8.mp3"
+        }
+      ]
+    },
+    {
+      "start": 68.945,
+      "end": 75.085,
+      "text": "Twilight is a free app that filters blue light on Android device screens.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-9.mp3",
+      "voiceDuration": 7.441667,
+      "sentences": [
+        {
+          "text": "Twilight is a free app that filters blue light on Android device screens.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-9.mp3"
+        }
+      ]
+    },
+    {
+      "start": 76.085,
+      "end": 78.775,
+      "text": "It can be set to turn on by itself.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-10.mp3",
+      "voiceDuration": 3.766667,
+      "sentences": [
+        {
+          "text": "It can be set to turn on by itself.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-10.mp3"
+        }
+      ]
+    },
+    {
+      "start": 79.415,
+      "end": 83.665,
+      "text": "Or users can turn it on and off when they want.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-11.mp3",
+      "voiceDuration": 5.216667,
+      "sentences": [
+        {
+          "text": "Or users can turn it on and off when they want.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-11.mp3"
+        }
+      ]
+    },
+    {
+      "start": 84.605,
+      "end": 93.505,
+      "text": "In the app settings, you can change the intensity of the filter, the color and the time the filter turns on and off.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-12.mp3",
+      "voiceDuration": 11.416667,
+      "sentences": [
+        {
+          "text": "In the app settings, you can change the intensity of the filter, the color and the time the filter turns on and off.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-12.mp3"
+        }
+      ]
+    },
+    {
+      "start": 95.405,
+      "end": 103.735,
+      "text": "Twilight works across all apps, though some apps may not work fully when Twilight’s filter is on.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-13.mp3",
+      "voiceDuration": 8.641667,
+      "sentences": [
+        {
+          "text": "Twilight works across all apps, though some apps may not work fully when Twilight’s filter is on.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-13.mp3"
+        }
+      ]
+    },
+    {
+      "start": 104.315,
+      "end": 108.235,
+      "text": "There is a YouTube video that explains Twilight use.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-14.mp3",
+      "voiceDuration": 5.216667,
+      "sentences": [
+        {
+          "text": "There is a YouTube video that explains Twilight use.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-14.mp3"
+        }
+      ]
+    },
+    {
+      "start": 108.725,
+      "end": 114.475,
+      "text": "Twilight is available free for Android devices in the Google Play store.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-15.mp3",
+      "voiceDuration": 6.816667,
+      "sentences": [
+        {
+          "text": "Twilight is available free for Android devices in the Google Play store.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-15.mp3"
+        }
+      ]
+    },
+    {
+      "start": 115.685,
+      "end": 122.485,
+      "text": "Apple updated its operating system for iPhone and iPad earlier this year.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-16.mp3",
+      "voiceDuration": 7.791667,
+      "sentences": [
+        {
+          "text": "Apple updated its operating system for iPhone and iPad earlier this year.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-16.mp3"
+        }
+      ]
+    },
+    {
+      "start": 123.245,
+      "end": 127.975,
+      "text": "Included in the update is Night Shift, a blue light filter.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-17.mp3",
+      "voiceDuration": 5.441667,
+      "sentences": [
+        {
+          "text": "Included in the update is Night Shift, a blue light filter.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-17.mp3"
+        }
+      ]
+    },
+    {
+      "start": 128.315,
+      "end": 140.275,
+      "text": "This feature is available on newer iPhones and iPads, including the iPhone 5s and later, and the iPad Air and later.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-18.mp3",
+      "voiceDuration": 13.716667,
+      "sentences": [
+        {
+          "text": "This feature is available on newer iPhones and iPads, including the iPhone 5s and later, and the iPad Air and later.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-18.mp3"
+        }
+      ]
+    },
+    {
+      "start": 141.515,
+      "end": 150.355,
+      "text": "Night Shift can be set to turn itself on every night or for the user to turn it on and off as wanted.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-19.mp3",
+      "voiceDuration": 9.191667,
+      "sentences": [
+        {
+          "text": "Night Shift can be set to turn itself on every night or for the user to turn it on and off as wanted.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-19.mp3"
+        }
+      ]
+    },
+    {
+      "start": 151.175,
+      "end": 162.025,
+      "text": "To turn on Night Shift automatically every night, go to Settings, then Display, then Brightness and then Night Shift.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-20.mp3",
+      "voiceDuration": 10.916667,
+      "sentences": [
+        {
+          "text": "To turn on Night Shift automatically every night, go to Settings, then Display, then Brightness and then Night Shift.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-20.mp3"
+        }
+      ]
+    },
+    {
+      "start": 162.665,
+      "end": 167.845,
+      "text": "On the Night Shift settings, move the switch to schedule Night Shift.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-21.mp3",
+      "voiceDuration": 5.366667,
+      "sentences": [
+        {
+          "text": "On the Night Shift settings, move the switch to schedule Night Shift.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-21.mp3"
+        }
+      ]
+    },
+    {
+      "start": 168.935,
+      "end": 178.285,
+      "text": "It can be set for Night Shift to go on and off at specific times, or at sunset and sunrise.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-22.mp3",
+      "voiceDuration": 8.241667,
+      "sentences": [
+        {
+          "text": "It can be set for Night Shift to go on and off at specific times, or at sunset and sunrise.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-22.mp3"
+        }
+      ]
+    },
+    {
+      "start": 179.375,
+      "end": 184.105,
+      "text": "In Settings you can also adjust the color of the filter.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-23.mp3",
+      "voiceDuration": 5.116667,
+      "sentences": [
+        {
+          "text": "In Settings you can also adjust the color of the filter.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-23.mp3"
+        }
+      ]
+    },
+    {
+      "start": 186.185,
+      "end": 193.765,
+      "text": "Night Shift can also be turned on and off in Control Center on the iPhone and iPad.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-24.mp3",
+      "voiceDuration": 7.941667,
+      "sentences": [
+        {
+          "text": "Night Shift can also be turned on and off in Control Center on the iPhone and iPad.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-24.mp3"
+        }
+      ]
+    },
+    {
+      "start": 194.855,
+      "end": 199.735,
+      "text": "Open Control Center by swiping up from the bottom of the screen.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-25.mp3",
+      "voiceDuration": 5.816667,
+      "sentences": [
+        {
+          "text": "Open Control Center by swiping up from the bottom of the screen.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-25.mp3"
+        }
+      ]
+    },
+    {
+      "start": 200.765,
+      "end": 205.465,
+      "text": "The sun and moon icon there identifies Night Shift.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-26.mp3",
+      "voiceDuration": 5.991667,
+      "sentences": [
+        {
+          "text": "The sun and moon icon there identifies Night Shift.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-26.mp3"
+        }
+      ]
+    },
+    {
+      "start": 205.865,
+      "end": 210.685,
+      "text": "Tap it to turn Night Shift on or off at any time.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-27.mp3",
+      "voiceDuration": 6.016667,
+      "sentences": [
+        {
+          "text": "Tap it to turn Night Shift on or off at any time.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-27.mp3"
+        }
+      ]
+    },
+    {
+      "start": 211.865,
+      "end": 222.115,
+      "text": "In an update to Fire tablets at the end of last year, Amazon introduced Blue Shade to filter blue light on screens.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-28.mp3",
+      "voiceDuration": 10.916667,
+      "sentences": [
+        {
+          "text": "In an update to Fire tablets at the end of last year, Amazon introduced Blue Shade to filter blue light on screens.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-28.mp3"
+        }
+      ]
+    },
+    {
+      "start": 223.407,
+      "end": 227.845,
+      "text": "Blue Shade is available on more recent Fire tablets.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-29.mp3",
+      "voiceDuration": 5.491667,
+      "sentences": [
+        {
+          "text": "Blue Shade is available on more recent Fire tablets.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-29.mp3"
+        }
+      ]
+    },
+    {
+      "start": 229.325,
+      "end": 237.625,
+      "text": "To turn on Blue Shade on a Fire tablet, swipe down from the top of the screen and tap Blue Shade.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-30.mp3",
+      "voiceDuration": 8.441667,
+      "sentences": [
+        {
+          "text": "To turn on Blue Shade on a Fire tablet, swipe down from the top of the screen and tap Blue Shade.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-30.mp3"
+        }
+      ]
+    },
+    {
+      "start": 238.415,
+      "end": 245.215,
+      "text": "To adjust the color, go to Settings, then Display and, finally, Blue Shade.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-31.mp3",
+      "voiceDuration": 7.416667,
+      "sentences": [
+        {
+          "text": "To adjust the color, go to Settings, then Display and, finally, Blue Shade.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-31.mp3"
+        }
+      ]
+    },
+    {
+      "start": 246.425,
+      "end": 247.705,
+      "text": "I’m Dorothy Gundy.",
+      "voice": "assets/catalog/voice/voice-blue-light-card-32.mp3",
+      "voiceDuration": 2.766667,
+      "sentences": [
+        {
+          "text": "I’m Dorothy Gundy.",
+          "voice": "assets/catalog/voice/voice-blue-light-card-32.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "id": "voice-free-ebooks",
+  "revision": "voa-2017-02-22-edd1b34cf6",
+  "parts": [
+    {
+      "start": 0.425,
+      "end": 2.9130000000000003,
+      "text": "Have you wanted to try an ebook?",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-0.mp3",
+      "voiceDuration": 2.966667,
+      "sentences": [
+        {
+          "text": "Have you wanted to try an ebook?",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-0.mp3"
+        }
+      ]
+    },
+    {
+      "start": 3.725,
+      "end": 8.965,
+      "text": "Would you like to keep ebooks handy to read on your phone or tablet?",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-1.mp3",
+      "voiceDuration": 7.241667,
+      "sentences": [
+        {
+          "text": "Would you like to keep ebooks handy to read on your phone or tablet?",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 10.835,
+      "end": 13.405,
+      "text": "Has the cost of ebooks stopped you?",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-2.mp3",
+      "voiceDuration": 3.466667,
+      "sentences": [
+        {
+          "text": "Has the cost of ebooks stopped you?",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 14.435,
+      "end": 21.985,
+      "text": "Well, there are ebooks out there that you can download without spending any money at all.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-3.mp3",
+      "voiceDuration": 7.866667,
+      "sentences": [
+        {
+          "text": "Well, there are ebooks out there that you can download without spending any money at all.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-3.mp3"
+        }
+      ]
+    },
+    {
+      "start": 23.825,
+      "end": 27.115,
+      "text": "Several websites offer free ebooks.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-4.mp3",
+      "voiceDuration": 3.941667,
+      "sentences": [
+        {
+          "text": "Several websites offer free ebooks.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-4.mp3"
+        }
+      ]
+    },
+    {
+      "start": 28.535,
+      "end": 35.493,
+      "text": "Others share information about where to find free or discounted ebooks.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-5.mp3",
+      "voiceDuration": 6.816667,
+      "sentences": [
+        {
+          "text": "Others share information about where to find free or discounted ebooks.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-5.mp3"
+        }
+      ]
+    },
+    {
+      "start": 37.985,
+      "end": 41.485,
+      "text": "There are several reasons some ebooks are free.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-6.mp3",
+      "voiceDuration": 4.716667,
+      "sentences": [
+        {
+          "text": "There are several reasons some ebooks are free.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-6.mp3"
+        }
+      ]
+    },
+    {
+      "start": 42.395,
+      "end": 46.795,
+      "text": "In some cases, the book’s copyright has expired.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-7.mp3",
+      "voiceDuration": 4.191667,
+      "sentences": [
+        {
+          "text": "In some cases, the book’s copyright has expired.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-7.mp3"
+        }
+      ]
+    },
+    {
+      "start": 48.095,
+      "end": 53.905,
+      "text": "In other cases, writers offer books for free to grow a readership.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-8.mp3",
+      "voiceDuration": 6.841667,
+      "sentences": [
+        {
+          "text": "In other cases, writers offer books for free to grow a readership.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-8.mp3"
+        }
+      ]
+    },
+    {
+      "start": 56.165,
+      "end": 60.565,
+      "text": "Often a free ebook will be the first in a series.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-9.mp3",
+      "voiceDuration": 5.691667,
+      "sentences": [
+        {
+          "text": "Often a free ebook will be the first in a series.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-9.mp3"
+        }
+      ]
+    },
+    {
+      "start": 62.555,
+      "end": 68.275,
+      "text": "The writer hopes you will like the first book enough to buy those that follow.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-10.mp3",
+      "voiceDuration": 6.541667,
+      "sentences": [
+        {
+          "text": "The writer hopes you will like the first book enough to buy those that follow.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-10.mp3"
+        }
+      ]
+    },
+    {
+      "start": 69.935,
+      "end": 74.665,
+      "text": "When you find a free ebook you want to read, get it right away.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-11.mp3",
+      "voiceDuration": 5.691667,
+      "sentences": [
+        {
+          "text": "When you find a free ebook you want to read, get it right away.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-11.mp3"
+        }
+      ]
+    },
+    {
+      "start": 75.725,
+      "end": 79.495,
+      "text": "Often the offer is open only briefly.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-12.mp3",
+      "voiceDuration": 4.916667,
+      "sentences": [
+        {
+          "text": "Often the offer is open only briefly.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-12.mp3"
+        }
+      ]
+    },
+    {
+      "start": 81.215,
+      "end": 87.295,
+      "text": "If you wait too long, you may discover the book now has a price attached.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-13.mp3",
+      "voiceDuration": 6.741667,
+      "sentences": [
+        {
+          "text": "If you wait too long, you may discover the book now has a price attached.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-13.mp3"
+        }
+      ]
+    },
+    {
+      "start": 89.165,
+      "end": 96.295,
+      "text": "Be careful of websites that offer free ebook files to download directly from the site.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-14.mp3",
+      "voiceDuration": 7.416667,
+      "sentences": [
+        {
+          "text": "Be careful of websites that offer free ebook files to download directly from the site.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-14.mp3"
+        }
+      ]
+    },
+    {
+      "start": 97.295,
+      "end": 103.615,
+      "text": "These files could have malware designed to infect your computer.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-15.mp3",
+      "voiceDuration": 6.191667,
+      "sentences": [
+        {
+          "text": "These files could have malware designed to infect your computer.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-15.mp3"
+        }
+      ]
+    },
+    {
+      "start": 106.625,
+      "end": 116.185,
+      "text": "For example, be suspicious if a best-selling novel is available free on an unfamiliar website.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-16.mp3",
+      "voiceDuration": 9.516667,
+      "sentences": [
+        {
+          "text": "For example, be suspicious if a best-selling novel is available free on an unfamiliar website.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-16.mp3"
+        }
+      ]
+    },
+    {
+      "start": 117.155,
+      "end": 124.945,
+      "text": "It is best not to download ebooks, or any file, from an unknown site.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-17.mp3",
+      "voiceDuration": 6.416667,
+      "sentences": [
+        {
+          "text": "It is best not to download ebooks, or any file, from an unknown site.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-17.mp3"
+        }
+      ]
+    },
+    {
+      "start": 127.775,
+      "end": 137.095,
+      "text": "Some free ebook sites offer referral links to other websites so you can download the free ebooks there.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-18.mp3",
+      "voiceDuration": 9.116667,
+      "sentences": [
+        {
+          "text": "Some free ebook sites offer referral links to other websites so you can download the free ebooks there.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-18.mp3"
+        }
+      ]
+    },
+    {
+      "start": 139.655,
+      "end": 144.865,
+      "text": "These referral sites help you find free ebooks of interest to you.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-19.mp3",
+      "voiceDuration": 6.791667,
+      "sentences": [
+        {
+          "text": "These referral sites help you find free ebooks of interest to you.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-19.mp3"
+        }
+      ]
+    },
+    {
+      "start": 146.615,
+      "end": 152.035,
+      "text": "They also let you know when an ebook is free or goes on sale.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-20.mp3",
+      "voiceDuration": 5.391667,
+      "sentences": [
+        {
+          "text": "They also let you know when an ebook is free or goes on sale.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-20.mp3"
+        }
+      ]
+    },
+    {
+      "start": 153.605,
+      "end": 162.235,
+      "text": "Amazon is filled with free Kindle ebooks you can download, if you know where to look.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-21.mp3",
+      "voiceDuration": 7.266667,
+      "sentences": [
+        {
+          "text": "Amazon is filled with free Kindle ebooks you can download, if you know where to look.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-21.mp3"
+        }
+      ]
+    },
+    {
+      "start": 163.325,
+      "end": 174.295,
+      "text": "Check out Amazon’s Best Selling Free Kindle Books, a list of the top 100 free ebooks on Amazon.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-22.mp3",
+      "voiceDuration": 8.491667,
+      "sentences": [
+        {
+          "text": "Check out Amazon’s Best Selling Free Kindle Books, a list of the top 100 free ebooks on Amazon.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-22.mp3"
+        }
+      ]
+    },
+    {
+      "start": 176.225,
+      "end": 186.595,
+      "text": "This list changes constantly, based on how well the books are \"selling\" and whether they become or remain free.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-23.mp3",
+      "voiceDuration": 8.841667,
+      "sentences": [
+        {
+          "text": "This list changes constantly, based on how well the books are \"selling\" and whether they become or remain free.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-23.mp3"
+        }
+      ]
+    },
+    {
+      "start": 188.345,
+      "end": 193.855,
+      "text": "Amazon’s Best Seller list is divided into Paid and Free.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-24.mp3",
+      "voiceDuration": 5.691667,
+      "sentences": [
+        {
+          "text": "Amazon’s Best Seller list is divided into Paid and Free.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-24.mp3"
+        }
+      ]
+    },
+    {
+      "start": 194.495,
+      "end": 216.475,
+      "text": "Check out the free sections in dozens of genres, such as nonfiction, business and investing, history, foreign language, computers and technology, romance, teens and young adults.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-25.mp3",
+      "voiceDuration": 16.591667,
+      "sentences": [
+        {
+          "text": "Check out the free sections in dozens of genres, such as nonfiction, business and investing, history, foreign language, computers and technology, romance, teens and young adults.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-25.mp3"
+        }
+      ]
+    },
+    {
+      "start": 218.345,
+      "end": 225.895,
+      "text": "Each genre lists the Top 100 free ebooks so you will have a lot of choices.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-26.mp3",
+      "voiceDuration": 8.241667,
+      "sentences": [
+        {
+          "text": "Each genre lists the Top 100 free ebooks so you will have a lot of choices.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-26.mp3"
+        }
+      ]
+    },
+    {
+      "start": 227.795,
+      "end": 238.765,
+      "text": "If you are a member of Amazon Prime in the United States you can download free Kindle books through its program called Prime Reading.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-27.mp3",
+      "voiceDuration": 12.466667,
+      "sentences": [
+        {
+          "text": "If you are a member of Amazon Prime in the United States you can download free Kindle books through its program called Prime Reading.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-27.mp3"
+        }
+      ]
+    },
+    {
+      "start": 239.915,
+      "end": 244.405,
+      "text": "The ebook has to be eligible for the Prime Reading program.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-28.mp3",
+      "voiceDuration": 5.366667,
+      "sentences": [
+        {
+          "text": "The ebook has to be eligible for the Prime Reading program.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-28.mp3"
+        }
+      ]
+    },
+    {
+      "start": 245.405,
+      "end": 253.105,
+      "text": "You can keep the book as long as you want, as long as you remain a member of Amazon Prime.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-29.mp3",
+      "voiceDuration": 7.591667,
+      "sentences": [
+        {
+          "text": "You can keep the book as long as you want, as long as you remain a member of Amazon Prime.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-29.mp3"
+        }
+      ]
+    },
+    {
+      "start": 254.345,
+      "end": 263.31,
+      "text": "When you want to download a Prime Reading Kindle book from Amazon, click the \"Read for Free\" button to download it.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-30.mp3",
+      "voiceDuration": 10.241667,
+      "sentences": [
+        {
+          "text": "When you want to download a Prime Reading Kindle book from Amazon, click the \"Read for Free\" button to download it.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-30.mp3"
+        }
+      ]
+    },
+    {
+      "start": 264.88,
+      "end": 270.175,
+      "text": "Prime Reading also includes magazines to download for free.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-31.mp3",
+      "voiceDuration": 5.641667,
+      "sentences": [
+        {
+          "text": "Prime Reading also includes magazines to download for free.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-31.mp3"
+        }
+      ]
+    },
+    {
+      "start": 271.595,
+      "end": 277.375,
+      "text": "To learn more, check out the Amazon Prime Reading page.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-32.mp3",
+      "voiceDuration": 5.241667,
+      "sentences": [
+        {
+          "text": "To learn more, check out the Amazon Prime Reading page.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-32.mp3"
+        }
+      ]
+    },
+    {
+      "start": 279.305,
+      "end": 284.395,
+      "text": "Amazon is not your only source for free ebooks.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-33.mp3",
+      "voiceDuration": 5.341667,
+      "sentences": [
+        {
+          "text": "Amazon is not your only source for free ebooks.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-33.mp3"
+        }
+      ]
+    },
+    {
+      "start": 285.935,
+      "end": 294.805,
+      "text": "OverDrive is an ebook service that works with local libraries to lend free ebooks to readers.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-34.mp3",
+      "voiceDuration": 8.541667,
+      "sentences": [
+        {
+          "text": "OverDrive is an ebook service that works with local libraries to lend free ebooks to readers.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-34.mp3"
+        }
+      ]
+    },
+    {
+      "start": 295.865,
+      "end": 305.515,
+      "text": "If your library is a member of OverDrive, you can borrow free ebooks, without even having to go to the library.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-35.mp3",
+      "voiceDuration": 8.991667,
+      "sentences": [
+        {
+          "text": "If your library is a member of OverDrive, you can borrow free ebooks, without even having to go to the library.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-35.mp3"
+        }
+      ]
+    },
+    {
+      "start": 306.725,
+      "end": 313.645,
+      "text": "OverDrive includes a wide collection of ebooks, from new best sellers to classics.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-36.mp3",
+      "voiceDuration": 8.491667,
+      "sentences": [
+        {
+          "text": "OverDrive includes a wide collection of ebooks, from new best sellers to classics.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-36.mp3"
+        }
+      ]
+    },
+    {
+      "start": 314.525,
+      "end": 323.095,
+      "text": "Sometimes there is a wait for a library ebook, just as there can be for a popular print book.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-37.mp3",
+      "voiceDuration": 7.991667,
+      "sentences": [
+        {
+          "text": "Sometimes there is a wait for a library ebook, just as there can be for a popular print book.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-37.mp3"
+        }
+      ]
+    },
+    {
+      "start": 324.935,
+      "end": 334.555,
+      "text": "Started in 1971, Project Gutenberg has over 53,000 free ebooks.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-38.mp3",
+      "voiceDuration": 9.016667,
+      "sentences": [
+        {
+          "text": "Started in 1971, Project Gutenberg has over 53,000 free ebooks.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-38.mp3"
+        }
+      ]
+    },
+    {
+      "start": 335.945,
+      "end": 346.315,
+      "text": "Their website is filled with books that are no longer protected by copyright and are available to download for free.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-39.mp3",
+      "voiceDuration": 11.266667,
+      "sentences": [
+        {
+          "text": "Their website is filled with books that are no longer protected by copyright and are available to download for free.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-39.mp3"
+        }
+      ]
+    },
+    {
+      "start": 347.945,
+      "end": 360.745,
+      "text": "Project Gutenberg books are available to download in the U.S. but may be restricted in other countries if they are still protected by copyright.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-40.mp3",
+      "voiceDuration": 12.816667,
+      "sentences": [
+        {
+          "text": "Project Gutenberg books are available to download in the U.S. but may be restricted in other countries if they are still protected by copyright.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-40.mp3"
+        }
+      ]
+    },
+    {
+      "start": 362.705,
+      "end": 367.555,
+      "text": "You can also check out its partner sites in other countries.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-41.mp3",
+      "voiceDuration": 5.691667,
+      "sentences": [
+        {
+          "text": "You can also check out its partner sites in other countries.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-41.mp3"
+        }
+      ]
+    },
+    {
+      "start": 369.155,
+      "end": 376.465,
+      "text": "You can read free ebooks on your iPhone and iPad using the iBooks app.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-42.mp3",
+      "voiceDuration": 7.691667,
+      "sentences": [
+        {
+          "text": "You can read free ebooks on your iPhone and iPad using the iBooks app.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-42.mp3"
+        }
+      ]
+    },
+    {
+      "start": 377.825,
+      "end": 386.455,
+      "text": "After you download the app, head to the iTunes App Store and click the “Free Books” category.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-43.mp3",
+      "voiceDuration": 7.941667,
+      "sentences": [
+        {
+          "text": "After you download the app, head to the iTunes App Store and click the “Free Books” category.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-43.mp3"
+        }
+      ]
+    },
+    {
+      "start": 387.695,
+      "end": 394.495,
+      "text": "You can see a list of the top best sellers in the free category of books.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-44.mp3",
+      "voiceDuration": 7.166667,
+      "sentences": [
+        {
+          "text": "You can see a list of the top best sellers in the free category of books.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-44.mp3"
+        }
+      ]
+    },
+    {
+      "start": 395.855,
+      "end": 401.98,
+      "text": "Click \"Get\" to download those books to your phone or iPad.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-45.mp3",
+      "voiceDuration": 6.091667,
+      "sentences": [
+        {
+          "text": "Click \"Get\" to download those books to your phone or iPad.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-45.mp3"
+        }
+      ]
+    },
+    {
+      "start": 403.7,
+      "end": 412.675,
+      "text": "Check out Google Play Store’s Free Best Sellers to find popular books that will not cost anything.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-46.mp3",
+      "voiceDuration": 8.116667,
+      "sentences": [
+        {
+          "text": "Check out Google Play Store’s Free Best Sellers to find popular books that will not cost anything.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-46.mp3"
+        }
+      ]
+    },
+    {
+      "start": 413.507,
+      "end": 426.475,
+      "text": "You can also search by genre, such as fiction and literature, cooking, food and wine, science and math, books in Spanish, and many more.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-47.mp3",
+      "voiceDuration": 11.066667,
+      "sentences": [
+        {
+          "text": "You can also search by genre, such as fiction and literature, cooking, food and wine, science and math, books in Spanish, and many more.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-47.mp3"
+        }
+      ]
+    },
+    {
+      "start": 427.912,
+      "end": 436.495,
+      "text": "Ebooks from the Google Play store can be read on Android devices using the Google Play Books app.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-48.mp3",
+      "voiceDuration": 8.566667,
+      "sentences": [
+        {
+          "text": "Ebooks from the Google Play store can be read on Android devices using the Google Play Books app.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-48.mp3"
+        }
+      ]
+    },
+    {
+      "start": 438.275,
+      "end": 445.615,
+      "text": "Audible lets you download audio books, a different kind of ebook you listen to.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-49.mp3",
+      "voiceDuration": 8.291667,
+      "sentences": [
+        {
+          "text": "Audible lets you download audio books, a different kind of ebook you listen to.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-49.mp3"
+        }
+      ]
+    },
+    {
+      "start": 446.915,
+      "end": 452.845,
+      "text": "You can get a free audiobook when you sign up for a trial membership.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-50.mp3",
+      "voiceDuration": 5.591667,
+      "sentences": [
+        {
+          "text": "You can get a free audiobook when you sign up for a trial membership.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-50.mp3"
+        }
+      ]
+    },
+    {
+      "start": 454.252,
+      "end": 458.113,
+      "text": "An Audible member can also give you an audiobook.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-51.mp3",
+      "voiceDuration": 5.316667,
+      "sentences": [
+        {
+          "text": "An Audible member can also give you an audiobook.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-51.mp3"
+        }
+      ]
+    },
+    {
+      "start": 459.785,
+      "end": 468.94,
+      "text": "Audible members are permitted to send one copy of each audiobook in their Audible library free to a friend.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-52.mp3",
+      "voiceDuration": 9.741667,
+      "sentences": [
+        {
+          "text": "Audible members are permitted to send one copy of each audiobook in their Audible library free to a friend.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-52.mp3"
+        }
+      ]
+    },
+    {
+      "start": 469.54,
+      "end": 479.43,
+      "text": "If a friend of yours is an Audible member and has enjoyed a book, ask him or her to send it to you so you can listen to it too.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-53.mp3",
+      "voiceDuration": 10.891667,
+      "sentences": [
+        {
+          "text": "If a friend of yours is an Audible member and has enjoyed a book, ask him or her to send it to you so you can listen to it too.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-53.mp3"
+        }
+      ]
+    },
+    {
+      "start": 480.815,
+      "end": 485.515,
+      "text": "Each listener can receive one free audiobook from a friend.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-54.mp3",
+      "voiceDuration": 5.541667,
+      "sentences": [
+        {
+          "text": "Each listener can receive one free audiobook from a friend.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-54.mp3"
+        }
+      ]
+    },
+    {
+      "start": 486.845,
+      "end": 502.795,
+      "text": "This audiobook program is currently available for listeners in the U.S. BookBub is a subscription service to let you know about ebooks that go free or are on sale.",
+      "captionRanges": [
+        {
+          "start": 486.845,
+          "end": 492.625
+        },
+        {
+          "start": 494.433,
+          "end": 502.795
+        }
+      ],
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-55.mp3",
+      "voiceDuration": 13.216667,
+      "sentences": [
+        {
+          "text": "This audiobook program is currently available for listeners in the U.S.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-sentence-55-0.mp3"
+        },
+        {
+          "text": "BookBub is a subscription service to let you know about ebooks that go free or are on sale.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-sentence-55-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 504.305,
+      "end": 516.595,
+      "text": "You can get daily emails to alert you about free and discounted books, and choose which books you want to hear about.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-56.mp3",
+      "voiceDuration": 11.066667,
+      "sentences": [
+        {
+          "text": "You can get daily emails to alert you about free and discounted books, and choose which books you want to hear about.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-56.mp3"
+        }
+      ]
+    },
+    {
+      "start": 517.415,
+      "end": 521.253,
+      "text": "Select from different formats and genres.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-57.mp3",
+      "voiceDuration": 4.191667,
+      "sentences": [
+        {
+          "text": "Select from different formats and genres.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-57.mp3"
+        }
+      ]
+    },
+    {
+      "start": 522.275,
+      "end": 529.465,
+      "text": "The BookBub site has a \"no spam\" guarantee for your email address.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-58.mp3",
+      "voiceDuration": 6.641667,
+      "sentences": [
+        {
+          "text": "The BookBub site has a \"no spam\" guarantee for your email address.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-58.mp3"
+        }
+      ]
+    },
+    {
+      "start": 531.233,
+      "end": 541.675,
+      "text": "BookBub is available for readers in the U.S., United Kingdom, Canada, India, and Australia.",
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-59.mp3",
+      "voiceDuration": 9.316667,
+      "sentences": [
+        {
+          "text": "BookBub is available for readers in the U.S., United Kingdom, Canada, India, and Australia.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-card-59.mp3"
+        }
+      ]
+    },
+    {
+      "start": 543.545,
+      "end": 547.152018,
+      "text": "I’m Dorothy Gundy. And I’m Bruce Alpert.",
+      "captionRanges": [
+        {
+          "start": 543.545,
+          "end": 544.952
+        },
+        {
+          "start": 545.645,
+          "end": 547.152018
+        }
+      ],
+      "voice": "assets/catalog/voice/voice-free-ebooks-card-60.mp3",
+      "voiceDuration": 5.533333,
+      "sentences": [
+        {
+          "text": "I’m Dorothy Gundy.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-sentence-60-0.mp3"
+        },
+        {
+          "text": "And I’m Bruce Alpert.",
+          "voice": "assets/catalog/voice/voice-free-ebooks-sentence-60-1.mp3"
+        }
+      ]
+    }
+  ]
+}

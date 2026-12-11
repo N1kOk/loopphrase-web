@@ -1,0 +1,11 @@
+Браузерный импорт использует неизменённые ESM-файлы следующих пакетов.
+
+@ffmpeg/ffmpeg 0.12.15 — MIT, текст в LICENSE-wrapper.txt.
+https://registry.npmjs.org/@ffmpeg/ffmpeg/-/ffmpeg-0.12.15.tgz
+https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v12.15/packages/ffmpeg
+
+@ffmpeg/core 0.12.10 — GPL-2.0-or-later, текст в COPYING.GPLv2.
+https://registry.npmjs.org/@ffmpeg/core/-/core-0.12.10.tgz
+Исходники и инструкции сборки ядра и его зависимостей
+https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v12.15
+https://github.com/ffmpegwasm/ffmpeg

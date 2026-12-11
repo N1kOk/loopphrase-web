@@ -1,0 +1,281 @@
+{
+  "id": "nasa-moon-speech",
+  "revision": "1",
+  "parts": [
+    {
+      "start": 0.02,
+      "end": 13.16,
+      "text": "We set sail on this new sea because there is new knowledge to be gained, and new rights to be won, and they must be won and used for the progress of all people.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-0.mp3",
+      "voiceDuration": 13.216667,
+      "sentences": [
+        {
+          "text": "We set sail on this new sea because there is new knowledge to be gained, and new rights to be won, and they must be won and used for the progress of all people.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-0.mp3"
+        }
+      ]
+    },
+    {
+      "start": 13.93,
+      "end": 20.675,
+      "text": "For space science, like nuclear science and all technology, has no conscience of its own.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-1.mp3",
+      "voiceDuration": 8.566667,
+      "sentences": [
+        {
+          "text": "For space science, like nuclear science and all technology, has no conscience of its own.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 21.47,
+      "end": 25.835,
+      "text": "Whether it will become a force for good or ill depends on man.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-2.mp3",
+      "voiceDuration": 6.316667,
+      "sentences": [
+        {
+          "text": "Whether it will become a force for good or ill depends on man.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 26.525,
+      "end": 42.635,
+      "text": "And only if the United States occupies a position of pre-eminence can we help decide whether this new ocean will be a sea of peace or a new terrifying theater of war.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-3.mp3",
+      "voiceDuration": 14.016667,
+      "sentences": [
+        {
+          "text": "And only if the United States occupies a position of pre-eminence can we help decide whether this new ocean will be a sea of peace or a new terrifying theater of war.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-3.mp3"
+        }
+      ]
+    },
+    {
+      "start": 43.505,
+      "end": 71.17,
+      "text": "I do not say that we should or will go unprotected against the hostile misuse of space any more than we go unprotected against the hostile use of land or sea, but I do say that space can be explored and mastered without feeding the fires of war, without repeating the mistakes that man has made in extending his writ around this globe of ours.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-4.mp3",
+      "voiceDuration": 27.991667,
+      "sentences": [
+        {
+          "text": "I do not say that we should or will go unprotected against the hostile misuse of space any more than we go unprotected against the hostile use of land or sea, but I do say that space can be explored and mastered without feeding the fires of war, without repeating the mistakes that man has made in extending his writ around this globe of ours.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-4.mp3"
+        }
+      ]
+    },
+    {
+      "start": 71.795,
+      "end": 78.395,
+      "text": "There is no strife, no prejudice, no national conflict in outer space as yet.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-5.mp3",
+      "voiceDuration": 7.591667,
+      "sentences": [
+        {
+          "text": "There is no strife, no prejudice, no national conflict in outer space as yet.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-5.mp3"
+        }
+      ]
+    },
+    {
+      "start": 79.24,
+      "end": 81.605,
+      "text": "Its hazards are hostile to us all.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-6.mp3",
+      "voiceDuration": 3.816667,
+      "sentences": [
+        {
+          "text": "Its hazards are hostile to us all.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-6.mp3"
+        }
+      ]
+    },
+    {
+      "start": 82.13,
+      "end": 90.845,
+      "text": "Its conquest deserves the best of all mankind, and its opportunity for peaceful cooperation may never come again.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-7.mp3",
+      "voiceDuration": 10.441667,
+      "sentences": [
+        {
+          "text": "Its conquest deserves the best of all mankind, and its opportunity for peaceful cooperation may never come again.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-7.mp3"
+        }
+      ]
+    },
+    {
+      "start": 91.73,
+      "end": 96.515,
+      "text": "But why, some say, the moon? Why choose this as our goal?",
+      "captionRanges": [
+        {
+          "start": 91.73,
+          "end": 93.785
+        },
+        {
+          "start": 94.385,
+          "end": 96.515
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-8.mp3",
+      "voiceDuration": 6.458333,
+      "sentences": [
+        {
+          "text": "But why, some say, the moon?",
+          "voice": "assets/catalog/voice/nasa-moon-speech-sentence-8-0.mp3"
+        },
+        {
+          "text": "Why choose this as our goal?",
+          "voice": "assets/catalog/voice/nasa-moon-speech-sentence-8-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 97.265,
+      "end": 101.015,
+      "text": "And they may well ask why climb the highest mountain?",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-9.mp3",
+      "voiceDuration": 4.841667,
+      "sentences": [
+        {
+          "text": "And they may well ask why climb the highest mountain?",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-9.mp3"
+        }
+      ]
+    },
+    {
+      "start": 101.68,
+      "end": 107.43,
+      "text": "Why, 35 years ago, fly the Atlantic? Why does Rice play Texas?",
+      "captionRanges": [
+        {
+          "start": 101.68,
+          "end": 105.125
+        },
+        {
+          "start": 105.55,
+          "end": 107.43
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-10.mp3",
+      "voiceDuration": 8.208333,
+      "sentences": [
+        {
+          "text": "Why, 35 years ago, fly the Atlantic?",
+          "voice": "assets/catalog/voice/nasa-moon-speech-sentence-10-0.mp3"
+        },
+        {
+          "text": "Why does Rice play Texas?",
+          "voice": "assets/catalog/voice/nasa-moon-speech-sentence-10-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 107.71,
+      "end": 109.64,
+      "text": "We choose to go to the Moon.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-11.mp3",
+      "voiceDuration": 2.891667,
+      "sentences": [
+        {
+          "text": "We choose to go to the Moon.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-11.mp3"
+        }
+      ]
+    },
+    {
+      "start": 110.37,
+      "end": 112.19,
+      "text": "We choose to go to the Moon.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-12.mp3",
+      "voiceDuration": 2.891667,
+      "sentences": [
+        {
+          "text": "We choose to go to the Moon.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-12.mp3"
+        }
+      ]
+    },
+    {
+      "start": 118.28,
+      "end": 126.21,
+      "text": "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-13.mp3",
+      "voiceDuration": 9.941667,
+      "sentences": [
+        {
+          "text": "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-13.mp3"
+        }
+      ]
+    },
+    {
+      "start": 126.62,
+      "end": 143.63,
+      "text": "Because that goal will serve to organize and measure the best of our energies and skills, because that challenge is one that we are willing to accept, one we are unwilling to postpone, and one we intend to win, and the others, too.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-14.mp3",
+      "voiceDuration": 19.141667,
+      "sentences": [
+        {
+          "text": "Because that goal will serve to organize and measure the best of our energies and skills, because that challenge is one that we are willing to accept, one we are unwilling to postpone, and one we intend to win, and the others, too.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-14.mp3"
+        }
+      ]
+    },
+    {
+      "start": 151.055,
+      "end": 166.145,
+      "text": "It is for these reasons that I regard the decision last year to shift our efforts in space from low to high gear as among the most important decisions that will be made during my incumbency in the office of the presidency.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-15.mp3",
+      "voiceDuration": 18.516667,
+      "sentences": [
+        {
+          "text": "It is for these reasons that I regard the decision last year to shift our efforts in space from low to high gear as among the most important decisions that will be made during my incumbency in the office of the presidency.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-15.mp3"
+        }
+      ]
+    },
+    {
+      "start": 166.775,
+      "end": 176.405,
+      "text": "In the last 24 hours, we have seen facilities now being created for the greatest and most complex exploration in man’s history.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-16.mp3",
+      "voiceDuration": 11.841667,
+      "sentences": [
+        {
+          "text": "In the last 24 hours, we have seen facilities now being created for the greatest and most complex exploration in man’s history.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-16.mp3"
+        }
+      ]
+    },
+    {
+      "start": 177.095,
+      "end": 196.115,
+      "text": "We have felt the ground shake and the air shattered by the testing of a Saturn C-1 booster rocket, many times as powerful as the Atlas which launched John Glenn, generating power equivalent to 10,000 automobiles with their accelerator on the floor.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-17.mp3",
+      "voiceDuration": 20.316667,
+      "sentences": [
+        {
+          "text": "We have felt the ground shake and the air shattered by the testing of a Saturn C-1 booster rocket, many times as powerful as the Atlas which launched John Glenn, generating power equivalent to 10,000 automobiles with their accelerator on the floor.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-17.mp3"
+        }
+      ]
+    },
+    {
+      "start": 196.775,
+      "end": 225.97,
+      "text": "We have seen the site where five F-1 rocket engines, each one as powerful as all eight engines of the Saturn combined, will be clustered together to make the advanced Saturn missile, assembled in a new building to be built at Cape Canaveral as tall as a 48-story structure, as wide as a city block, and as long as two lengths of this field.",
+      "voice": "assets/catalog/voice/nasa-moon-speech-card-18.mp3",
+      "voiceDuration": 28.541667,
+      "sentences": [
+        {
+          "text": "We have seen the site where five F-1 rocket engines, each one as powerful as all eight engines of the Saturn combined, will be clustered together to make the advanced Saturn missile, assembled in a new building to be built at Cape Canaveral as tall as a 48-story structure, as wide as a city block, and as long as two lengths of this field.",
+          "voice": "assets/catalog/voice/nasa-moon-speech-card-18.mp3"
+        }
+      ]
+    }
+  ]
+}

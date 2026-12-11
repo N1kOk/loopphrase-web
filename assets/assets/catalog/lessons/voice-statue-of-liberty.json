@@ -1,0 +1,593 @@
+{
+  "id": "voice-statue-of-liberty",
+  "revision": "voa-2025-02-23-abd9a3c7a0",
+  "parts": [
+    {
+      "start": 0.245,
+      "end": 8.515,
+      "text": "The Statue of Liberty has served as the guardian of New York Harbor for nearly 150 years.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-0.mp3",
+      "voiceDuration": 9.666667,
+      "sentences": [
+        {
+          "text": "The Statue of Liberty has served as the guardian of New York Harbor for nearly 150 years.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-0.mp3"
+        }
+      ]
+    },
+    {
+      "start": 9.447,
+      "end": 14.515,
+      "text": "The statue might be one of the most photographed works of art in the world.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-1.mp3",
+      "voiceDuration": 6.841667,
+      "sentences": [
+        {
+          "text": "The statue might be one of the most photographed works of art in the world.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 15.935,
+      "end": 23.125,
+      "text": "A French sculptor, Frédéric Auguste Bartholdi, designed it in the late 1800s.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-2.mp3",
+      "voiceDuration": 7.816667,
+      "sentences": [
+        {
+          "text": "A French sculptor, Frédéric Auguste Bartholdi, designed it in the late 1800s.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 23.947,
+      "end": 29.665,
+      "text": "Today the monument remains a beautiful sight on the New York skyline.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-3.mp3",
+      "voiceDuration": 6.166667,
+      "sentences": [
+        {
+          "text": "Today the monument remains a beautiful sight on the New York skyline.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-3.mp3"
+        }
+      ]
+    },
+    {
+      "start": 31.067,
+      "end": 37.285,
+      "text": "The materials required for building the Statue of Liberty were almost lost at sea.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-4.mp3",
+      "voiceDuration": 7.816667,
+      "sentences": [
+        {
+          "text": "The materials required for building the Statue of Liberty were almost lost at sea.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-4.mp3"
+        }
+      ]
+    },
+    {
+      "start": 38.195,
+      "end": 45.835,
+      "text": "In 1885, the ship carrying those materials nearly sank in stormy seas.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-5.mp3",
+      "voiceDuration": 8.216667,
+      "sentences": [
+        {
+          "text": "In 1885, the ship carrying those materials nearly sank in stormy seas.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-5.mp3"
+        }
+      ]
+    },
+    {
+      "start": 46.925,
+      "end": 52.345,
+      "text": "Luckily, the ship survived. It arrived in June of that year.",
+      "captionRanges": [
+        {
+          "start": 46.925,
+          "end": 49.135
+        },
+        {
+          "start": 49.775,
+          "end": 52.345
+        }
+      ],
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-6.mp3",
+      "voiceDuration": 6.433333,
+      "sentences": [
+        {
+          "text": "Luckily, the ship survived.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-sentence-6-0.mp3"
+        },
+        {
+          "text": "It arrived in June of that year.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-sentence-6-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 53.525,
+      "end": 61.645,
+      "text": "By 1886, the Statue of Liberty was erected on what was then called Bedloe’s Island.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-7.mp3",
+      "voiceDuration": 8.416667,
+      "sentences": [
+        {
+          "text": "By 1886, the Statue of Liberty was erected on what was then called Bedloe’s Island.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-7.mp3"
+        }
+      ]
+    },
+    {
+      "start": 62.795,
+      "end": 65.845,
+      "text": "The statue was officially opened that year.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-8.mp3",
+      "voiceDuration": 4.116667,
+      "sentences": [
+        {
+          "text": "The statue was officially opened that year.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-8.mp3"
+        }
+      ]
+    },
+    {
+      "start": 66.785,
+      "end": 72.535,
+      "text": "Many years later, the island was given a new name: Liberty Island.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-9.mp3",
+      "voiceDuration": 6.716667,
+      "sentences": [
+        {
+          "text": "Many years later, the island was given a new name: Liberty Island.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-9.mp3"
+        }
+      ]
+    },
+    {
+      "start": 74.075,
+      "end": 81.085,
+      "text": "“Lady Liberty,” as many people call the statue, was a gift from the people of France.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-10.mp3",
+      "voiceDuration": 7.241667,
+      "sentences": [
+        {
+          "text": "“Lady Liberty,” as many people call the statue, was a gift from the people of France.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-10.mp3"
+        }
+      ]
+    },
+    {
+      "start": 81.972,
+      "end": 85.795,
+      "text": "Its full name is “Liberty Enlightening the World.”",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-11.mp3",
+      "voiceDuration": 5.366667,
+      "sentences": [
+        {
+          "text": "Its full name is “Liberty Enlightening the World.”",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-11.mp3"
+        }
+      ]
+    },
+    {
+      "start": 87.207,
+      "end": 93.745,
+      "text": "The United States and France have been friends and allies since the American Revolution.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-12.mp3",
+      "voiceDuration": 7.691667,
+      "sentences": [
+        {
+          "text": "The United States and France have been friends and allies since the American Revolution.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-12.mp3"
+        }
+      ]
+    },
+    {
+      "start": 94.685,
+      "end": 99.865,
+      "text": "France helped the American colonial armies defeat British forces.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-13.mp3",
+      "voiceDuration": 6.166667,
+      "sentences": [
+        {
+          "text": "France helped the American colonial armies defeat British forces.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-13.mp3"
+        }
+      ]
+    },
+    {
+      "start": 100.805,
+      "end": 104.605,
+      "text": "The war officially ended in 1783.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-14.mp3",
+      "voiceDuration": 5.141667,
+      "sentences": [
+        {
+          "text": "The war officially ended in 1783.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-14.mp3"
+        }
+      ]
+    },
+    {
+      "start": 105.695,
+      "end": 110.485,
+      "text": "A few years later, the French rebelled against their king.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-15.mp3",
+      "voiceDuration": 5.616667,
+      "sentences": [
+        {
+          "text": "A few years later, the French rebelled against their king.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-15.mp3"
+        }
+      ]
+    },
+    {
+      "start": 112.085,
+      "end": 124.225,
+      "text": "France had wanted to give the statue to the United States on the 100th anniversary of the Declaration of Independence — July 4th, 1876.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-16.mp3",
+      "voiceDuration": 12.241667,
+      "sentences": [
+        {
+          "text": "France had wanted to give the statue to the United States on the 100th anniversary of the Declaration of Independence — July 4th, 1876.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-16.mp3"
+        }
+      ]
+    },
+    {
+      "start": 125.285,
+      "end": 130.915,
+      "text": "But technical problems and lack of money delayed the project.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-17.mp3",
+      "voiceDuration": 5.266667,
+      "sentences": [
+        {
+          "text": "But technical problems and lack of money delayed the project.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-17.mp3"
+        }
+      ]
+    },
+    {
+      "start": 132.095,
+      "end": 140.215,
+      "text": "France finally officially presented the statue to the United States in Paris in 1884.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-18.mp3",
+      "voiceDuration": 8.641667,
+      "sentences": [
+        {
+          "text": "France finally officially presented the statue to the United States in Paris in 1884.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-18.mp3"
+        }
+      ]
+    },
+    {
+      "start": 141.395,
+      "end": 146.575,
+      "text": "A pedestal to hold the 200 tons of weight was finished later.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-19.mp3",
+      "voiceDuration": 5.766667,
+      "sentences": [
+        {
+          "text": "A pedestal to hold the 200 tons of weight was finished later.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-19.mp3"
+        }
+      ]
+    },
+    {
+      "start": 147.575,
+      "end": 153.925,
+      "text": "The statue also needed a structure that could hold its weight of more than 200 tons.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-20.mp3",
+      "voiceDuration": 8.916667,
+      "sentences": [
+        {
+          "text": "The statue also needed a structure that could hold its weight of more than 200 tons.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-20.mp3"
+        }
+      ]
+    },
+    {
+      "start": 155.105,
+      "end": 161.875,
+      "text": "French engineer Alexandre Gustave Eiffel created the necessary technology.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-21.mp3",
+      "voiceDuration": 7.691667,
+      "sentences": [
+        {
+          "text": "French engineer Alexandre Gustave Eiffel created the necessary technology.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-21.mp3"
+        }
+      ]
+    },
+    {
+      "start": 162.545,
+      "end": 165.925,
+      "text": "Later, he designed the Eiffel Tower in Paris.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-22.mp3",
+      "voiceDuration": 4.691667,
+      "sentences": [
+        {
+          "text": "Later, he designed the Eiffel Tower in Paris.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-22.mp3"
+        }
+      ]
+    },
+    {
+      "start": 167.352,
+      "end": 173.065,
+      "text": "Eiffel and others worked in Paris to produce a strong support system for the statue.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-23.mp3",
+      "voiceDuration": 8.841667,
+      "sentences": [
+        {
+          "text": "Eiffel and others worked in Paris to produce a strong support system for the statue.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-23.mp3"
+        }
+      ]
+    },
+    {
+      "start": 173.975,
+      "end": 179.875,
+      "text": "The design also had to have the ability to move a little in strong winds.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-24.mp3",
+      "voiceDuration": 7.266667,
+      "sentences": [
+        {
+          "text": "The design also had to have the ability to move a little in strong winds.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-24.mp3"
+        }
+      ]
+    },
+    {
+      "start": 181.385,
+      "end": 190.645,
+      "text": "In France, workers separated the statue into 350 pieces, put them on a ship and sent them across the ocean.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-25.mp3",
+      "voiceDuration": 10.741667,
+      "sentences": [
+        {
+          "text": "In France, workers separated the statue into 350 pieces, put them on a ship and sent them across the ocean.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-25.mp3"
+        }
+      ]
+    },
+    {
+      "start": 191.855,
+      "end": 199.915,
+      "text": "After surviving the rough seas, the statue arrived in New York in more than 200 wooden boxes.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-26.mp3",
+      "voiceDuration": 8.891667,
+      "sentences": [
+        {
+          "text": "After surviving the rough seas, the statue arrived in New York in more than 200 wooden boxes.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-26.mp3"
+        }
+      ]
+    },
+    {
+      "start": 200.855,
+      "end": 205.945,
+      "text": "It took workers four months to build the statue on the pedestal.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-27.mp3",
+      "voiceDuration": 5.991667,
+      "sentences": [
+        {
+          "text": "It took workers four months to build the statue on the pedestal.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-27.mp3"
+        }
+      ]
+    },
+    {
+      "start": 207.155,
+      "end": 214.975,
+      "text": "On October 28th, 1886, President Grover Cleveland accepted the statue in a ceremony.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-28.mp3",
+      "voiceDuration": 9.891667,
+      "sentences": [
+        {
+          "text": "On October 28th, 1886, President Grover Cleveland accepted the statue in a ceremony.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-28.mp3"
+        }
+      ]
+    },
+    {
+      "start": 215.705,
+      "end": 224.605,
+      "text": "He said: “We will not forget that Liberty has here made her home; nor shall her chosen altar be neglected.”",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-29.mp3",
+      "voiceDuration": 9.491667,
+      "sentences": [
+        {
+          "text": "He said: “We will not forget that Liberty has here made her home; nor shall her chosen altar be neglected.”",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-29.mp3"
+        }
+      ]
+    },
+    {
+      "start": 226.025,
+      "end": 232.855,
+      "text": "Throughout history, the idea of liberty has often been represented by images of a woman.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-30.mp3",
+      "voiceDuration": 8.141667,
+      "sentences": [
+        {
+          "text": "Throughout history, the idea of liberty has often been represented by images of a woman.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-30.mp3"
+        }
+      ]
+    },
+    {
+      "start": 234.095,
+      "end": 240.205,
+      "text": "Historians say the statue’s face was created to look like Bartholdi’s mother.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-31.mp3",
+      "voiceDuration": 7.516667,
+      "sentences": [
+        {
+          "text": "Historians say the statue’s face was created to look like Bartholdi’s mother.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-31.mp3"
+        }
+      ]
+    },
+    {
+      "start": 241.205,
+      "end": 244.555,
+      "text": "Her right arm holds a torch high in the air.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-32.mp3",
+      "voiceDuration": 4.341667,
+      "sentences": [
+        {
+          "text": "Her right arm holds a torch high in the air.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-32.mp3"
+        }
+      ]
+    },
+    {
+      "start": 245.525,
+      "end": 255.625,
+      "text": "Her left arm holds a tablet with the date of America’s Declaration of Independence — July 4th, 1776.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-33.mp3",
+      "voiceDuration": 10.666667,
+      "sentences": [
+        {
+          "text": "Her left arm holds a tablet with the date of America’s Declaration of Independence — July 4th, 1776.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-33.mp3"
+        }
+      ]
+    },
+    {
+      "start": 256.955,
+      "end": 262.435,
+      "text": "On her head, the Statue of Liberty wears a crown with seven points.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-34.mp3",
+      "voiceDuration": 5.766667,
+      "sentences": [
+        {
+          "text": "On her head, the Statue of Liberty wears a crown with seven points.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-34.mp3"
+        }
+      ]
+    },
+    {
+      "start": 263.248,
+      "end": 272.605,
+      "text": "Each point is meant to represent the light of freedom as it shines on the seven seas and seven continents of the world.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-35.mp3",
+      "voiceDuration": 10.141667,
+      "sentences": [
+        {
+          "text": "Each point is meant to represent the light of freedom as it shines on the seven seas and seven continents of the world.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-35.mp3"
+        }
+      ]
+    },
+    {
+      "start": 273.635,
+      "end": 279.205,
+      "text": "The 25 windows in the crown represent gemstones found on Earth.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-36.mp3",
+      "voiceDuration": 6.491667,
+      "sentences": [
+        {
+          "text": "The 25 windows in the crown represent gemstones found on Earth.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-36.mp3"
+        }
+      ]
+    },
+    {
+      "start": 280.295,
+      "end": 284.905,
+      "text": "A chain that represents oppression lies broken at her feet.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-37.mp3",
+      "voiceDuration": 5.691667,
+      "sentences": [
+        {
+          "text": "A chain that represents oppression lies broken at her feet.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-37.mp3"
+        }
+      ]
+    },
+    {
+      "start": 286.325,
+      "end": 292.405,
+      "text": "Lady Liberty was officially named a National Monument in 1924.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-38.mp3",
+      "voiceDuration": 7.516667,
+      "sentences": [
+        {
+          "text": "Lady Liberty was officially named a National Monument in 1924.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-38.mp3"
+        }
+      ]
+    },
+    {
+      "start": 293.615,
+      "end": 302.905,
+      "text": "Liberty Island and Fort Wood have been overseen by the U.S. National Park Service since 1933.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-39.mp3",
+      "voiceDuration": 9.091667,
+      "sentences": [
+        {
+          "text": "Liberty Island and Fort Wood have been overseen by the U.S. National Park Service since 1933.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-39.mp3"
+        }
+      ]
+    },
+    {
+      "start": 303.987,
+      "end": 312.325,
+      "text": "The Statue of Liberty has survived damage caused by time, visits by millions of people and the weather.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-40.mp3",
+      "voiceDuration": 9.216667,
+      "sentences": [
+        {
+          "text": "The Statue of Liberty has survived damage caused by time, visits by millions of people and the weather.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-40.mp3"
+        }
+      ]
+    },
+    {
+      "start": 313.235,
+      "end": 322.345,
+      "text": "It stood firm during a destructive storm, Hurricane Sandy, which struck the East Coast in October of 2012.",
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-41.mp3",
+      "voiceDuration": 9.641667,
+      "sentences": [
+        {
+          "text": "It stood firm during a destructive storm, Hurricane Sandy, which struck the East Coast in October of 2012.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-card-41.mp3"
+        }
+      ]
+    },
+    {
+      "start": 323.165,
+      "end": 331.272,
+      "text": "But Liberty Island suffered damage, requiring major repairs. I’m Anna Matteo.",
+      "captionRanges": [
+        {
+          "start": 323.165,
+          "end": 329.065
+        },
+        {
+          "start": 329.975,
+          "end": 331.272
+        }
+      ],
+      "voice": "assets/catalog/voice/voice-statue-of-liberty-card-42.mp3",
+      "voiceDuration": 9.108333,
+      "sentences": [
+        {
+          "text": "But Liberty Island suffered damage, requiring major repairs.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-sentence-42-0.mp3"
+        },
+        {
+          "text": "I’m Anna Matteo.",
+          "voice": "assets/catalog/voice/voice-statue-of-liberty-sentence-42-1.mp3"
+        }
+      ]
+    }
+  ]
+}

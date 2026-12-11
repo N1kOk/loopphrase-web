@@ -1,0 +1,752 @@
+{
+  "id": "nasa-save-the-bees",
+  "revision": "1",
+  "parts": [
+    {
+      "start": 0.075,
+      "end": 5.22,
+      "text": "We are back with Anna and Caroline and the bees.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-0.mp3",
+      "voiceDuration": 4.841667,
+      "sentences": [
+        {
+          "text": "We are back with Anna and Caroline and the bees.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-0.mp3"
+        }
+      ]
+    },
+    {
+      "start": 5.22,
+      "end": 10.167,
+      "text": "Last time, Anna was afraid. I'm not afraid of bees!",
+      "captionRanges": [
+        {
+          "start": 5.22,
+          "end": 8.16
+        },
+        {
+          "start": 8.56,
+          "end": 10.167
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-1.mp3",
+      "voiceDuration": 6.608333,
+      "sentences": [
+        {
+          "text": "Last time, Anna was afraid.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-1-0.mp3"
+        },
+        {
+          "text": "I'm not afraid of bees!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-1-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 10.167,
+      "end": 14.085,
+      "text": "But Caroline is helping her to stay safe.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-2.mp3",
+      "voiceDuration": 3.916667,
+      "sentences": [
+        {
+          "text": "But Caroline is helping her to stay safe.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 14.865,
+      "end": 20.61,
+      "text": "Look at sentences that start with \"If\" to find more conditional sentences.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-3.mp3",
+      "voiceDuration": 7.116667,
+      "sentences": [
+        {
+          "text": "Look at sentences that start with \"If\" to find more conditional sentences.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-3.mp3"
+        }
+      ]
+    },
+    {
+      "start": 20.61,
+      "end": 31.125,
+      "text": "Remember, Type 1 conditionals use the present tense and \"will,\" and Type 2 use the past tense and \"would.\"",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-4.mp3",
+      "voiceDuration": 10.016667,
+      "sentences": [
+        {
+          "text": "Remember, Type 1 conditionals use the present tense and \"will,\" and Type 2 use the past tense and \"would.\"",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-4.mp3"
+        }
+      ]
+    },
+    {
+      "start": 32.055,
+      "end": 38.205,
+      "text": "Now, let's find out what happens with Anna and the bees.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-5.mp3",
+      "voiceDuration": 5.041667,
+      "sentences": [
+        {
+          "text": "Now, let's find out what happens with Anna and the bees.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-5.mp3"
+        }
+      ]
+    },
+    {
+      "start": 39.465,
+      "end": 42.705,
+      "text": "I have a feeling that your fear of bees will be gone soon.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-6.mp3",
+      "voiceDuration": 5.541667,
+      "sentences": [
+        {
+          "text": "I have a feeling that your fear of bees will be gone soon.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-6.mp3"
+        }
+      ]
+    },
+    {
+      "start": 42.735,
+      "end": 45.51,
+      "text": "There are things beekeepers do to protect ourselves.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-7.mp3",
+      "voiceDuration": 4.691667,
+      "sentences": [
+        {
+          "text": "There are things beekeepers do to protect ourselves.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-7.mp3"
+        }
+      ]
+    },
+    {
+      "start": 45.51,
+      "end": 51.075,
+      "text": "For example, we wear protective clothing. This is a beekeeper’s veil, suit and gloves.",
+      "captionRanges": [
+        {
+          "start": 45.51,
+          "end": 47.745
+        },
+        {
+          "start": 48.135,
+          "end": 51.075
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-8.mp3",
+      "voiceDuration": 9.233333,
+      "sentences": [
+        {
+          "text": "For example, we wear protective clothing.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-8-0.mp3"
+        },
+        {
+          "text": "This is a beekeeper’s veil, suit and gloves.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-8-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 52.455,
+      "end": 54.047,
+      "text": "There are other things we can do, too.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-9.mp3",
+      "voiceDuration": 3.841667,
+      "sentences": [
+        {
+          "text": "There are other things we can do, too.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-9.mp3"
+        }
+      ]
+    },
+    {
+      "start": 55.035,
+      "end": 57.765,
+      "text": "If I use the smoker, the bees will stay calm.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-10.mp3",
+      "voiceDuration": 4.466667,
+      "sentences": [
+        {
+          "text": "If I use the smoker, the bees will stay calm.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-10.mp3"
+        }
+      ]
+    },
+    {
+      "start": 59.23,
+      "end": 64.935,
+      "text": "Let’s use smoke. Lots of smoke. Okay, Anna, that’s enough smoke.",
+      "captionRanges": [
+        {
+          "start": 59.23,
+          "end": 60.36
+        },
+        {
+          "start": 60.57,
+          "end": 62.07
+        },
+        {
+          "start": 62.715,
+          "end": 64.935
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-11.mp3",
+      "voiceDuration": 8.375,
+      "sentences": [
+        {
+          "text": "Let’s use smoke.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-11-0.mp3"
+        },
+        {
+          "text": "Lots of smoke.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-11-1.mp3"
+        },
+        {
+          "text": "Okay, Anna, that’s enough smoke.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-11-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 65.385,
+      "end": 67.575,
+      "text": "Another thing you can do is stay calm.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-12.mp3",
+      "voiceDuration": 4.166667,
+      "sentences": [
+        {
+          "text": "Another thing you can do is stay calm.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-12.mp3"
+        }
+      ]
+    },
+    {
+      "start": 70.245,
+      "end": 73.267,
+      "text": "Okay, when I lift the frame, you will see the bees.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-13.mp3",
+      "voiceDuration": 5.241667,
+      "sentences": [
+        {
+          "text": "Okay, when I lift the frame, you will see the bees.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-13.mp3"
+        }
+      ]
+    },
+    {
+      "start": 74.505,
+      "end": 79.425,
+      "text": "I’m ready. Let's do this thing! Okay, let's put on our protective clothing.",
+      "captionRanges": [
+        {
+          "start": 74.505,
+          "end": 75.495
+        },
+        {
+          "start": 75.615,
+          "end": 79.425
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-14.mp3",
+      "voiceDuration": 8.325,
+      "sentences": [
+        {
+          "text": "I’m ready.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-14-0.mp3"
+        },
+        {
+          "text": "Let's do this thing!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-14-1.mp3"
+        },
+        {
+          "text": "Okay, let's put on our protective clothing.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-14-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 80.415,
+      "end": 83.925,
+      "text": "I will carefully take out a frame. This is where the bees live.",
+      "captionRanges": [
+        {
+          "start": 80.415,
+          "end": 82.215
+        },
+        {
+          "start": 82.485,
+          "end": 83.925
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-15.mp3",
+      "voiceDuration": 6.858333,
+      "sentences": [
+        {
+          "text": "I will carefully take out a frame.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-15-0.mp3"
+        },
+        {
+          "text": "This is where the bees live.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-15-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 84.165,
+      "end": 87.195,
+      "text": "There are worker bees, drone bees and the queen bee.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-16.mp3",
+      "voiceDuration": 4.591667,
+      "sentences": [
+        {
+          "text": "There are worker bees, drone bees and the queen bee.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-16.mp3"
+        }
+      ]
+    },
+    {
+      "start": 87.525,
+      "end": 90.885,
+      "text": "The bees have different jobs. The queen bee lays the eggs.",
+      "captionRanges": [
+        {
+          "start": 87.525,
+          "end": 89.205
+        },
+        {
+          "start": 89.265,
+          "end": 90.885
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-17.mp3",
+      "voiceDuration": 6.608333,
+      "sentences": [
+        {
+          "text": "The bees have different jobs.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-17-0.mp3"
+        },
+        {
+          "text": "The queen bee lays the eggs.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-17-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 91.155,
+      "end": 95.595,
+      "text": "The worker bees collect nectar and pollen from flowers and bring it back to the hive.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-18.mp3",
+      "voiceDuration": 6.916667,
+      "sentences": [
+        {
+          "text": "The worker bees collect nectar and pollen from flowers and bring it back to the hive.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-18.mp3"
+        }
+      ]
+    },
+    {
+      "start": 95.685,
+      "end": 98.565,
+      "text": "Then they make honey! Now, you hold the frame.",
+      "captionRanges": [
+        {
+          "start": 95.685,
+          "end": 96.795
+        },
+        {
+          "start": 97.185,
+          "end": 98.565
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-19.mp3",
+      "voiceDuration": 4.808333,
+      "sentences": [
+        {
+          "text": "Then they make honey!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-19-0.mp3"
+        },
+        {
+          "text": "Now, you hold the frame.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-19-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 99.045,
+      "end": 102.615,
+      "text": "There are the bees. There are so many!",
+      "captionRanges": [
+        {
+          "start": 99.045,
+          "end": 100.168
+        },
+        {
+          "start": 100.575,
+          "end": 102.615
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-20.mp3",
+      "voiceDuration": 4.233333,
+      "sentences": [
+        {
+          "text": "There are the bees.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-20-0.mp3"
+        },
+        {
+          "text": "There are so many!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-20-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 102.885,
+      "end": 108.147,
+      "text": "And they are so busy! Now I know why we say, “busy as a bee!”",
+      "captionRanges": [
+        {
+          "start": 102.885,
+          "end": 104.625
+        },
+        {
+          "start": 104.925,
+          "end": 108.147
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-21.mp3",
+      "voiceDuration": 7.808333,
+      "sentences": [
+        {
+          "text": "And they are so busy!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-21-0.mp3"
+        },
+        {
+          "text": "Now I know why we say, “busy as a bee!”",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-21-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 108.495,
+      "end": 114.135,
+      "text": "Good job, Anna. Caroline, bees are beautiful and important.",
+      "captionRanges": [
+        {
+          "start": 108.495,
+          "end": 109.6
+        },
+        {
+          "start": 110.235,
+          "end": 114.135
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-22.mp3",
+      "voiceDuration": 7.158333,
+      "sentences": [
+        {
+          "text": "Good job, Anna.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-22-0.mp3"
+        },
+        {
+          "text": "Caroline, bees are beautiful and important.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-22-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 114.705,
+      "end": 118.545,
+      "text": "If I wanted to help the bees, what would I do?",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-23.mp3",
+      "voiceDuration": 4.466667,
+      "sentences": [
+        {
+          "text": "If I wanted to help the bees, what would I do?",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-23.mp3"
+        }
+      ]
+    },
+    {
+      "start": 118.815,
+      "end": 122.295,
+      "text": "Great question. You can plant native flowers that bees like.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-24.mp3",
+      "voiceDuration": 5.833333,
+      "sentences": [
+        {
+          "text": "Great question.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-24-0.mp3"
+        },
+        {
+          "text": "You can plant native flowers that bees like.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-24-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 122.295,
+      "end": 124.755,
+      "text": "Here’s a book to help you know which ones to plant.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-25.mp3",
+      "voiceDuration": 5.116667,
+      "sentences": [
+        {
+          "text": "Here’s a book to help you know which ones to plant.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-25.mp3"
+        }
+      ]
+    },
+    {
+      "start": 124.965,
+      "end": 132.375,
+      "text": "It’s a beautiful book. And look, it tells you which bees like which types of flowers.",
+      "captionRanges": [
+        {
+          "start": 124.965,
+          "end": 126.705
+        },
+        {
+          "start": 127.065,
+          "end": 132.375
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-26.mp3",
+      "voiceDuration": 8.608333,
+      "sentences": [
+        {
+          "text": "It’s a beautiful book.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-26-0.mp3"
+        },
+        {
+          "text": "And look, it tells you which bees like which types of flowers.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-26-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 132.405,
+      "end": 135.915,
+      "text": "It also tells you how the flowers affect the flavor of the honey.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-27.mp3",
+      "voiceDuration": 5.566667,
+      "sentences": [
+        {
+          "text": "It also tells you how the flowers affect the flavor of the honey.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-27.mp3"
+        }
+      ]
+    },
+    {
+      "start": 136.365,
+      "end": 139.485,
+      "text": "Flowers make a big difference to bees.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-28.mp3",
+      "voiceDuration": 4.041667,
+      "sentences": [
+        {
+          "text": "Flowers make a big difference to bees.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-28.mp3"
+        }
+      ]
+    },
+    {
+      "start": 139.725,
+      "end": 142.245,
+      "text": "If they don’t eat, they won’t live.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-29.mp3",
+      "voiceDuration": 3.416667,
+      "sentences": [
+        {
+          "text": "If they don’t eat, they won’t live.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-29.mp3"
+        }
+      ]
+    },
+    {
+      "start": 142.725,
+      "end": 145.215,
+      "text": "Buying local honey also helps the bees.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-30.mp3",
+      "voiceDuration": 3.366667,
+      "sentences": [
+        {
+          "text": "Buying local honey also helps the bees.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-30.mp3"
+        }
+      ]
+    },
+    {
+      "start": 145.215,
+      "end": 147.945,
+      "text": "If you want to help bees, do those two things.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-31.mp3",
+      "voiceDuration": 4.491667,
+      "sentences": [
+        {
+          "text": "If you want to help bees, do those two things.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-31.mp3"
+        }
+      ]
+    },
+    {
+      "start": 148.575,
+      "end": 151.23,
+      "text": "I learned a lot about bees.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-32.mp3",
+      "voiceDuration": 3.366667,
+      "sentences": [
+        {
+          "text": "I learned a lot about bees.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-32.mp3"
+        }
+      ]
+    },
+    {
+      "start": 151.23,
+      "end": 156.555,
+      "text": "Hey, if I worked with bees, I would not need protective clothing!",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-33.mp3",
+      "voiceDuration": 5.791667,
+      "sentences": [
+        {
+          "text": "Hey, if I worked with bees, I would not need protective clothing!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-33.mp3"
+        }
+      ]
+    },
+    {
+      "start": 156.615,
+      "end": 160.335,
+      "text": "Guess what? That was a Type 2 conditional.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-34.mp3",
+      "voiceDuration": 5.183333,
+      "sentences": [
+        {
+          "text": "Guess what?",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-34-0.mp3"
+        },
+        {
+          "text": "That was a Type 2 conditional.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-34-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 160.335,
+      "end": 163.548,
+      "text": "And I heard a Type 1 conditional, too.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-35.mp3",
+      "voiceDuration": 4.316667,
+      "sentences": [
+        {
+          "text": "And I heard a Type 1 conditional, too.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-35.mp3"
+        }
+      ]
+    },
+    {
+      "start": 165.105,
+      "end": 167.655,
+      "text": "If they don’t eat, they won’t live.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-36.mp3",
+      "voiceDuration": 3.416667,
+      "sentences": [
+        {
+          "text": "If they don’t eat, they won’t live.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-36.mp3"
+        }
+      ]
+    },
+    {
+      "start": 168.645,
+      "end": 174.255,
+      "text": "Thanks for the book, Caroline, and the bee puppet and for teaching me about bees.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-37.mp3",
+      "voiceDuration": 7.491667,
+      "sentences": [
+        {
+          "text": "Thanks for the book, Caroline, and the bee puppet and for teaching me about bees.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-37.mp3"
+        }
+      ]
+    },
+    {
+      "start": 174.585,
+      "end": 178.577,
+      "text": "Look, I’m not scared. Good job, Anna.",
+      "captionRanges": [
+        {
+          "start": 174.585,
+          "end": 177.105
+        },
+        {
+          "start": 177.195,
+          "end": 178.577
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-38.mp3",
+      "voiceDuration": 5.508333,
+      "sentences": [
+        {
+          "text": "Look, I’m not scared.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-38-0.mp3"
+        },
+        {
+          "text": "Good job, Anna.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-38-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 178.577,
+      "end": 181.41,
+      "text": "If you ever want to see the bees again, I’ll be here!",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-39.mp3",
+      "voiceDuration": 4.666667,
+      "sentences": [
+        {
+          "text": "If you ever want to see the bees again, I’ll be here!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-card-39.mp3"
+        }
+      ]
+    },
+    {
+      "start": 181.41,
+      "end": 184.41,
+      "text": "You have my business card. I'll let you see yourself out.",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-40.mp3",
+      "voiceDuration": 5.708333,
+      "sentences": [
+        {
+          "text": "You have my business card.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-40-0.mp3"
+        },
+        {
+          "text": "I'll let you see yourself out.",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-40-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 184.41,
+      "end": 188.235,
+      "text": "Thanks! Bye! I will plant tons of flowers!",
+      "voice": "assets/catalog/voice/nasa-save-the-bees-card-41.mp3",
+      "voiceDuration": 5.425,
+      "sentences": [
+        {
+          "text": "Thanks!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-41-0.mp3"
+        },
+        {
+          "text": "Bye!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-41-1.mp3"
+        },
+        {
+          "text": "I will plant tons of flowers!",
+          "voice": "assets/catalog/voice/nasa-save-the-bees-sentence-41-2.mp3"
+        }
+      ]
+    }
+  ]
+}

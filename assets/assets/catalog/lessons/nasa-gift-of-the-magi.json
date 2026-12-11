@@ -1,0 +1,533 @@
+{
+  "id": "nasa-gift-of-the-magi",
+  "revision": "1",
+  "parts": [
+    {
+      "start": 0.045,
+      "end": 5.175,
+      "text": "Jim looked about the room as if he were looking for something.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-0.mp3",
+      "voiceDuration": 5.441667,
+      "sentences": [
+        {
+          "text": "Jim looked about the room as if he were looking for something.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-0.mp3"
+        }
+      ]
+    },
+    {
+      "start": 6.495,
+      "end": 9.915,
+      "text": "\"You say your hair is gone?\" he asked.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-1.mp3",
+      "voiceDuration": 4.066667,
+      "sentences": [
+        {
+          "text": "\"You say your hair is gone?\" he asked.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 10.815,
+      "end": 13.695,
+      "text": "\"You need not look for it,\" said Della.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-2.mp3",
+      "voiceDuration": 3.741667,
+      "sentences": [
+        {
+          "text": "\"You need not look for it,\" said Della.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-2.mp3"
+        }
+      ]
+    },
+    {
+      "start": 13.695,
+      "end": 17.338,
+      "text": "\"It is sold, I tell you--sold and gone, too.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-3.mp3",
+      "voiceDuration": 4.491667,
+      "sentences": [
+        {
+          "text": "\"It is sold, I tell you--sold and gone, too.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-3.mp3"
+        }
+      ]
+    },
+    {
+      "start": 17.955,
+      "end": 23.985,
+      "text": "It is Christmas Eve, boy. Be good to me, for it was cut for you.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-4.mp3",
+      "voiceDuration": 7.233333,
+      "sentences": [
+        {
+          "text": "It is Christmas Eve, boy.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-sentence-4-0.mp3"
+        },
+        {
+          "text": "Be good to me, for it was cut for you.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-sentence-4-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 24.525,
+      "end": 34.245,
+      "text": "Maybe the hairs of my head were numbered,\" she went on with sudden serious sweetness, \"but nobody could ever count my love for you.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-5.mp3",
+      "voiceDuration": 10.591667,
+      "sentences": [
+        {
+          "text": "Maybe the hairs of my head were numbered,\" she went on with sudden serious sweetness, \"but nobody could ever count my love for you.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-5.mp3"
+        }
+      ]
+    },
+    {
+      "start": 35.895,
+      "end": 38,
+      "text": "Shall I put the meat on, Jim?\"",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-6.mp3",
+      "voiceDuration": 3.416667,
+      "sentences": [
+        {
+          "text": "Shall I put the meat on, Jim?\"",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-6.mp3"
+        }
+      ]
+    },
+    {
+      "start": 40.455,
+      "end": 45.975,
+      "text": "Jim seemed to awaken quickly and put his arms around Della.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-7.mp3",
+      "voiceDuration": 5.516667,
+      "sentences": [
+        {
+          "text": "Jim seemed to awaken quickly and put his arms around Della.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-7.mp3"
+        }
+      ]
+    },
+    {
+      "start": 46.155,
+      "end": 51.075,
+      "text": "Then he took a package from his coat and threw it on the table.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-8.mp3",
+      "voiceDuration": 5.866667,
+      "sentences": [
+        {
+          "text": "Then he took a package from his coat and threw it on the table.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-8.mp3"
+        }
+      ]
+    },
+    {
+      "start": 52.305,
+      "end": 55.515,
+      "text": "\"Do not make any mistake about me, Dell,\" he said.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-9.mp3",
+      "voiceDuration": 5.791667,
+      "sentences": [
+        {
+          "text": "\"Do not make any mistake about me, Dell,\" he said.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-9.mp3"
+        }
+      ]
+    },
+    {
+      "start": 55.965,
+      "end": 61.785,
+      "text": "\"I do not think there is any haircut that could make me like my girl any less.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-10.mp3",
+      "voiceDuration": 6.841667,
+      "sentences": [
+        {
+          "text": "\"I do not think there is any haircut that could make me like my girl any less.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-10.mp3"
+        }
+      ]
+    },
+    {
+      "start": 62.325,
+      "end": 68.055,
+      "text": "But if you will open that package you may see why you had me frightened at first.\"",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-11.mp3",
+      "voiceDuration": 7.866667,
+      "sentences": [
+        {
+          "text": "But if you will open that package you may see why you had me frightened at first.\"",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-11.mp3"
+        }
+      ]
+    },
+    {
+      "start": 69.79,
+      "end": 74.505,
+      "text": "White fingers quickly tore at the string and paper.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-12.mp3",
+      "voiceDuration": 5.266667,
+      "sentences": [
+        {
+          "text": "White fingers quickly tore at the string and paper.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-12.mp3"
+        }
+      ]
+    },
+    {
+      "start": 75.285,
+      "end": 89.985,
+      "text": "There was a scream of joy; and then, alas! a change to tears and cries, requiring the man of the house to use all his skill to calm his wife.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-13.mp3",
+      "voiceDuration": 12.858333,
+      "sentences": [
+        {
+          "text": "There was a scream of joy; and then, alas! a change to tears and cries, requiring the man of the house to use all his skill to calm his wife.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-13.mp3"
+        }
+      ]
+    },
+    {
+      "start": 91.185,
+      "end": 106.185,
+      "text": "For there were the combs -- the special set of objects to hold her hair that Della had wanted ever since she saw them in a shop window.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-14.mp3",
+      "voiceDuration": 10.166667,
+      "sentences": [
+        {
+          "text": "For there were the combs -- the special set of objects to hold her hair that Della had wanted ever since she saw them in a shop window.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-14.mp3"
+        }
+      ]
+    },
+    {
+      "start": 106.875,
+      "end": 120.915,
+      "text": "Beautiful combs, made of shells, with jewels at the edge --just the color to wear in the beautiful hair that was no longer hers.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-15.mp3",
+      "voiceDuration": 9.941667,
+      "sentences": [
+        {
+          "text": "Beautiful combs, made of shells, with jewels at the edge --just the color to wear in the beautiful hair that was no longer hers.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-15.mp3"
+        }
+      ]
+    },
+    {
+      "start": 122.355,
+      "end": 130.457,
+      "text": "They cost a lot of money, she knew, and her heart had wanted them without ever hoping to have them.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-16.mp3",
+      "voiceDuration": 8.316667,
+      "sentences": [
+        {
+          "text": "They cost a lot of money, she knew, and her heart had wanted them without ever hoping to have them.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-16.mp3"
+        }
+      ]
+    },
+    {
+      "start": 131.805,
+      "end": 142.575,
+      "text": "And now, the beautiful combs were hers, but the hair that should have touched them was gone.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-17.mp3",
+      "voiceDuration": 7.441667,
+      "sentences": [
+        {
+          "text": "And now, the beautiful combs were hers, but the hair that should have touched them was gone.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-17.mp3"
+        }
+      ]
+    },
+    {
+      "start": 144.615,
+      "end": 158.21,
+      "text": "But she held the combs to herself, and soon she was able to look up with a smile and say, \"My hair grows so fast, Jim!\"",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-18.mp3",
+      "voiceDuration": 10.966667,
+      "sentences": [
+        {
+          "text": "But she held the combs to herself, and soon she was able to look up with a smile and say, \"My hair grows so fast, Jim!\"",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-18.mp3"
+        }
+      ]
+    },
+    {
+      "start": 160.095,
+      "end": 165.435,
+      "text": "Then Della jumped up like a little burnt cat and cried, \"Oh, oh!\"",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-19.mp3",
+      "voiceDuration": 7.116667,
+      "sentences": [
+        {
+          "text": "Then Della jumped up like a little burnt cat and cried, \"Oh, oh!\"",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-19.mp3"
+        }
+      ]
+    },
+    {
+      "start": 166.185,
+      "end": 169.365,
+      "text": "Jim had not yet seen his beautiful gift.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-20.mp3",
+      "voiceDuration": 5.016667,
+      "sentences": [
+        {
+          "text": "Jim had not yet seen his beautiful gift.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-20.mp3"
+        }
+      ]
+    },
+    {
+      "start": 169.815,
+      "end": 174.255,
+      "text": "She happily held it out to him in her open hands.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-21.mp3",
+      "voiceDuration": 4.841667,
+      "sentences": [
+        {
+          "text": "She happily held it out to him in her open hands.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-21.mp3"
+        }
+      ]
+    },
+    {
+      "start": 174.345,
+      "end": 181.15,
+      "text": "The silver chain seemed so bright. \"Isn't it wonderful, Jim?",
+      "captionRanges": [
+        {
+          "start": 174.345,
+          "end": 177.765
+        },
+        {
+          "start": 179.025,
+          "end": 181.15
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-22.mp3",
+      "voiceDuration": 7.008333,
+      "sentences": [
+        {
+          "text": "The silver chain seemed so bright.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-sentence-22-0.mp3"
+        },
+        {
+          "text": "\"Isn't it wonderful, Jim?",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-sentence-22-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 181.245,
+      "end": 184.125,
+      "text": "I looked all over town to find it.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-23.mp3",
+      "voiceDuration": 4.091667,
+      "sentences": [
+        {
+          "text": "I looked all over town to find it.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-23.mp3"
+        }
+      ]
+    },
+    {
+      "start": 184.395,
+      "end": 188.625,
+      "text": "You will have to look at the time a hundred times a day now.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-24.mp3",
+      "voiceDuration": 6.141667,
+      "sentences": [
+        {
+          "text": "You will have to look at the time a hundred times a day now.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-24.mp3"
+        }
+      ]
+    },
+    {
+      "start": 188.925,
+      "end": 192.795,
+      "text": "Give me your watch. I want to see how it looks on it.\"",
+      "captionRanges": [
+        {
+          "start": 188.925,
+          "end": 190.275
+        },
+        {
+          "start": 190.365,
+          "end": 192.795
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-25.mp3",
+      "voiceDuration": 5.458333,
+      "sentences": [
+        {
+          "text": "Give me your watch.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-sentence-25-0.mp3"
+        },
+        {
+          "text": "I want to see how it looks on it.\"",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-sentence-25-1.mp3"
+        }
+      ]
+    },
+    {
+      "start": 194.205,
+      "end": 202.665,
+      "text": "Instead of obeying, Jim fell on the couch and put his hands under the back of his head and smiled.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-26.mp3",
+      "voiceDuration": 7.666667,
+      "sentences": [
+        {
+          "text": "Instead of obeying, Jim fell on the couch and put his hands under the back of his head and smiled.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-26.mp3"
+        }
+      ]
+    },
+    {
+      "start": 204.465,
+      "end": 212.355,
+      "text": "\"Dell,\" said he, \"let us put our Christmas gifts away and keep them a while.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-27.mp3",
+      "voiceDuration": 7.416667,
+      "sentences": [
+        {
+          "text": "\"Dell,\" said he, \"let us put our Christmas gifts away and keep them a while.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-27.mp3"
+        }
+      ]
+    },
+    {
+      "start": 212.955,
+      "end": 216.405,
+      "text": "They are too nice to use just right now.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-28.mp3",
+      "voiceDuration": 4.991667,
+      "sentences": [
+        {
+          "text": "They are too nice to use just right now.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-28.mp3"
+        }
+      ]
+    },
+    {
+      "start": 217.905,
+      "end": 223.84,
+      "text": "I sold my gold watch to get the money to buy the set of combs for your hair.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-29.mp3",
+      "voiceDuration": 6.341667,
+      "sentences": [
+        {
+          "text": "I sold my gold watch to get the money to buy the set of combs for your hair.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-29.mp3"
+        }
+      ]
+    },
+    {
+      "start": 224.685,
+      "end": 227.41,
+      "text": "And now, why not put the meat on?\"",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-30.mp3",
+      "voiceDuration": 3.741667,
+      "sentences": [
+        {
+          "text": "And now, why not put the meat on?\"",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-30.mp3"
+        }
+      ]
+    },
+    {
+      "start": 240.465,
+      "end": 250.095,
+      "text": "The Magi were wise men--wonderfully wise men--who brought gifts to the Baby Jesus.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-31.mp3",
+      "voiceDuration": 8.066667,
+      "sentences": [
+        {
+          "text": "The Magi were wise men--wonderfully wise men--who brought gifts to the Baby Jesus.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-31.mp3"
+        }
+      ]
+    },
+    {
+      "start": 250.185,
+      "end": 254.085,
+      "text": "They invented the art of giving Christmas gifts.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-32.mp3",
+      "voiceDuration": 4.841667,
+      "sentences": [
+        {
+          "text": "They invented the art of giving Christmas gifts.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-32.mp3"
+        }
+      ]
+    },
+    {
+      "start": 254.505,
+      "end": 258.255,
+      "text": "Being wise, their gifts were wise ones.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-33.mp3",
+      "voiceDuration": 4.066667,
+      "sentences": [
+        {
+          "text": "Being wise, their gifts were wise ones.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-33.mp3"
+        }
+      ]
+    },
+    {
+      "start": 259.155,
+      "end": 270.255,
+      "text": "And here I have told you the story of two young people who most unwisely gave for each other the greatest treasures of their house.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-34.mp3",
+      "voiceDuration": 10.616667,
+      "sentences": [
+        {
+          "text": "And here I have told you the story of two young people who most unwisely gave for each other the greatest treasures of their house.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-34.mp3"
+        }
+      ]
+    },
+    {
+      "start": 271.695,
+      "end": 282.735,
+      "text": "But in a last word to the wise of these days, let it be said that of all who give gifts, these two were the wisest.",
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-35.mp3",
+      "voiceDuration": 9.816667,
+      "sentences": [
+        {
+          "text": "But in a last word to the wise of these days, let it be said that of all who give gifts, these two were the wisest.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-35.mp3"
+        }
+      ]
+    },
+    {
+      "start": 283.815,
+      "end": 291.76,
+      "text": "Everywhere they are wisest. They are the Magi.",
+      "captionRanges": [
+        {
+          "start": 283.815,
+          "end": 287.805
+        },
+        {
+          "start": 288.435,
+          "end": 291.76
+        }
+      ],
+      "voice": "assets/catalog/voice/nasa-gift-of-the-magi-card-36.mp3",
+      "voiceDuration": 5.683333,
+      "sentences": [
+        {
+          "text": "Everywhere they are wisest.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-sentence-36-0.mp3"
+        },
+        {
+          "text": "They are the Magi.",
+          "voice": "assets/catalog/voice/nasa-gift-of-the-magi-sentence-36-1.mp3"
+        }
+      ]
+    }
+  ]
+}
