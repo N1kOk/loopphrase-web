@@ -1,0 +1,486 @@
+{
+  "id": "little-tomcat",
+  "revision": "josh-woodward-the-wake-2012-1",
+  "parts": [
+    {
+      "start": 16.1,
+      "end": 20.01,
+      "text": "Little tomcat, stay close to me",
+      "sentences": [
+        {
+          "text": "Little tomcat, stay close to me",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-1-en.mp3",
+            "englishDuration": 3.768,
+            "explanation": "assets/catalog/teacher/little-tomcat-1-ru.mp3",
+            "explanationDuration": 2.784
+          }
+        }
+      ]
+    },
+    {
+      "start": 20.07,
+      "end": 27.99,
+      "text": "'Cause there are clouds on the horizon and a chill on the breeze",
+      "sentences": [
+        {
+          "text": "'Cause there are clouds on the horizon and a chill on the breeze",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-2-en.mp3",
+            "englishDuration": 5.616,
+            "explanation": "assets/catalog/teacher/little-tomcat-2-ru.mp3",
+            "explanationDuration": 3.504
+          }
+        }
+      ]
+    },
+    {
+      "start": 28.05,
+      "end": 32.06,
+      "text": "We're alone here, but don't you be scared",
+      "sentences": [
+        {
+          "text": "We're alone here, but don't you be scared",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-3-en.mp3",
+            "englishDuration": 3.744,
+            "explanation": "assets/catalog/teacher/little-tomcat-3-ru.mp3",
+            "explanationDuration": 2.664
+          }
+        }
+      ]
+    },
+    {
+      "start": 32.12,
+      "end": 38.94,
+      "text": "I've got a calloused hand, a farmer's tan, and I'm happy to share",
+      "sentences": [
+        {
+          "text": "I've got a calloused hand, a farmer's tan, and I'm happy to share",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-4-en.mp3",
+            "englishDuration": 6.696,
+            "explanation": "assets/catalog/teacher/little-tomcat-4-ru.mp3",
+            "explanationDuration": 5.928
+          }
+        }
+      ]
+    },
+    {
+      "start": 39.0,
+      "end": 43.39,
+      "text": "You and I will both get by",
+      "sentences": [
+        {
+          "text": "You and I will both get by",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-5-en.mp3",
+            "englishDuration": 3.648,
+            "explanation": "assets/catalog/teacher/little-tomcat-5-ru.mp3",
+            "explanationDuration": 2.568
+          }
+        }
+      ]
+    },
+    {
+      "start": 43.45,
+      "end": 49.15,
+      "text": "Just promise you won't stray",
+      "sentences": [
+        {
+          "text": "Just promise you won't stray",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-6-en.mp3",
+            "englishDuration": 3.504,
+            "explanation": "assets/catalog/teacher/little-tomcat-6-ru.mp3",
+            "explanationDuration": 2.256
+          }
+        }
+      ]
+    },
+    {
+      "start": 49.21,
+      "end": 53.61,
+      "text": "All that I need is some dirt and a seed",
+      "sentences": [
+        {
+          "text": "All that I need is some dirt and a seed",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-7-en.mp3",
+            "englishDuration": 4.536,
+            "explanation": "assets/catalog/teacher/little-tomcat-7-ru.mp3",
+            "explanationDuration": 3.504
+          }
+        }
+      ]
+    },
+    {
+      "start": 53.67,
+      "end": 66.65,
+      "text": "And I will feed you 'til the summer blows away",
+      "sentences": [
+        {
+          "text": "And I will feed you 'til the summer blows away",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-8-en.mp3",
+            "englishDuration": 4.344,
+            "explanation": "assets/catalog/teacher/little-tomcat-8-ru.mp3",
+            "explanationDuration": 3.456
+          }
+        }
+      ]
+    },
+    {
+      "start": 66.71,
+      "end": 70.5,
+      "text": "Little tomcat, don't be afraid",
+      "sentences": [
+        {
+          "text": "Little tomcat, don't be afraid",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-9-en.mp3",
+            "englishDuration": 3.504,
+            "explanation": "assets/catalog/teacher/little-tomcat-9-ru.mp3",
+            "explanationDuration": 2.208
+          }
+        }
+      ]
+    },
+    {
+      "start": 70.56,
+      "end": 78.62,
+      "text": "When there's a stirring in the meadow or a noise in the shade",
+      "sentences": [
+        {
+          "text": "When there's a stirring in the meadow or a noise in the shade",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-10-en.mp3",
+            "englishDuration": 5.688,
+            "explanation": "assets/catalog/teacher/little-tomcat-10-ru.mp3",
+            "explanationDuration": 4.656
+          }
+        }
+      ]
+    },
+    {
+      "start": 78.68,
+      "end": 82.53,
+      "text": "I'll defend you and lead you from harm",
+      "sentences": [
+        {
+          "text": "I'll defend you and lead you from harm",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-11-en.mp3",
+            "englishDuration": 4.176,
+            "explanation": "assets/catalog/teacher/little-tomcat-11-ru.mp3",
+            "explanationDuration": 3.288
+          }
+        }
+      ]
+    },
+    {
+      "start": 82.59,
+      "end": 89.51,
+      "text": "If you should find yourself in peril, I will guard you in my arms",
+      "sentences": [
+        {
+          "text": "If you should find yourself in peril, I will guard you in my arms",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-12-en.mp3",
+            "englishDuration": 5.904,
+            "explanation": "assets/catalog/teacher/little-tomcat-12-ru.mp3",
+            "explanationDuration": 5.016
+          }
+        }
+      ]
+    },
+    {
+      "start": 89.57,
+      "end": 93.94,
+      "text": "You and I will both get by",
+      "sentences": [
+        {
+          "text": "You and I will both get by",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-13-en.mp3",
+            "englishDuration": 3.648,
+            "explanation": "assets/catalog/teacher/little-tomcat-13-ru.mp3",
+            "explanationDuration": 2.568
+          }
+        }
+      ]
+    },
+    {
+      "start": 94.0,
+      "end": 99.57,
+      "text": "Just promise you won't stray",
+      "sentences": [
+        {
+          "text": "Just promise you won't stray",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-14-en.mp3",
+            "englishDuration": 3.504,
+            "explanation": "assets/catalog/teacher/little-tomcat-14-ru.mp3",
+            "explanationDuration": 2.256
+          }
+        }
+      ]
+    },
+    {
+      "start": 99.63,
+      "end": 104.05,
+      "text": "All that I need is some dirt and a seed",
+      "sentences": [
+        {
+          "text": "All that I need is some dirt and a seed",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-15-en.mp3",
+            "englishDuration": 4.536,
+            "explanation": "assets/catalog/teacher/little-tomcat-15-ru.mp3",
+            "explanationDuration": 3.504
+          }
+        }
+      ]
+    },
+    {
+      "start": 104.11,
+      "end": 114.25,
+      "text": "And I will feed you 'til the summer blows away",
+      "sentences": [
+        {
+          "text": "And I will feed you 'til the summer blows away",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-16-en.mp3",
+            "englishDuration": 4.344,
+            "explanation": "assets/catalog/teacher/little-tomcat-16-ru.mp3",
+            "explanationDuration": 3.456
+          }
+        }
+      ]
+    },
+    {
+      "start": 114.31,
+      "end": 118.82,
+      "text": "I've seen people come and depart",
+      "sentences": [
+        {
+          "text": "I've seen people come and depart",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-17-en.mp3",
+            "englishDuration": 4.008,
+            "explanation": "assets/catalog/teacher/little-tomcat-17-ru.mp3",
+            "explanationDuration": 3.336
+          }
+        }
+      ]
+    },
+    {
+      "start": 118.88,
+      "end": 124.54,
+      "text": "With every one, there's a start and there's an end",
+      "sentences": [
+        {
+          "text": "With every one, there's a start and there's an end",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-18-en.mp3",
+            "englishDuration": 4.968,
+            "explanation": "assets/catalog/teacher/little-tomcat-18-ru.mp3",
+            "explanationDuration": 4.248
+          }
+        }
+      ]
+    },
+    {
+      "start": 124.6,
+      "end": 130.19,
+      "text": "I'm sick and tired of failed desire",
+      "sentences": [
+        {
+          "text": "I'm sick and tired of failed desire",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-19-en.mp3",
+            "englishDuration": 4.248,
+            "explanation": "assets/catalog/teacher/little-tomcat-19-ru.mp3",
+            "explanationDuration": 3.888
+          }
+        }
+      ]
+    },
+    {
+      "start": 130.25,
+      "end": 135.9,
+      "text": "What I really need is just a friend",
+      "sentences": [
+        {
+          "text": "What I really need is just a friend",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-20-en.mp3",
+            "englishDuration": 4.056,
+            "explanation": "assets/catalog/teacher/little-tomcat-20-ru.mp3",
+            "explanationDuration": 2.928
+          }
+        }
+      ]
+    },
+    {
+      "start": 135.96,
+      "end": 139.9,
+      "text": "Little tomcat, don't let me down",
+      "sentences": [
+        {
+          "text": "Little tomcat, don't let me down",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-21-en.mp3",
+            "englishDuration": 3.768,
+            "explanation": "assets/catalog/teacher/little-tomcat-21-ru.mp3",
+            "explanationDuration": 2.328
+          }
+        }
+      ]
+    },
+    {
+      "start": 139.96,
+      "end": 148.09,
+      "text": "'Cause I have spent so long forsaken in this lonely old town",
+      "sentences": [
+        {
+          "text": "'Cause I have spent so long forsaken in this lonely old town",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-22-en.mp3",
+            "englishDuration": 5.736,
+            "explanation": "assets/catalog/teacher/little-tomcat-22-ru.mp3",
+            "explanationDuration": 4.896
+          }
+        }
+      ]
+    },
+    {
+      "start": 148.15,
+      "end": 152.13,
+      "text": "You don't judge me or tell me I'm wrong",
+      "sentences": [
+        {
+          "text": "You don't judge me or tell me I'm wrong",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-23-en.mp3",
+            "englishDuration": 4.056,
+            "explanation": "assets/catalog/teacher/little-tomcat-23-ru.mp3",
+            "explanationDuration": 3.744
+          }
+        }
+      ]
+    },
+    {
+      "start": 152.19,
+      "end": 161.96,
+      "text": "If you will take me as I am, then I will take you along",
+      "sentences": [
+        {
+          "text": "If you will take me as I am, then I will take you along",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-24-en.mp3",
+            "englishDuration": 6.168,
+            "explanation": "assets/catalog/teacher/little-tomcat-24-ru.mp3",
+            "explanationDuration": 4.464
+          }
+        }
+      ]
+    },
+    {
+      "start": 162.02,
+      "end": 166.46,
+      "text": "You and I will both get by",
+      "sentences": [
+        {
+          "text": "You and I will both get by",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-25-en.mp3",
+            "englishDuration": 3.648,
+            "explanation": "assets/catalog/teacher/little-tomcat-25-ru.mp3",
+            "explanationDuration": 2.568
+          }
+        }
+      ]
+    },
+    {
+      "start": 166.52,
+      "end": 172.17000000000002,
+      "text": "Just promise you won't stray",
+      "sentences": [
+        {
+          "text": "Just promise you won't stray",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-26-en.mp3",
+            "englishDuration": 3.504,
+            "explanation": "assets/catalog/teacher/little-tomcat-26-ru.mp3",
+            "explanationDuration": 2.256
+          }
+        }
+      ]
+    },
+    {
+      "start": 172.23,
+      "end": 176.72,
+      "text": "All that I need is some dirt and a seed",
+      "sentences": [
+        {
+          "text": "All that I need is some dirt and a seed",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-27-en.mp3",
+            "englishDuration": 4.536,
+            "explanation": "assets/catalog/teacher/little-tomcat-27-ru.mp3",
+            "explanationDuration": 3.504
+          }
+        }
+      ]
+    },
+    {
+      "start": 176.78,
+      "end": 182.97,
+      "text": "And I will feed you 'til the summer blows away",
+      "sentences": [
+        {
+          "text": "And I will feed you 'til the summer blows away",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-28-en.mp3",
+            "englishDuration": 4.344,
+            "explanation": "assets/catalog/teacher/little-tomcat-28-ru.mp3",
+            "explanationDuration": 3.456
+          }
+        }
+      ]
+    },
+    {
+      "start": 183.03,
+      "end": 187.44,
+      "text": "All that I need is some dirt and a seed",
+      "sentences": [
+        {
+          "text": "All that I need is some dirt and a seed",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-29-en.mp3",
+            "englishDuration": 4.536,
+            "explanation": "assets/catalog/teacher/little-tomcat-29-ru.mp3",
+            "explanationDuration": 3.504
+          }
+        }
+      ]
+    },
+    {
+      "start": 187.5,
+      "end": 193.7,
+      "text": "And I will feed you 'til the summer blows away",
+      "sentences": [
+        {
+          "text": "And I will feed you 'til the summer blows away",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/little-tomcat-30-en.mp3",
+            "englishDuration": 4.344,
+            "explanation": "assets/catalog/teacher/little-tomcat-30-ru.mp3",
+            "explanationDuration": 3.456
+          }
+        }
+      ]
+    }
+  ]
+}

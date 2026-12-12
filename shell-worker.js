@@ -1,7 +1,7 @@
 // Кэшируется только уже запрошенная оболочка под /app/.
 const scope = self.registration.scope;
 const cacheName = 'listenloop-shell-v1-' + new URL(scope).pathname;
-const announcement = new URL('assets/assets/catalog/voice/passage.mp3', scope).href;
+const announcement = new URL('assets/assets/catalog/voice/passage-sulafat.mp3', scope).href;
 self.addEventListener('install', event => event.waitUntil((async () => {
   // The announcement belongs to every lesson, including entirely local imports.
   const cache = await caches.open(cacheName);

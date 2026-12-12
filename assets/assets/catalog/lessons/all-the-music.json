@@ -8,7 +8,13 @@
       "text": "Welcome to Open Minds from Creative Commons.",
       "sentences": [
         {
-          "text": "Welcome to Open Minds from Creative Commons."
+          "text": "Welcome to Open Minds from Creative Commons.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-1-en.mp3",
+            "englishDuration": 4.224,
+            "explanation": "assets/catalog/teacher/all-the-music-1-ru.mp3",
+            "explanationDuration": 4.224
+          }
         }
       ]
     },
@@ -18,7 +24,13 @@
       "text": "I'm Ony Anukem CC's communications and campaigns manager.",
       "sentences": [
         {
-          "text": "I'm Ony Anukem CC's communications and campaigns manager."
+          "text": "I'm Ony Anukem CC's communications and campaigns manager.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-2-en.mp3",
+            "englishDuration": 6.336,
+            "explanation": "assets/catalog/teacher/all-the-music-2-ru.mp3",
+            "explanationDuration": 6.168
+          }
         }
       ]
     },
@@ -28,7 +40,13 @@
       "text": "Our Open Minds podcast is a series of conversations with people working on the issues we're involved with and the subjects we're excited about.",
       "sentences": [
         {
-          "text": "Our Open Minds podcast is a series of conversations with people working on the issues we're involved with and the subjects we're excited about."
+          "text": "Our Open Minds podcast is a series of conversations with people working on the issues we're involved with and the subjects we're excited about.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-3-en.mp3",
+            "englishDuration": 12.024,
+            "explanation": "assets/catalog/teacher/all-the-music-3-ru.mp3",
+            "explanationDuration": 7.608
+          }
         }
       ]
     },
@@ -38,7 +56,13 @@
       "text": "Each episode we sit down with amazing guests who are working to make the internet and our global culture more open and collaborative.",
       "sentences": [
         {
-          "text": "Each episode we sit down with amazing guests who are working to make the internet and our global culture more open and collaborative."
+          "text": "Each episode we sit down with amazing guests who are working to make the internet and our global culture more open and collaborative.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-4-en.mp3",
+            "englishDuration": 11.808,
+            "explanation": "assets/catalog/teacher/all-the-music-4-ru.mp3",
+            "explanationDuration": 9.264
+          }
         }
       ]
     },
@@ -48,7 +72,13 @@
       "text": "In this episode, we're joined by programmer, musician, and copyright attorney, Damien Riehl, and fellow musician and programmer, Noah Rubin—the creators of the All The Music project.",
       "sentences": [
         {
-          "text": "In this episode, we're joined by programmer, musician, and copyright attorney, Damien Riehl, and fellow musician and programmer, Noah Rubin—the creators of the All The Music project."
+          "text": "In this episode, we're joined by programmer, musician, and copyright attorney, Damien Riehl, and fellow musician and programmer, Noah Rubin—the creators of the All The Music project.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-5-en.mp3",
+            "englishDuration": 14.928,
+            "explanation": "assets/catalog/teacher/all-the-music-5-ru.mp3",
+            "explanationDuration": 12.456
+          }
         }
       ]
     },
@@ -58,7 +88,13 @@
       "text": "Frustrated by accidental copyright infringement lawsuits stifling artists’ creativity, the dynamic duo teamed up to create an algorithm that would generate and save every possible melody, in order to claim the copyright,",
       "sentences": [
         {
-          "text": "Frustrated by accidental copyright infringement lawsuits stifling artists’ creativity, the dynamic duo teamed up to create an algorithm that would generate and save every possible melody, in order to claim the copyright,"
+          "text": "Frustrated by accidental copyright infringement lawsuits stifling artists’ creativity, the dynamic duo teamed up to create an algorithm that would generate and save every possible melody, in order to claim the copyright,",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-6-en.mp3",
+            "englishDuration": 19.368,
+            "explanation": "assets/catalog/teacher/all-the-music-6-ru.mp3",
+            "explanationDuration": 16.296
+          }
         }
       ]
     },
@@ -68,7 +104,13 @@
       "text": "and then release it again to the public domain under CC0, which means they have no rights reserved.",
       "sentences": [
         {
-          "text": "and then release it again to the public domain under CC0, which means they have no rights reserved."
+          "text": "and then release it again to the public domain under CC0, which means they have no rights reserved.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-7-en.mp3",
+            "englishDuration": 9.264,
+            "explanation": "assets/catalog/teacher/all-the-music-7-ru.mp3",
+            "explanationDuration": 7.296
+          }
         }
       ]
     },
@@ -78,7 +120,13 @@
       "text": "We dive into why they decided to take on this audacious project, how they did it, and how they're trying to help other musicians and creators.",
       "sentences": [
         {
-          "text": "We dive into why they decided to take on this audacious project, how they did it, and how they're trying to help other musicians and creators."
+          "text": "We dive into why they decided to take on this audacious project, how they did it, and how they're trying to help other musicians and creators.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-8-en.mp3",
+            "englishDuration": 12.744,
+            "explanation": "assets/catalog/teacher/all-the-music-8-ru.mp3",
+            "explanationDuration": 8.808
+          }
         }
       ]
     },
@@ -88,7 +136,13 @@
       "text": "Good to have you both.",
       "sentences": [
         {
-          "text": "Good to have you both."
+          "text": "Good to have you both.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-9-en.mp3",
+            "englishDuration": 2.328,
+            "explanation": "assets/catalog/teacher/all-the-music-9-ru.mp3",
+            "explanationDuration": 2.016
+          }
         }
       ]
     },
@@ -98,7 +152,13 @@
       "text": "I thought we could just start off with you telling me a little bit about yourselves and how you met and started the All The Music project.",
       "sentences": [
         {
-          "text": "I thought we could just start off with you telling me a little bit about yourselves and how you met and started the All The Music project."
+          "text": "I thought we could just start off with you telling me a little bit about yourselves and how you met and started the All The Music project.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-10-en.mp3",
+            "englishDuration": 11.088,
+            "explanation": "assets/catalog/teacher/all-the-music-10-ru.mp3",
+            "explanationDuration": 6.504
+          }
         }
       ]
     },
@@ -108,7 +168,13 @@
       "text": "Maybe I can start, and then Noah can jump in.",
       "sentences": [
         {
-          "text": "Maybe I can start, and then Noah can jump in."
+          "text": "Maybe I can start, and then Noah can jump in.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-11-en.mp3",
+            "englishDuration": 4.488,
+            "explanation": "assets/catalog/teacher/all-the-music-11-ru.mp3",
+            "explanationDuration": 3.144
+          }
         }
       ]
     },
@@ -118,7 +184,13 @@
       "text": "I've been a lawyer since 2002, a coder since 1985, though my coding expertise is not nearly as good as Noah's.",
       "sentences": [
         {
-          "text": "I've been a lawyer since 2002, a coder since 1985, though my coding expertise is not nearly as good as Noah's."
+          "text": "I've been a lawyer since 2002, a coder since 1985, though my coding expertise is not nearly as good as Noah's.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-12-en.mp3",
+            "englishDuration": 11.856,
+            "explanation": "assets/catalog/teacher/all-the-music-12-ru.mp3",
+            "explanationDuration": 8.736
+          }
         }
       ]
     },
@@ -128,7 +200,13 @@
       "text": "So, I litigated for about 15 years and then got to know Noah through.",
       "sentences": [
         {
-          "text": "So, I litigated for about 15 years and then got to know Noah through."
+          "text": "So, I litigated for about 15 years and then got to know Noah through.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-13-en.mp3",
+            "englishDuration": 6.528,
+            "explanation": "assets/catalog/teacher/all-the-music-13-ru.mp3",
+            "explanationDuration": 5.544
+          }
         }
       ]
     },
@@ -138,7 +216,13 @@
       "text": "We both worked for the same company, a cybersecurity company called Stroz Friedberg.",
       "sentences": [
         {
-          "text": "We both worked for the same company, a cybersecurity company called Stroz Friedberg."
+          "text": "We both worked for the same company, a cybersecurity company called Stroz Friedberg.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-14-en.mp3",
+            "englishDuration": 7.584,
+            "explanation": "assets/catalog/teacher/all-the-music-14-ru.mp3",
+            "explanationDuration": 5.136
+          }
         }
       ]
     },
@@ -148,7 +232,13 @@
       "text": "And we were working on an engagement together, and I got to be really good friends and colleagues, and we decided that we might be able to work on a project together that might make a difference.",
       "sentences": [
         {
-          "text": "And we were working on an engagement together, and I got to be really good friends and colleagues, and we decided that we might be able to work on a project together that might make a difference."
+          "text": "And we were working on an engagement together, and I got to be really good friends and colleagues, and we decided that we might be able to work on a project together that might make a difference.",
+          "teacherRu": {
+            "english": "assets/catalog/teacher/all-the-music-15-en.mp3",
+            "englishDuration": 16.104,
+            "explanation": "assets/catalog/teacher/all-the-music-15-ru.mp3",
+            "explanationDuration": 8.064
+          }
         }
       ]
     },
