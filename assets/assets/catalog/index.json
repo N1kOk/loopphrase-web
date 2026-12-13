@@ -22,9 +22,9 @@
       "ru"
     ],
     "hasStudyVoice": false,
-    "defaultPracticeSeconds": 6438.175,
+    "defaultPracticeSeconds": 5756.175,
     "teacherRuTiming": {
-      "withoutTeacher": 6006.383,
+      "withoutTeacher": 5324.383,
       "english": 150.672,
       "explanation": 111.264,
       "cardCount": 15
@@ -54,9 +54,9 @@
       "ru"
     ],
     "hasStudyVoice": false,
-    "defaultPracticeSeconds": 1108.928,
+    "defaultPracticeSeconds": 1038.928,
     "teacherRuTiming": {
-      "withoutTeacher": 694.048,
+      "withoutTeacher": 624.048,
       "english": 133.08,
       "explanation": 102.192
     },
@@ -81,9 +81,9 @@
     "description": "How does the ocean change our weather? Follow the water as it carries heat around the world.",
     "originalTitle": "The Ocean: A Driving Force for Weather and Climate",
     "originalDescription": "How the ocean carries heat, affects rainfall, and creates conditions that can strengthen tropical hurricanes.",
-    "defaultPracticeSeconds": 1503.294139,
+    "defaultPracticeSeconds": 1453.294139,
     "teacherRuTiming": {
-      "withoutTeacher": 814.583,
+      "withoutTeacher": 764.583,
       "english": 319.824,
       "explanation": 388.44
     },
@@ -108,7 +108,7 @@
     "description": "Listen to John F. Kennedy explain why America chose to go to the Moon.",
     "originalTitle": "We Choose to Go to the Moon",
     "originalDescription": "In his 1962 speech, John F. Kennedy explains why the United States set a goal of landing a person on the Moon.",
-    "defaultPracticeSeconds": 1365.86868,
+    "defaultPracticeSeconds": 1325.86868,
     "partCount": 19
   },
   {
@@ -130,7 +130,7 @@
     "description": "Why does a bright screen make it hard to sleep? Listen to a story about light at night.",
     "originalTitle": "Filter Blue Light for Better Sleep",
     "originalDescription": "How light from screens affects sleep and why color filters were introduced. An archived episode from 2016.",
-    "defaultPracticeSeconds": 1577.479363,
+    "defaultPracticeSeconds": 1499.479363,
     "partCount": 33
   },
   {
@@ -152,7 +152,7 @@
     "description": "Take a drive through the Blue Ridge Mountains and hear the story of the road.",
     "originalTitle": "The Blue Ridge Parkway: America’s Favorite Drive",
     "originalDescription": "How a scenic road through the Appalachians came to be and what you can see along the way.",
-    "defaultPracticeSeconds": 2825.377048,
+    "defaultPracticeSeconds": 2687.377048,
     "partCount": 58
   },
   {
@@ -174,7 +174,7 @@
     "description": "Della and Jim want to give each other a special gift in this story by O. Henry.",
     "originalTitle": "The Gift of the Magi",
     "originalDescription": "At the end of O. Henry’s story, Della and Jim exchange Christmas gifts and discover what each sacrificed for the other.",
-    "defaultPracticeSeconds": 1715.574357,
+    "defaultPracticeSeconds": 1631.574357,
     "partCount": 37
   },
   {
@@ -196,7 +196,7 @@
     "description": "How did a huge statue cross the ocean and find a home in New York?",
     "originalTitle": "The Statue of Liberty: “Enlightening the World” for Nearly 150 Years",
     "originalDescription": "The statue’s trip across the Atlantic, Eiffel’s design, and the symbols Lady Liberty holds in her hands.",
-    "defaultPracticeSeconds": 2088.396701,
+    "defaultPracticeSeconds": 1986.396701,
     "partCount": 43
   },
   {
@@ -218,7 +218,7 @@
     "description": "Join Anna on her first visit to a beehive. Meet a beekeeper and learn how bees live.",
     "originalTitle": "Save the Bees!",
     "originalDescription": "Anna looks inside a beehive for the first time and learns why beekeepers use smoke and which flowers help bees.",
-    "defaultPracticeSeconds": 1461.751456,
+    "defaultPracticeSeconds": 1363.751456,
     "partCount": 42
   },
   {
@@ -240,7 +240,7 @@
     "description": "Hear why some books are free to read and how people find them online.",
     "originalTitle": "Websites to Find Free Ebooks",
     "originalDescription": "Why some ebooks are free and where readers looked for them in 2017.",
-    "defaultPracticeSeconds": 3129.120275,
+    "defaultPracticeSeconds": 2985.120275,
     "partCount": 61
   },
   {
@@ -262,7 +262,7 @@
     "description": "Explore deep caves in New Mexico and hear how water shaped the rock.",
     "originalTitle": "An Underground World: Carlsbad Caverns",
     "originalDescription": "A tour of Carlsbad Caverns in New Mexico and a look at how its chambers, stalactites, and stalagmites formed.",
-    "defaultPracticeSeconds": 1657.943691,
+    "defaultPracticeSeconds": 1575.943691,
     "partCount": 36
   },
   {
@@ -284,7 +284,7 @@
     "description": "What do flies and bees have to do with feelings? Listen for the ways English uses their names.",
     "originalTitle": "What Happens When Insects Get in Our Idioms?",
     "originalDescription": "How English expressions about flies and bees describe a nuisance, being busy, or feeling annoyed.",
-    "defaultPracticeSeconds": 1233.877243,
+    "defaultPracticeSeconds": 1161.877243,
     "partCount": 31
   }
 ]
